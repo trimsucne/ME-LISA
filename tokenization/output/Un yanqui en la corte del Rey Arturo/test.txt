@@ -1,0 +1,668 @@
+<s> fin del primer acto . </s>
+<s> acto segundo , escena primera : un apartamento en el castillo de carlisle , donde se había aposentado la corte para una expedición de caza de un par de días . </s>
+<s> personajes presentes : toda la tribu de sobrinos de arturo . </s>
+<s> mordred y agravaine proponen llamar la atención del candoroso rey sobre lo de la reina y sir lanzarote . </s>
+<s> sir gawain , sir gareth y sir gaheris no quieren tener nada que ver con el asunto . </s>
+<s> se produce una discusión airada , en medio de ella aparece el rey . </s>
+<s> mordred y agravaine se apresuran a revelarle la devastadora historia . </s>
+<s> telón . </s>
+<s> le tienden una trampa a sir lanzarote , por orden del rey , y sir lanzarote cae en ella . </s>
+<s> pero les hizo pasar un rato bastante desagradable a los testigos que se habían emboscado para delatarle , a saber : mordred , agravaine y doce caballeros de menor rango , pues les dio muerte a todos , con excepción de mordred . </s>
+<s> por supuesto que esto no podía arreglar las cosas entre lanzarote y el rey , y no las arregló . </s>
+<s> - ¡ ay de mí ! </s>
+<s> todo esto no puede tener más que un desenlace … , no me cabe duda . </s>
+<s> la guerra , yla división de los caballeros del reino en dos bandos , el del rey y el de lanzarote . </s>
+<s> - en efecto , así ocurrió . </s>
+<s> el rey ordenó que la reina fuese llevada a la hoguera , para purificarla con el fuego . </s>
+<s> lanzarote y sus caballeros consiguieron ponerla a salvo , y al hacerlo dieron muerte a varios viejos y queridos amigos vuestros y míos … , de hecho , algunos de los mejores que jamás hayamos tenido : sir belias el orgulloso , sir segwarides , sir griflet el hijo de dios , sir brandiles , sir aglovale … </s>
+<s> - ¡ ay ! </s>
+<s> estás desgarrando las fibras de mi corazón . </s>
+<s> - … esperad ; todavía no he terminado … </s>
+<s> sir tor , sir gauter , sir gillimer … </s>
+<s> - ¡ el mejor jugador de mi equipo de béisbol ! </s>
+<s> ¡ qué destreza como lateral derecho ! </s>
+<s> - … los tres hermanos de sir reynold , sir damus , sir priamus , sir kay el forastero … </s>
+<s> - ¡ mi incomparable mediocampista ! </s>
+<s> le he visto atrapar con los dientes bolas imposibles . </s>
+<s> termina pronto , ¡ no puedo soportarlo más ! </s>
+<s> - sir driant , sir lambegus , sir herminde , sir pertilope , sir perimones y … </s>
+<s> ¿ quién os imagináis ? </s>
+<s> - ¡ dime , deprisa ! </s>
+<s> - sir gaheris y sir gareth … </s>
+<s> ¡ los dos ! </s>
+<s> - ¡ increíble ! </s>
+<s> pero si tenían un afecto indestructible por lanzarote . </s>
+<s> - bueno , fue un accidente . </s>
+<s> estaban de espectadores , y como sólo habían asistido para presenciar el castigo de la reina iban desarmados . </s>
+<s> ciego de furia , sir lanzarote derribaba a golpes a todos los que se encontraban en su camino , y a éstos los mató sin siquiera darse cuenta de quiénes eran . </s>
+<s> he aquí una instantánea que uno de nuestros muchachos tomó durante la batalla ; está a la venta en todos los puestos de periódicos . </s>
+<s> mirad … </s>
+<s> las dos figuras que se ven junto a la reina son sir lanzarote , con su espada en alto , y sir gareth en el momento de exhalar su último suspiro . </s>
+<s> a pesar de la densa humareda se alcanza a apreciar la expresión de agonía en la cara de la reina . </s>
+<s> creo que es una estupenda foto de batalla . </s>
+<s> - claro que sí . </s>
+<s> debemos conservarla con sumo cuidado , pues su valor histórico es incalculable . </s>
+<s> continúa . </s>
+<s> - bueno , el resto de la historia es guerra , simple y llanamente . </s>
+<s> lanzarote se retiró a su castillo de la gozosa guardia , y reunió allí a un gran número de caballeros dispuestos a seguirle . </s>
+<s> el rey llegó hasta aquel sitio con una gran hueste y sobrevino una batalla desesperada que se prolongó durante varios días , y al final de la cual toda la llanura circundante quedó cubierta de cadáveres y restos de hierro . </s>
+<s> luego , la iglesia se sacó de la manga un acuerdo de paz entre arturo y lanzarote y la reina y todo el mundo … , todo el mundo , salvo sir gawain . </s>
+<s> el caballero estaba muy dolido por la muerte de sus hermanos , gareth y gaheris , y no hubo forma de apaciguarle . </s>
+<s> emplazó a lanzarote a que volviese a su ducado e hiciese veloces preparativos , pues pronto sería atacado . </s>
+<s> así que lanzarote navegó hasta su ducado de guienne con sus seguidores , y gawain lo hizo poco después , con un ejército , y convenció a arturo para que se uniese a él . </s>
+<s> arturo dejó entonces el reino en manos de sir mordred hasta vuestro regreso … </s>
+<s> - ¡ ah ! </s>
+<s> la acostumbrada sabiduría de un rey . </s>
+<s> - así es ; desde un principio sir mordred comenzó a preparar el terreno para que su reinado fuese permanente . </s>
+<s> como primera medida pretendía casarse con ginebra , pero ella huyó y se encerró en la torre de londres . </s>
+<s> mordred atacó ; el arzobispo de canterbury lo castigó con el entredicho . </s>
+<s> regresó el rey ; mordred se enfrentó con él en dover , en canterbury y de nuevo en barham down . </s>
+<s> luego se celebraron conversaciones y se alcanzó un compromiso . </s>
+<s> los términos : mordred asumiría el poder sobre los condados de cornualles y kent en vida de arturo y , tras su muerte , se quedaría con todo el reino . </s>
+<s> - ¡ vaya , por vida mía ! </s>
+<s> mi sueño de una república no pasará de ser un sueño . </s>
+<s> - sí . </s>
+<s> los dos ejércitos se hallaban cerca de salisbury . </s>
+<s> gawain … , por cierto , su cabeza se encuentra cerca del castillo de dover , pues cayó en esa batalla … </s>
+<s> bueno , gawain se le apareció a arturo en un sueño , por lo menos su fantasma lo hizo , y le advirtió que debía abstenerse de combatir durante un mes , costase lo que costase esa prórroga . </s>
+<s> pero los acontecimientos se precipitaron a raíz de un accidente y se entró en batalla . </s>
+<s> veréis , arturo había dado orden de que si una espada se desenvainaba durante las consultas con mordred sobre el tratado propuesto se hicieran sonar las trompetas y de inmediato se pasase al ataque , ya que no confiaba en él . </s>
+<s> por su parte , mordred había impartido una orden similar a los suyos . </s>
+<s> pues bien , de improviso una serpiente picó a uno de los caballeros en el talón , y éste , sin recordarla orden , sacó la espada y la blandió contra la serpiente . </s>
+<s> no alcanzó a pasar un minuto antes de que las dos huestes prodigiosas se acometiesen con gran estrépito . </s>
+<s> todo el resto del día lo emplearon en hacer una carnicería . </s>
+<s> entonces el rey … , ah , pero esperad , desde que os marchasteis hemos comenzado algo nuevo , quiero decir , el periódico ha comenzado algo . </s>
+<s> - ¡ no me digas ! </s>
+<s> ¿ qué es ? </s>
+<s> - ¡ corresponsalías de guerra ! </s>
+<s> - ¡ recórcholis ! </s>
+<s> me parece estupendo . </s>
+<s> - sí . </s>
+<s> el periódico marchaba viento en popa , y así , mientras duró la guerra , el entredicho no causó mayor daño ni tuvo seguimiento . </s>
+<s> teníamos corresponsales de guerra en ambos ejércitos . </s>
+<s> para terminar con el recuento de la batalla te leeré lo que escribió uno de los muchachos : </s>
+<s> entonces , el rey miró en torno suyo y advirtió que de todas sus huestes y de todos sus buenos caballeros no quedaban con vida más que dos caballeros , que eran sir lucan el copero y su hermano , sir bedivere ; y uno y otro se hallaban fieramente heridos . </s>
+<s> « ¿ jesús , clemencia ! - dijo el rey ¿ qué ha sido de todos mis nobles caballeros ? </s>
+<s> ¡ ay , y pensar que he tenido que ver este día aciago ! </s>
+<s> porque ahora dijo arturo - se acerca mi fin . </s>
+<s> pero pluguiera al cielo que yo conociese dónde se encuentra ese traidor de sir mordred , que ha causado todo este infortunio . » </s>
+<s> en esto oteó el rey arturo el sitio donde estaba sir mordred , apoyado en su espada entre un gran montón de caballeros muertos . </s>
+<s> « dadme ahora mi lanza dijo arturo a lucan - , porque allá en la distancia he avistado al traidor que ha provocado todo este daño . » </s>
+<s> « señor , dejadlo estar - dijo lucan - , porque él es desdichado , y si vos sobrevivís a este aciago día , bien os habréis vengado de él ; recordad , buen señor , vuestro sueño de la otra noche y lo que os dijo el espíritu de sir gawain , y a pesar de ello dios , en toda su bondad , os ha preservado hasta aquí . </s>
+<s> así , pues , señor , retiraos ahora por el amor de dios . </s>
+<s> porque , alabado sea el señor , habéis ganado el campo , que de este lado quedamos tres con vida , y del lado de sir mordred no queda ninguno . </s>
+<s> y si os retiráis ahora , atrás dejaréis este aciago día . » </s>
+<s> « me espere la muerte o me espere la vida - dijo el rey - , no escapará de mis manos ; lo veo ahora solo , y mejor ocasión que ésta no se me presentará jamás . » </s>
+<s> « que dios os guíe » , dijo sir bedivere . </s>
+<s> al punto el rey cogió la lanza con ambas manos y corrió hacia sir mordred , gritando : « ¡ traidor ! </s>
+<s> ¡ ha llegado el día de tu muerte ! » . </s>
+<s> y cuando sir mordred oyó a sir arturo , corrió a su encuentro con la espada en la mano . </s>
+<s> y entonces el rey arturo golpeó a sir mordred bajo el escudo con la punta de su lanza y se la clavó en el cuerpo más de un palmo . </s>
+<s> y cuando sir mordred sintió que estaba herido de muerte , con toda la fuerza que le quedaba se empujó hasta el extremo de la lanza del rey arturo . </s>
+<s> y en el mismo instante , sujetando la espada con ambas manos , le descargó sobre un lado de la cabeza de su padre arturo , de tal manera que la espada atravesó el yelmo y el cráneo , y sir mordred cayó al suelo , muerto en el acto . </s>
+<s> y el noble arturo cayó a tierra desmayado , y allí permaneció largo tiempo . </s>
+<s> - una muestra excelente de corresponsalía de guerra , clarence . </s>
+<s> eres un periodista de primera . </s>
+<s> bueno , ¿ y cómo está el rey ? </s>
+<s> ¿ ya se recuperó ? </s>
+<s> - no . </s>
+<s> el pobre ha muerto . </s>
+<s> me quedé completamente atónito ; yo había llegado a pensar que ninguna herida podría ser mortal para él . </s>
+<s> - ¿ y la reina , clarence ? </s>
+<s> - se ha hecho monja . </s>
+<s> está en almesbury , en un convento . </s>
+<s> - ¡ cuántos cambios ! </s>
+<s> y en tan poco tiempo . </s>
+<s> ¡ es inaudito ! </s>
+<s> y me pregunto qué va a pasar después . </s>
+<s> - yo puedo deciros lo que va a pasar . </s>
+<s> - ¿ ah , sí ? </s>
+<s> - tendremos que arriesgar nuestras vidas y tratar de salvarlas . </s>
+<s> - ¿ qué quieres decir ? </s>
+<s> - es la iglesia quien manda ahora . </s>
+<s> el entredicho estaba destinado a vos , además de mordred , y no será retirado mientras viváis . </s>
+<s> los clanes se están reuniendo . </s>
+<s> la iglesia ha congregado a todos los caballeros que han sobrevivido , y en cuanto os descubran vamos a tener trabajo a manos llenas . </s>
+<s> - ¡ tonterías ! </s>
+<s> con nuestro mortífero material de guerra científico , con nuestras huestes de entrenados … </s>
+<s> - no desperdiciéis aliento en palabras vanas … </s>
+<s> ¡ no quedan ni sesenta que nos sean leales ! </s>
+<s> - ¿ pero qué estás diciendo ? </s>
+<s> nuestras escuelas , nuestras universidades , nuestros enormes talleres , nuestros … </s>
+<s> - cuando los caballeros lleguen todos esos establecimientos quedarán vacíos y sus ocupantes se pasarán al enemigo . </s>
+<s> ¿ creíais que vuestra educación había extirpado la superstición del corazón de la gente ? </s>
+<s> - por supuesto que sí . </s>
+<s> - bueno , pues ya podéis empezar a dejarlo de creer . </s>
+<s> soportaron sin vacilar todos los esfuerzos y dificultades , hasta que vino el entredicho . </s>
+<s> desde entonces presentan una apariencia de valentía , pero lo cierto es que por dentro están temblando . </s>
+<s> es mejor que os hagáis a la idea : cuando los ejércitos lleguen desaparecerá la máscara de valentía . </s>
+<s> - son noticias muypenosas . </s>
+<s> estamos perdidos . </s>
+<s> utilizarán contra nosotros nuestra propia ciencia . </s>
+<s> - no , no lo harán . </s>
+<s> - ¿ y por qué no ? </s>
+<s> - porque yo y un pequeño grupo de los leales les hemos cortado esa jugada . </s>
+<s> os diré lo que hice y lo que me movió a hacerlo . </s>
+<s> podéis ser muy listo , pero esta vez la iglesia lo ha sido más . </s>
+<s> fue la iglesia la que os envió de crucero … a través de sus sirvientes , los médicos . </s>
+<s> - ¡ clarence ! </s>
+<s> - es cierto . </s>
+<s> lo sé bien . </s>
+<s> todos y cada uno de los oficiales de vuestro navío habían sido elegidos por la iglesia para servir sus planes , al igual que todos los miembros de la tripulación . </s>
+<s> - ¡ pero qué me dices ! </s>
+<s> - no lo dudéis en absoluto , que bien refiero la verdad . </s>
+<s> no descubrí estas cosas en seguida , pero al final lo supe todo . </s>
+<s> ¿ me mandasteis decir a través del comandante del barco que en cuanto regresase a vuestro lado con las provisiones partiríais de cádiz ? … </s>
+<s> - ¡ cádiz ! </s>
+<s> ¡ nunca he estado en cádiz ! </s>
+<s> - sigo . </s>
+<s> ¿ que partiríais de cádiz en un crucero por mares lejanos durante tiempo indeterminado , en pro de la salud de vuestra familia ? </s>
+<s> ¿ me enviasteis ese mensaje ? </s>
+<s> - claro que no . </s>
+<s> te habría escrito , ¿ no te parece ? </s>
+<s> - naturalmente . </s>
+<s> por eso me inquieté y comencé a sospechar . </s>
+<s> cuando el comandante zarpó de nuevo , me las arreglé para colar un espía entre la tripulación . </s>
+<s> desde entonces no he tenido noticias del navío ni del espía . </s>
+<s> me di un plazo de dos semanas para recibir noticias vuestras . </s>
+<s> luego decidí enviar un barco a cádiz . </s>
+<s> una razón me lo impidió . </s>
+<s> - ¿ qué razón ? </s>
+<s> - ¡ que nuestra marina desapareció repentina y misteriosamente ! </s>
+<s> de manera igualmente repentina y misteriosa cesaron los servicios de ferrocarril , de teléfono y de telégrafo ; los empleados abandonaron sus puestos , los postes fueron derribados , la iglesia proscribió el uso de luz eléctrica . </s>
+<s> tuve que ponerme en acción , y sin perder tiempo . </s>
+<s> vuestra vida no corría peligro ; con excepción de merlín , ninguna persona en estos reinos se arriesgaría a tocar a un mago tan poderoso como vuestra merced sin contar con el respaldo de diez mil hombres . </s>
+<s> yo no tenía otra cosa que hacer salvo asegurarme de que los preparativos estuviesen lo mejor dispuestos posible para el momento de vuestro regreso . </s>
+<s> también yo me sentía a salvo , pues nadie estaría muy interesado en hostigar a uno de vuestros predilectos . </s>
+<s> así que lo que he hecho es esto : de nuestras distintas fábricas elegí a los hombres , quiero decir , a los muchachos , de cuya fidelidad me sentiría seguro en cualquier circunstancia , los reuní en secreto y les impartí las instrucciones necesarias . </s>
+<s> en total son cincuenta y dos , ninguno tiene menos de catorce años y ninguno más de diecisiete . </s>
+<s> - ¿ y por qué elegiste muchachos ? </s>
+<s> - porque todos los demás nacieron en una atmósfera de superstición , y se criaron inmersos en ella . </s>
+<s> está en su sangre y en sus huesos . </s>
+<s> pensamos que con la educación la habíamos eliminado ; ellos también lo pensaban , pero el entredicho despertó sus antiguas creencias , como el estallido de un trueno . </s>
+<s> fue una revelación para ellos y una revelación para mí . </s>
+<s> con los muchachos es diferente . </s>
+<s> los que han estado bajo nuestra tutela de siete a diez años no han tenido conocimiento de los terrores de la iglesia , y de entre ellos reuní a mis cincuenta y dos . </s>
+<s> el paso siguiente fue realizar una visita privada a la vieja caverna de merlín , no la pequeña , sino la grande … </s>
+<s> - sí , aquella donde instalamos secretamente nuestra primera gran planta eléctrica cuando yo preparaba un milagro . </s>
+<s> - justamente . </s>
+<s> y como en aquel entonces no fue necesario obrar el milagro me pareció que sería una buena idea utilizar la planta ahora . </s>
+<s> he llenado la caverna con provisiones suficientes para resistir un asedio … </s>
+<s> - muy buena idea , ¡ magnífica idea ! </s>
+<s> - así me parece . </s>
+<s> dejé a cuatro de los muchachos como guardias … en el interior de la caverna , donde no podrían ser vistos . </s>
+<s> no se le haría daño a nadie … que estuviese afuera , pero si alguno intentaba entrar … , bueno , ¡ no lo volvería a intentar ! </s>
+<s> luego fui a las colinas , excavé y corté el cable secreto que conectaba vuestro dormitorio con los cables que conducen a los depósitos de dinamita situados debajo de todos nuestros talleres , almacenes , fábricas y canteras , y alrededor de la medianoche mis muchachos y yo conectamos el cable con la caverna , y nadie más que vos y yo sabemos dónde se encuentra el otro extremo . </s>
+<s> lo tendimos bajo tierra , por supuesto , y en un par de horas habíamos terminado . </s>
+<s> ya no tendremos necesidad de salir de la fortaleza cuando queramos hacer volar por los aires nuestra civilización . </s>
+<s> - ha sido una medida muy acertada , clarence . </s>
+<s> lo más natural , desde luego , y una necesidad militar en el actual estado de cosas , después de tantos cambios . </s>
+<s> bueno , ¡ pero qué cambios se han producido ! </s>
+<s> pensábamos que tarde o temprano seríamos sitiados en el palacio , pero … de cualquier modo , continúa . </s>
+<s> - seguidamente construimos una cerca de alambre . </s>
+<s> - ¿ una cerca de alambre ? </s>
+<s> - sí , vos mismo hicisteis una sugerencia hace dos o tres años . </s>
+<s> - ah , ahora lo recuerdo … </s>
+<s> aquella vez que la iglesia pretendió medir fuerzas con nosotros por primera vez , y al cabo de un tiempo decidió esperar una ocasión más propicia . </s>
+<s> bueno , ¿ y cómo has dispuesto la cerca ? </s>
+<s> - colocamos doce alambres enormemente resistentes ( descubiertos , sin aislante ) a partir de una gran dinamo situada en la caverna , una dinamo sin escobillas , excepto un polo positivo y otro negativo . </s>
+<s> - sí , es correcto . </s>
+<s> - los alambres salen de la caverna y rodean un círculo de terreno de unos cien metros de diámetro ; son doce cercas independientes , a unos tres metros y medio de distancia unas de otras , o sea , que forman doce círculos concéntricos , y sus extremos regresan a la caverna . </s>
+<s> - correcto también . </s>
+<s> continúa . </s>
+<s> - las cercas están sujetas a pesados postes de roble , separados entre sí poco más de un metro , y clavados un metro y medio en la tierra . </s>
+<s> - ¡ perfecto ! </s>
+<s> - sí . </s>
+<s> los alambres no tienen conexión terrestre fuera de la caverna . </s>
+<s> salen de la escobilla positiva de la dinamo ; sólo hay una conexión terrestre a partir de la escobilla negativa ; los otros extremos del alambre regresan a la caverna y cada uno de ellos está conectado a tierra independientemente . </s>
+<s> - no , no ; así no puede ser . </s>
+<s> - ¿ por qué no ? </s>
+<s> - demasiado caro . </s>
+<s> un despilfarro de fuerza . </s>
+<s> no necesitas otra conexión con tierra que la de la escobilla negativa . </s>
+<s> el otro extremo de cada alambre debe traerse de regreso a la caverna , y debe ser sujetado de manera independiente , sin conexión con tierra . </s>
+<s> piensa ahora en todo lo que se podría ahorrar : una carga de caballería se arroja contra la cerca ; pues bien , no estás consumiendo energía , no estás gastando dinero , pues sólo hay una conexión con tierra hasta el momento en que los caballeros choquen con el alambre . </s>
+<s> en ese momento formarán una conexión con la escobilla negativa a través de la tierra y caerán todos muertos . </s>
+<s> ¿ no lo ves ? … </s>
+<s> no utilizarás energía hasta el instante en que sea necesario . </s>
+<s> tienes tus rayos listos para entrar en acción , como una pistola cargada , pero no te cuesta un centavo hasta el momento en que provoques la detonación . </s>
+<s> ah , sí , la conexión con tierra individual … </s>
+<s> - ¡ pues claro ! </s>
+<s> no sé cómo se me pasó por alto . </s>
+<s> no sólo es más barato , sino que es más eficaz ; no pasa nada si se rompen o se enredan los alambres . </s>
+<s> - no ; especialmente si tenemos un indicador y podemos desconectar el alambre que ha fallado . </s>
+<s> bien , continúa . </s>
+<s> ¿ armas ? </s>
+<s> - sí , ya está dispuesto . </s>
+<s> en el centro del círculo interior , sobre una espaciosa plataforma a dos metros de altura , reuní una batería de trece ametralladoras , con abundante munición . </s>
+<s> - perfecto . </s>
+<s> así se podrán dominar todos los puntos de acceso , y cuando lleguen los caballeros de la iglesia , ¡ menudo jolgorio se va a armar ! </s>
+<s> ¿ y la cresta del precipicio que da sobre la caverna ? … </s>
+<s> - he colocado allí una cerca de alambre y una ametralladora . </s>
+<s> desde ese punto no podrán lanzarnos rocas . </s>
+<s> - bien , ¿ y los torpedos de dinamita con cilindros de cristal ? </s>
+<s> - también me he ocupado de ellos . </s>
+<s> el más hermoso jardín que jamás se ha plantado . </s>
+<s> forman un cinturón de unos quince metros de ancho , y rodean la otra cerca , a una distancia de cien metros de ella … </s>
+<s> es una especie de terreno neutral . </s>
+<s> no hay un solo metro cuadrado en todo aquel cinturón que no cuente con un torpedo . </s>
+<s> los dejamos en tierra ylos cubrimos con una capa de arena . </s>
+<s> es un jardín de apariencia muy inocente pero si a alguien se le ocurre hurgar un poco ya veréis lo que pasa . </s>
+<s> - ¿ has ensayado los torpedos ? </s>
+<s> - bueno , pensaba hacerlo , pero … </s>
+<s> - ¿ pero qué ? </s>
+<s> es un enorme descuido no someterlos a … </s>
+<s> - ¿ una prueba ? </s>
+<s> sí , ya lo sé . </s>
+<s> pero funcionan de maravilla . </s>
+<s> coloqué un par de ellos en el camino público que pasa detrás de nuestras líneas , y ya han sido probados . </s>
+<s> - ah , bueno , eso cambia las cosas . </s>
+<s> ¿ quién se encargó de hacerlo ? </s>
+<s> - una comisión de la iglesia . </s>
+<s> - ¡ qué amables ! </s>
+<s> - sí , vinieron a ordenarnos que nos rindiéramos . </s>
+<s> veréis , realmente no venían a probar los torpedos . </s>
+<s> ocurrió accidentalmente . </s>
+<s> - ¿ presentó un informe la comisión ? </s>
+<s> - sí , en efecto . </s>
+<s> y se oyó en dos kilómetros a la redonda . </s>
+<s> - ¿ unánime ? </s>
+<s> - así lo parecía . </s>
+<s> después de eso , y como medida de protección para futuras comisiones , he hecho colocar avisos . </s>
+<s> desde entonces no hemos tenido más intrusos . </s>
+<s> - clarence , has trabajado muchísimo , y lo has hecho estupendamente . </s>
+<s> - teníamos un montón de tiempo . </s>
+<s> pudimos trabajar sin prisas . </s>
+<s> permanecimos un rato en silencio , pensando . </s>
+<s> una vez tomada mi decisión le dije : </s>
+<s> - sí , todo está listo , todo se encuentra en orden , no falta ningún detalle . </s>
+<s> ya sé lo que tenemos que hacer . </s>
+<s> - también yo : sentarnos a esperar . </s>
+<s> - ¡ te equivocas ! </s>
+<s> ¡ levantarnos y atacar ! </s>
+<s> - ¿ habláis en serio ? </s>
+<s> - claro que sí . </s>
+<s> lo mío no es la defensa , sino el ataque . </s>
+<s> quiero decir , cuando las cartas que tengo son lo suficientemente buenas … , casi tan buenas como las del enemigo . </s>
+<s> ah , sí , nos levantaremos y atacaremos . </s>
+<s> así debemos jugar . </s>
+<s> - cien a uno que tenéis razón . </s>
+<s> ¿ cuándo comienza la actuación ? </s>
+<s> - ¡ ahora ! </s>
+<s> proclamaremos la república . </s>
+<s> - bueno , no hay duda de que eso precipitará los acontecimientos . </s>
+<s> - los pondrá al rojo vivo , te lo aseguro . </s>
+<s> antes de mañana al mediodía toda inglaterra será un avispero , si la iglesia no ha perdido su astucia . </s>
+<s> y sabemos que no la ha perdido . </s>
+<s> ahora escribe lo que te voy a dictar : </s>
+<s> se hace saber a todos . </s>
+<s> considerando que el rey ha muerto sin dejar heredero , es mi deber continuar ejerciendo la autoridad ejecutiva de la que he sido investido , hasta que un nuevo gobierno haya sido creado y entre en funcionamiento . </s>
+<s> la monarquía ha caducado , ya no existe . </s>
+<s> por consiguiente , todo el poder político regresa a su fuente original , la gente de la nación . </s>
+<s> junto con la monarquía perecen sus numerosos apéndices ; por lo tanto , dejan de existir la nobleza , las clases privilegiadas y la iglesia oficial . </s>
+<s> a partir de ahora todos los hombres son exactamente iguales , se encuentran en un mismo nivel y su religión es libre . </s>
+<s> por medio de la presente , se proclama una república como el estado natural de la nación , al desaparecer toda otra autoridad . </s>
+<s> es deber del pueblo de inglaterra reunirse inmediatamente y celebrar una elección para nombrar sus representantes y depositar en sus manos el gobierno . </s>
+<s> firmé « el jefe » , y junto a la fecha añadí : « en la cueva de merlín » . </s>
+<s> - ¡ córcholis ! - dijo clarence - . </s>
+<s> eso les indicará dónde estamos ; es como una invitación a que nos visiten en seguida . </s>
+<s> - de eso se trata . </s>
+<s> con la proclama nos anotamos un tanto , y ahora es su turno . </s>
+<s> manda que se componga el texto , lo impriman y lo coloquen por todas partes , cuanto antes . </s>
+<s> luego procura tener listas dos bicicletas al pie de la colina , y entonces , a la caverna de merlín a toda mecha . </s>
+<s> - estaré listo en diez minutos . </s>
+<s> ¡ qué ciclón se va a producir mañana cuando comience a trabajar este pedazo de papel ! … </s>
+<s> realmente es agradable este viejo palacio ; me pregunto si alguna vez volveremos a … , pero olvidaos de ello . </s>
+<s> interior de la caverna de merlín . </s>
+<s> clarence , yo y cincuenta y dos jóvenes ingleses , despiertos , brillantes , instruidos y de mente pura . </s>
+<s> al amanecer había enviado orden a las fábricas y a todas mis empresas y proyectos importantes para que dejasen de trabajar , desalojaran las instalaciones y se retirasen a una distancia prudente , pues todo iba a saltar por los aires tras la explosión de las minas secretas , « y no especificándose en qué momento ocurrirá , deben evacuarse de inmediato » . </s>
+<s> aquella gente me conocía y tenía confianza en mi palabra . </s>
+<s> desalojarían sin perder un minuto , yyo podría tomarme mi tiempo para fijar la fecha de la explosión . </s>
+<s> ni a uno solo de ellos se le ocurriría merodear por allí mientras la explosión estuviese pendiente , aunque transcurriese un siglo entero . </s>
+<s> esperamos una semana . </s>
+<s> no me aburrí durante esos días , pues dediqué todo el tiempo a escribir . </s>
+<s> en los primeros días pasé este viejo diario a la forma narrativa . </s>
+<s> sólo me faltaba un capítulo para ponerlo al día . </s>
+<s> el resto de la semana lo ocupé en escribir cartas a mi mujer . </s>
+<s> me había acostumbrado a escribirle a sandy todos los días durante las temporadas en las que estábamos separados , y seguía haciéndolo por amor a la costumbre y por amor a ella , aunque ahora no pudiese dar salida a las cartas una vez escritas . </s>
+<s> pero me ayudaba a pasar el tiempo , ¿ sabéis ? , era casi como un diálogo , como si estuviese diciendo : « sandy , qué bien lo pasaríamos si tú y hola operadora estuvieseis aquí en la caverna , en lugar de estar sólo vuestras fotografías » . </s>
+<s> y entonces me imaginaba al bebé balbuciendo una especie de respuesta con los puños en la boca , recostado sobre las rodillas de su madre , que sonreiría embelesada , haciéndole cosquillas bajo la barbilla para que riese , y dedicándome de vez en cuando un comentario , etcétera . </s>
+<s> bueno , podría seguir así indefinidamente , pluma en mano , horas y horas . </s>
+<s> era casi como si estuviésemos todos juntos de nuevo . </s>
+<s> cuando caía la noche enviaba a los espías para que me trajesen noticias . </s>
+<s> sus informes sobre la situación se hacían cada vez más impresionantes . </s>
+<s> las hordas se iban reuniendo , iban creciendo ; por todas las carreteras y caminos de inglaterra cabalgaban los caballeros , y con ellos venían los curas , animando a los primeros cruzados , combatientes en esta guerra de la iglesia . </s>
+<s> todos los estamentos nobiliarios , altos y bajos , y las familias hacendadas se habían puesto en camino . </s>
+<s> nosotros ya lo habíamos previsto . íbamos a dejar tan menguadas estas especies que la gente no tendría más remedio que dar un paso hacia adelante y proclamar la república y … </s>
+<s> ¡ pero qué burro había sido ! </s>
+<s> hacia finales de aquella semana empecé a comprender cuál era la triste y desalentadora realidad : las masas del país habían lanzado sus gorras al viento y vitoreado la república el primer día , ¡ y ahí se había terminado todo ! </s>
+<s> entonces la iglesia , los nobles y las familias más prósperas habían fruncido el ceño majestuoso , desaprobadoramente , ¡ dejándolos convertidos en ovejas ! </s>
+<s> desde ese momento las ovejas habían comenzado a volver al redil , es decir , a los campamentos , para ofrecer sus despreciables vidas y su valiosa lana en favor de la « justa causa » . </s>
+<s> ¡ atiza ! </s>
+<s> si hasta los mismos hombres que hacía poco eran esclavos apoyaban la « justa causa » , y la glorificaban , rezaban por ella , y por ella chorreaban babas sentimentales , lo mismo que la gente común . </s>
+<s> ¡ imaginaos qué porquería humana ! </s>
+<s> ¡ imaginaos qué insensatez ! </s>
+<s> ahora se escuchaba por todas partes « muerte a la república » , y ni una sola voz disidente . </s>
+<s> inglaterra entera marchaba contra nosotros . </s>
+<s> verdaderamente , no me lo hubiera imaginado nunca . </s>
+<s> escrutaba a mis cincuenta y dos muchachos minuciosamente ; observaba sus caras , su forma de caminar , todas aquellas actitudes inconscientes que constituyen un lenguaje , un lenguaje que nos delata en las situaciones de emergencia , cuando tenemos secretos que no quisiéramos desvelar . </s>
+<s> sabía que un único pensamiento se había adueñado de sus mentes y de sus corazones . </s>
+<s> ¡ inglaterra entera marcha contra nosotros ! </s>
+<s> y con cada repetición esta idea se hacía más insistente y se fijaba con mayor fuerza en su imaginación , de tal manera que no los abandonaba ni siquiera cuando dormían , y hasta los difusos y fugaces personajes de sus sueños repetían : « inglaterra entera , inglaterra entera marcha contra nosotros » . </s>
+<s> sabía que todo esto ocurriría , que la presión acabaría siendo tan fuerte que forzosamente llegaría el momento en que tendrían que expresarlo y , por tanto , yo debía tener una respuesta preparada para ese momento , una respuesta tranquilizadora , escogida con sumo cuidado . </s>
+<s> estaba en lo cierto . </s>
+<s> el momento llegó . </s>
+<s> tenían que decirlo . </s>
+<s> pobres muchachos , daba pena verlos . </s>
+<s> ¡ estaban tan pálidos , tan agotados y preocupados ! </s>
+<s> en un principio su portavoz parecía haberse quedado sin voz y no encontraba las palabras . </s>
+<s> esto fue lo que dijo finalmente , en el pulido inglés moderno que se enseñaba en mis escuelas : </s>
+<s> - hemos intentado olvidarnos del hecho de que somos muchachos ingleses . </s>
+<s> hemos hecho un esfuerzo por anteponer la razón al sentimiento y el deber al amor . </s>
+<s> nuestras mentes lo comprenden , pero el corazón nos lo reprocha . </s>
+<s> mientras sólo se trataba de la nobleza y los hacendados , de los veinticinco o treinta mil caballeros que habían sobrevivido a anteriores guerras , todos estábamos de acuerdo y no teníamos ninguna duda al respecto . </s>
+<s> todos y cada uno de estos cincuenta y dos muchachos que tenéis delante pensaron : « ellos mismos lo han querido » . </s>
+<s> pero ahora , pensadlo bien , la cuestión es muy distinta , inglaterra entera marcha contra nosotros . </s>
+<s> señor , os rogamos que lo consideréis y reflexionéis ; estas gentes son nuestras gentes , carne de nuestra carne y sangre de nuestra sangre ; los queremos . </s>
+<s> ¡ no nos pidáis que destrocemos nuestra propia nación ! </s>
+<s> bien , esto demuestra la importancia de considerar las cosas con antelación y estar preparado cuando algo sucede . </s>
+<s> si no lo hubiese previsto todo , el muchacho me hubiese dejado sin habla . </s>
+<s> no habría tenido qué responderle . </s>
+<s> pero como estaba preparado pude responder : </s>
+<s> - muchacho , vuestros corazones no se equivocan , habéis pensado lo que teníais que pensar y habéis hecho lo que teníais que hacer . </s>
+<s> sois ingleses , lo seguiréis siendo y no mancillaréis el renombre de vuestra patria . </s>
+<s> no tenéis por qué preocuparos ; dejad que descansen vuestras mentes . </s>
+<s> pensad sólo en esto : mientras inglaterra entera marcha contra nosotros , ¿ quién avanza en la vanguardia ? </s>
+<s> ¿ quién , según las reglas más elementales de la guerra , irá en la delantera ? </s>
+<s> contestadme . </s>
+<s> - las huestes de caballeros montados y recubiertos de acero . </s>
+<s> - ¡ así es ! </s>
+<s> son fácilmente unos treinta mil . </s>
+<s> cubrirán varios acres . </s>
+<s> ahora escuchadme : ellos , única y exclusivamente ellos , llegarán hasta el cinturón de arena . </s>
+<s> ¡ ese sí que será un episodio ! </s>
+<s> inmediatamente después , la multitud de civiles abandonará sus posiciones yvolverá a ocuparse de sus negocios . </s>
+<s> sólo los nobles y los ricos pueden hacerse caballeros , así que después del episodio que os digo serán solamente ellos quienes bailen a nuestro compás . </s>
+<s> es absolutamente cierto que sólo tendremos que luchar contra estos treinta mil caballeros . </s>
+<s> ahora manifestaos y se hará como decidáis . </s>
+<s> ¿ debemos evitar la batalla y retirarnos del campo ? </s>
+<s> - ¡ ¡ ¡ no ! ! ! </s>
+<s> el grito fue unánime y sincero . </s>
+<s> - llenéis … , tenéis … , bueno , tenéis miedo de esos treinta mil caballeros ? </s>
+<s> la broma provocó una buena risotada , las dudas de los muchachos se esfumaron y todos se dirigieron a ocupar sus puestos de buen humor . </s>
+<s> verdaderamente eran cincuenta y dos chicos estupendos y tan hermosos como señoritas . </s>
+<s> ahora sí que estaba listo para hacerle frente al enemigo . </s>
+<s> cuando llegase el gran día nos encontraría en nuestros puestos . </s>
+<s> y el gran día llegó . </s>
+<s> al amanecer , el centinela que hacía la guardia en el corral llegó a la cueva con noticias de una mancha negra que avanzaba en el horizonte y de un sonido distante que él creía identificar como de marchas militares . </s>
+<s> después de desayunar les solté a los muchachos un pequeño discurso y luego envié un destacamento , mandado por clarence , para ocuparse de la batería . </s>
+<s> cuando , al poco tiempo , el sol comenzó a enviar sus espléndidos rayos sobre la tierra , vimos cómo las huestes se movían lentamente hacia nosotros con el impulso constante y acompasado de las olas del mar . </s>
+<s> a medida que se acercaban , su aspecto se hacía más y más sobrecogedor . </s>
+<s> sí ; se diría que inglaterra entera estaba allí . </s>
+<s> pronto pudimos ver los innumerables estandartes ondeando al viento , al tiempo que el sol caía sobre aquel mar de armaduras haciéndolas resplandecer . </s>
+<s> era un panorama soberbio ; jamás había visto algo que pudiese superarlo . </s>
+<s> finalmente , pudimos distinguir los detalles . </s>
+<s> todas las líneas delanteras - imposible calcular su amplitud - estaban integradas por hombres a caballo , caballeros empenachados y cubiertos por armaduras . </s>
+<s> de repente , se dejó oír el estruendo de las trompetas y aquel lento avance se convirtió en un galope , y entonces … , bueno , ¡ eso habría que haberlo visto ! </s>
+<s> la inmensa ola en forma de herradura se lanzó al ataque … , acercándose al cinturón de arena … </s>
+<s> se me cortó la respiración ; estaban cada vez más y más cerca , hasta que la franja de verde césped que lindaba con el cinturón amarillo fue tan estrecha que se convirtió en una delgada cinta frente a los caballos … , y un instante después desapareció bajo sus cascos . </s>
+<s> ¡ cielo santo ! </s>
+<s> toda la vanguardia salió disparada a las alturas con un bramido y se convirtió en una caótica tempestad de trapos y fragmentos , mientras a lo largo del terreno se extendía una espesa columna de humo que escondía de nuestra vista lo que había quedado de toda aquella multitud . </s>
+<s> había llegado la hora de poner en marcha el segundo paso de nuestro plan de acción . </s>
+<s> pulsé un botón y al instante inglaterra entera quedó descoyuntada . </s>
+<s> con esta explosión volaron por los aires todas nuestras nobles fábricas de civilización y desaparecieron de la faz de la tierra . </s>
+<s> era una pena , pero tenía que hacerlo . </s>
+<s> no podíamos permitir que el enemigo utilizase nuestras propias armas contra nosotros . </s>
+<s> a esto siguió uno de los cuartos de hora más aburridos que haya soportado nunca . </s>
+<s> esperamos en una silenciosa soledad , aislados por nuestros círculos de alambre y por la densa cortina de humo que se levantaba en la distancia . </s>
+<s> no podíamos ver nada por encima de la barrera de humo , ni tampoco a través de ella . </s>
+<s> pero , finalmente , comenzó a disiparse , perezosamente , y después de otro cuarto de hora el horizonte apareció despejado y pudimos satisfacer nuestra curiosidad . </s>
+<s> ¡ ni una criatura viviente a la vista ! </s>
+<s> entonces nos dimos cuenta de que nuestras defensas se habían visto reforzadas : la dinamita había abierto a nuestro alrededor una zanja de más de treinta metros de ancho , formando a ambos lados de la misma un terraplén de unos ocho metros . </s>
+<s> en lo que se refiere a pérdidas humanas , era algo abismal . </s>
+<s> imposible de calcular las víctimas . </s>
+<s> desde luego , no pudimos contar los muertos , ya que no podía hablarse de individuos , sino de una homogénea masa protoplasmática , con aleaciones de hierro y de botones . </s>
+<s> aunque no se veía rastro de vida , en la retaguardia tenía que haber heridos que habrían sido evacuados del campo de batalla al abrigo de la cortina de humo . </s>
+<s> también tenía que haber enfermos ; siempre los hay después de un episodio de este tipo , pero no quedarían refuerzos , éste era el último reducto de la caballería andante de inglaterra ; era todo lo que había sobrevivido a las devastadoras guerras recientes . </s>
+<s> confiaba por ello en que la mayor fuerza que podría ser enviada contra nosotros en el futuro sería insignificante , quiero decir , en cuanto a caballeros andantes . </s>
+<s> por tanto , dirigí a mi ejército una proclama de felicitación en estos términos : </s>
+<s> soldados , campeones de la igualdad y de la libertad humana . </s>
+<s> ¡ vuestro general os saluda ! </s>
+<s> obnubilado por el orgullo de su fuerza y la vanidad de su renombre , el arrogante enemigo se atrevió a desafiaros . </s>
+<s> pero estabais preparados . </s>
+<s> el conflicto fue breve y redundó en gloria vuestra . </s>
+<s> esta resonante victoria no tiene par en la historia , al haberse llevado a cabo sin pérdida alguna de nuestra parte . </s>
+<s> el recuerdo de la batalla del cinturón de arena permanecerá en la memoria de los hombres mientras los planetas sigan girando dentro de sus órbitas . </s>
+<s> lo leí con propiedad y conseguí una salva de aplausos que me fue muy grata . </s>
+<s> rematé con los siguientes comentarios : - la guerra contra la nación inglesa , como nación , se da por concluida . </s>
+<s> la nación se ha retirado del campo de batalla y de la guerra . </s>
+<s> antes de que pueda ser persuadida para volver a las armas , la guerra habrá cesado . </s>
+<s> será ésta la única campaña que se libre . </s>
+<s> y será breve ; la más breve de la historia . </s>
+<s> pero también la más destructiva en cuanto a vidas humanas se refiere , considerándola desde el punto de vista de víctimas en proporción con el número de combatientes . </s>
+<s> con la nación ya hemos terminado ; en adelante nos ocuparemos exclusivamente de los caballeros . </s>
+<s> los caballeros ingleses pueden ser aniquilados , pero no conquistados . </s>
+<s> somos conscientes de lo que se avecina . </s>
+<s> mientras uno solo de estos hombres siga con vida , nuestra tarea no habrá terminado , y la guerra no se dará por finalizada . </s>
+<s> los mataremos a todos . </s>
+<s> ( un sonoro y prolongado aplauso . ) </s>
+<s> coloqué vigías en los terraplenes que la explosión de la dinamita había formado alrededor de nuestras líneas : tan sólo a un par de muchachos para que nos alertasen cuando apareciese de nuevo el enemigo . </s>
+<s> a continuación envié a un ingeniero con cuarenta hombres a un punto justo al sur de nuestras líneas para que desviasen un arroyo de montaña y lo hiciesen pasar por nuestro sitio , de modo que en caso de emergencia pudiésemos utilizarlo inmediatamente . </s>
+<s> se dividió a los cuarenta hombres en dos relevos , de veinte cada uno , que se sustituían cada dos horas . </s>
+<s> en el plazo de diez horas el trabajo estuvo terminado . </s>
+<s> cuando caía la noche retiré los vigías . </s>
+<s> el que había estado oteando el norte dio parte de un campamento que tan sólo podía ser detectado con la ayuda de prismáticos . </s>
+<s> también nos informó que varios caballeros habían estado explorando el terreno y que habían obligado a algunas cabezas de ganado a cruzar nuestras líneas , pero que ellos no se habían atrevido a acercarse . </s>
+<s> era justamente lo que yo había anticipado . </s>
+<s> nos estaban tanteando : querían saber si volveríamos a arrojar sobre ellos aquel terror rojo . </s>
+<s> probablemente se mostrarían más audaces durante la noche . </s>
+<s> creía saber ya lo que se proponían hacer , precisamente lo mismo que intentaría yo si me encontrase en su situación y fuese tan ignorante como ellos . </s>
+<s> se lo comenté a clarence . </s>
+<s> - creo que tenéis razón - dijo - ; sería el curso de acción más obvio . </s>
+<s> - pues bien - dije - , si lo intentan , están perdidos . </s>
+<s> - ya lo creo . </s>
+<s> - no tendrán ni la más mínima oportunidad . </s>
+<s> - desde luego que no . </s>
+<s> - es pavoroso , clarence . </s>
+<s> ¡ qué lástima me da ! </s>
+<s> el asunto me preocupaba de tal manera que no conseguía dejar de darle vueltas . </s>
+<s> al final , y para acallar mi conciencia , escribí el siguiente mensaje , destinado a los caballeros : </s>
+<s> lucháis en vano . </s>
+<s> conocemos vuestras fuerzas , si es que pueden denominarse así . </s>
+<s> sabemos que para enfrentaros podríais reunir a lo sumo veinticinco mil hombres . </s>
+<s> por consiguiente , no tenéis ni la más mínima oportunidad . </s>
+<s> reflexionad ; estamos bien equipados , bien parapetados y somos cincuenta y cuatro . </s>
+<s> ¿ cincuenta y cuatro qué ? </s>
+<s> ¿ hombres ? </s>
+<s> no , ¡ mentes ! </s>
+<s> las mentes más capaces que existen en el mundo , una fuerza contra la cual la simple fuerza animal no tiene más esperanzas de triunfar que las que tienen las indolentes olas del mar de prevalecer sobre los muros de granito de las costas de inglaterra . </s>
+<s> quedáis advertidos . </s>
+<s> os estamos ofreciendo vuestras vidas ; en nombre de vuestras familias , no lo rechacéis . </s>
+<s> esta es la última oportunidad que os damos ; abandonad las armas ; rendíos incondicionalmente a la república y todo seráperdonado . </s>
+<s> se lo di a clarence y le comuniqué que me proponía enviarlo con un mensajero que portase una bandera de tregua . </s>
+<s> se rió con esa risa que le caracterizaba y dijo : </s>
+<s> - tengo la impresión de que nunca llegaréis a entender completamente cómo son estos nobles . </s>
+<s> vamos a ahorrarnos tiempo y molestias . </s>
+<s> imaginad que soy el comandante de los caballeros . </s>
+<s> ahora bien , vos sois el portador de la bandera blanca que viene a entregar el mensaje y yo he de daros la respuesta . </s>
+<s> decidí seguirle la corriente . </s>
+<s> me aproximé a la imaginaria guardia de los soldados enemigos , saqué mi nota y la leí . </s>
+<s> por toda respuesta , clarence me arrebató el papel de las manos , frunció los labios con desdén y dijo con increíble desprecio : </s>
+<s> - descuartizad a este animal , y devolvedlo en una cesta al mal nacido granuja que lo ha enviado . </s>
+<s> ¡ no hay otra respuesta ! </s>
+<s> ¡ qué poco vale la teoría cuando se confronta con la realidad ! </s>
+<s> y esto no era otra cosa que la pura realidad . </s>
+<s> era exactamente lo que habría ocurrido , y no hay más vueltas de hoja . </s>
+<s> rompí el papel y concedí a mis inoportunos sentimentalismos un eterno descanso . </s>
+<s> y en seguida , de vuelta al trabajo . </s>
+<s> comprobé el funcionamiento de las señales eléctricas que iban desde la plataforma de ametralladoras hasta la caverna y me aseguré de que todo estuviese en orden . </s>
+<s> verifiqué una y otra vez las que activaban las cercas y mediante las cuales podía enviar e interrumpir a voluntad la corriente eléctrica de cada cerca , independientemente de las otras . </s>
+<s> dejé el dispositivo de conexión al mando de tres de mis mejores muchachos , que se alternaban para hacer la guardia durante la noche , en turnos de dos horas , y que estaban alertas para obedecer con presteza mi señal en caso de que se presentase la ocasión - tres disparos de revólver en rápida sucesión - . </s>
+<s> se prescindió de la vigilancia nocturna y se dejó desierto el corral . </s>
+<s> impartí órdenes para que se mantuviese él silencio en la caverna y se redujesen las luces a su intensidad mínima . </s>
+<s> en cuanto anocheció del todo corté la corriente de las cercas y a tientas llegué hasta el terraplén que bordeaba nuestro lado de la zanja de dinamita . </s>
+<s> me arrastré cautelosamente hasta la cima y me tendí sobre la pendiente para vigilar . </s>
+<s> pero estaba tan oscuro que no se veía nada . </s>
+<s> tampoco se oía sonido alguno . </s>
+<s> reinaba una calma mortal . </s>
+<s> en realidad , sólo me llegaban los típicos sonidos del campo - el batir de alas de los pájaros nocturnos el zumbido de los insectos , el lejano ladrido de algún perro y el tranquilo mugir del ganado en la distancia - , pero éstos , lejos de romper la calma , la hacían más intensa , añadiendo además una ominosa melancolía . </s>
+<s> al cabo de un rato dejé de inspeccionar , pues la noche era demasiado negra , pero mantuve mis oídos alerta al mínimo ruido que juzgase sospechoso , ya que tenía la sensación de que era sólo cuestión de esperar . </s>
+<s> sin embargo , la espera fue larga . </s>
+<s> al final conseguí distinguir lo que bien podrían denominarse destellos de sonidos , un ruido sordo y confuso como de metal . </s>
+<s> entonces agucé mis oídos al máximo y contuve la respiración , pues era todo lo que había estado esperando . </s>
+<s> el sonido se intensificaba , se hacía más cercano … </s>
+<s> procedía del norte . </s>
+<s> poco tiempo después lo oí a mi altura , sobre aquella especie de muro que había formado el terraplén y justo enfrente de mí , a unos cien pasos de distancia . </s>
+<s> en seguida me pareció ver una hilera de puntos negros en lo alto de esa cima . </s>
+<s> ¿ cabezas humanas ? </s>
+<s> no podía afirmarlo , quizá no fuese nada ; no se puede fiar uno de la vista cuando la imaginación se desata . </s>
+<s> de cualquier manera , la cuestión se dilucidó pronto . </s>
+<s> oí cómo aquel ruido metálico descendía hasta la zanja . </s>
+<s> fue aumentando y extendiéndose . </s>
+<s> tuve entonces la certeza de que una horda armada estaba acuartelándose en la zanja . </s>
+<s> definitivamente nos estaban preparando una fiesta sorpresa . </s>
+<s> tendríamos entretenimiento hacia el amanecer , quizá antes . </s>
+<s> me abrí paso entre las tinieblas en dirección al campamento ; había visto suficiente . </s>
+<s> fui hasta la plataforma y di la señal para que activasen la corriente en las dos cercas interiores . </s>
+<s> luego me dirigí a la caverna , donde pude constatar que todo estaba en su sitio y que todo el mundo dormía , a excepción del vigía nocturno . </s>
+<s> desperté a clarence y le conté que la gran zanja se estaba llenando de hombres y que sospechaba que todos los caballeros avanzaban hacia nosotros al mismo tiempo . </s>
+<s> mi opinión era que , en cuanto amaneciese , los miles de caballeros atrincherados en la zanja se abalanzarían sobre el terraplén para asaltarnos y éstos serían seguidos de inmediato por el resto del ejército . </s>
+<s> dijo clarence : </s>
+<s> - enviarán a uno o dos exploradores que , amparados en la oscuridad , harán una inspección preliminar . </s>
+<s> ¿ por qué no cortar la corriente de las cercas exteriores y darles una oportunidad de que lo hagan ? </s>
+<s> - ya lo he hecho , clarence . </s>
+<s> ¿ me habéis visto actuar alguna vez de manera poco hospitalaria ? </s>
+<s> - no ; verdaderamente tenéis un buen corazón . </s>
+<s> me gustaría ir y … </s>
+<s> - y formar parte del comité de recepción . </s>
+<s> yo también iré . </s>
+<s> cruzamos el corral y nos tendimos uno al lado del otro entre las dos cercas interiores . </s>
+<s> la tenue luz de la caverna había distorsionado un tanto nuestra visión , pero el foco comenzó a regularse por sí mismo al instante y pronto estuvo totalmente adaptado a las nuevas circunstancias . </s>
+<s> aunque habíamos hecho el recorrido a tientas , ahora ya distinguíamos los postes de las cercas . </s>
+<s> comenzamos a hablar en susurros , pero de repente clarence se interrumpió y dijo : </s>
+<s> - ¿ qué es eso ? </s>
+<s> - ¿ qué es qué ? </s>
+<s> - aquella cosa de allá . </s>
+<s> - ¿ aquella cosa de dónde ? </s>
+<s> - ahí , en esa dirección ; algo negro , una especie de silueta deforme , contra la segunda cerca . </s>
+<s> escrutamos con fijeza . </s>
+<s> le pregunté : </s>
+<s> - ¿ podría ser un hombre , clarence ? </s>
+<s> - no ; creo que no . </s>
+<s> si os dais cuenta , se parece un poco … </s>
+<s> ¡ cómo , claro que es un hombre ! … </s>
+<s> apoyado sobre la cerca . </s>
+<s> - pues eso creo que es . </s>
+<s> acerquémonos a ver . </s>
+<s> avanzamos a gatas hasta que estuvimos lo suficientemente cerca como para ver . </s>
+<s> sí ; era un hombre , una figura grande y vaga , recubierta por una armadura , que se mantenía erguido , sujetándose con ambas manos de la alambrada más alta … </s>
+<s> por supuesto , olía a carne quemada . </s>
+<s> pobre muchacho , más muerto que una bisagra y sin saber qué era lo que había ocurrido . </s>
+<s> estaba allí , quieto como una estatua , nada se movía a su alrededor a excepción de su penacho de plumas que silbaba contra el viento . </s>
+<s> nos levantamos y echamos un vistazo a través de los barrotes de la visera , pero no logramos averiguar si le conocíamos o no … </s>
+<s> ¡ las facciones , demasiado opacas y sombrías ! </s>
+<s> oímos sonidos amortiguados que se aproximaban , y sin vacilar nos echamos al suelo . </s>
+<s> distinguimos vagamente a otro caballero . </s>
+<s> se acercaba con extremo sigilo , tanteando las sombras . </s>
+<s> estaba ahora lo bastante cerca para que pudiésemos ver cómo extendía la mano y , topando con la alambrada superior , se inclinaba para deslizarse debajo de ella y por encima de la que estaba más próxima del suelo . </s>
+<s> llegó hasta donde se encontraba el primer caballero y estuvo allí , quieto un momento , seguramente preguntándose por qué el otro no se movía y diciéndole en un tono de voz muy bajo : </s>
+<s> - ¿ qué hacéis durmiendo aquí , mi buen señor mar … ? </s>
+<s> apoyó su mano en los hombros del cadáver y , emitiendo un débil quejido , cayó muerto . </s>
+<s> muerto a manos de un muerto ; de hecho , muerto a manos de un amigo muerto . </s>
+<s> había en ello algo de macabro . </s>
+<s> durante media hora siguieron apareciendo estos pájaros madrugadores , a razón de uno cada cinco minutos . </s>
+<s> las únicas armas ofensivas que traían eran sus espadas y , por regla general al dirigirlas hacia adelante , tocaban con ellas la alambrada . </s>
+<s> de vez en cuando distinguíamos una chispa azul , cuando el caballero que la había causado se encontraba tan alejado de nosotros que quedaba fuera de nuestra vista , pero , de cualquier manera sabíamos qué era lo que había ocurrido . </s>
+<s> ¡ pobre muchacho ! </s>
+<s> había tocado con su espada una alambrada cargada y se había electrocutado . </s>
+<s> teníamos breves intervalos de siniestra quietud interrumpidos con lamentable regularidad por el estruendo que hacía al caer uno de aquellos acorazados . </s>
+<s> esta actividad continuó durante un buen rato , y allí , en medio de la oscuridad y la soledad , resultaba espeluznante . </s>
+<s> decidimos realizar una inspección de la franja que rodeaba las cercas interiores . </s>
+<s> preferimos caminar erguidos , pues resultaba más cómodo , y habíamos llegado a la conclusión de que , si nos avistaba alguno de los caballeros , nos tomaría por amigos y no por enemigos . </s>
+<s> además , nos encontrábamos fuera del alcance de las espadas , y aquella gente no parecía estar armada de lanzas . </s>
+<s> pues bien , fue una expedición bastante singular . </s>
+<s> hombres muertos por doquier junto a la segunda cerca ; no eran totalmente visibles , pero de cualquier modo se alcanzaban a vislumbrar . </s>
+<s> contamos quince de aquellas patéticas estatuas : caballeros muertos , aún de pie y con sus manos en el alambre superior . </s>
+<s> una cosa parecía haber sido suficientemente demostrada : nuestra corriente era tan potente que mataba antes de que la víctima pudiese proferir un grito . </s>
+<s> muy pronto percibimos un sonido pesado , amortiguado , y en el instante siguiente adivinamos de qué se trataba . </s>
+<s> la sorpresa que se nos avecinaba era tremenda . </s>
+<s> le susurré a clarence que fuese a despertar al ejército y les pidiese que esperaran dentro de la caverna en silencio hasta recibir nuevas órdenes . </s>
+<s> regresó poco después , y nos quedamos junto a la cerca interior , observando el terrible y silencioso trabajo de los rayos sobre las huestes agresoras . </s>
+<s> no era posible distinguir detalles , pero podía verse que una masa oscura se iba apilando más allá de la segunda cerca . </s>
+<s> ¡ aquel creciente montón estaba formado por cadáveres ! </s>
+<s> nuestro campamento estaba circundado por una sólida muralla de muertos … , un baluarte , un parapeto de difuntos , podría decirse . </s>
+<s> pero uno de los aspectos más terribles de todo era la ausencia de voces humanas ; no se oían vítores ni gritos de guerra : como estos hombres se habían propuesto asaltarnos por sorpresa , se movían tan sigilosamente como podían , y cada vez que la vanguardia estaba lo suficientemente cerca de su objetivo como para ir preparando un grito de batalla chocaban contra el mortífero cable y se derrumbaban sin alcanzar siquiera a advertir a sus camaradas . </s>
+<s> en aquel momento conecté la corriente de la tercera cerca , y casi inmediatamente , la de la cuarta yla quinta , pues las brechas se llenaban a toda velocidad . </s>
+<s> consideré que , por fin , había llegado el momento culminante ; a mi parecer , el ejército entero se había metido en nuestra trampa . </s>
+<s> fuera como fuese , la ocasión resultaba propicia para averiguarlo . </s>
+<s> así , pues , pulsé un botón y al instante cincuenta soles eléctricos ardieron en la cima de nuestro precipicio . </s>
+<s> ¡ pardiez , qué visión ! </s>
+<s> ¡ estábamos encerrados por tres murallas de cadáveres ! </s>
+<s> todas las otras cercas estaban llenas casi hasta rebosar de caballeros vivos que solapadamente se abrían paso entre los cables . </s>
+<s> el inesperado fulgor paralizó a los combatientes y los dejó petrificados de asombro , por así decir . </s>
+<s> yo sólo contaba con un instante para aprovecharme de su inmovilidad , y no lo perdí . </s>
+<s> veréis , un instante después habrían recobrado sus facultades y , lanzando un grito , se hubiesen abalanzado contra nosotros , arrollando a su paso todos mis cables . </s>
+<s> pero aquel instante que perdieron les hizo perder su postrera oportunidad : cuando aún no se había acabado de consumir aquel minúsculo fragmento de tiempo abrí la corriente de las demás cercas , y toda aquella horda cayó muerta de manera fulminante . </s>
+<s> ¡ esta vez sí que se escuchó el gemido ! </s>
+<s> era el lamento de agonía de once mil hombres , que se extendió en la noche con escalofriante patetismo . </s>
+<s> un vistazo me indicó que el resto del enemigo , quizá unos diez mil hombres , se encontraba entre nosotros y la zanja circundante , y se aprestaba para pasar al ataque . </s>
+<s> por consiguiente , los teníamos a todos . </s>
+<s> estaban todos perdidos , irremisiblemente . </s>
+<s> había llegado el momento para el último acto de la tragedia . </s>
+<s> hice los tres disparos de revólver , que significaban : </s>
+<s> - ¡ soltad agua ! </s>
+<s> se produjo un súbito rugido , y un minuto después el arroyo se precipitaba por la enorme zanja , creando un río de más de treinta metros de ancho y ocho de profundidad . </s>
+<s> - ¡ a las ametralladoras , muchachos ! </s>
+<s> ¡ abrid fuego ! </s>
+<s> las trece ametralladoras comenzaron a vomitar muerte contra los desventurados diez mil . </s>
+<s> se detuvieron , por un momento trataron de mantener posiciones ante el devastador diluvio de fuego , pero en seguida rompieron filas , dieron media vuelta y se precipitaron a la zanja como pavesas arrastradas por el temporal . </s>
+<s> al menos una cuarta parte del contingente no alcanzó la cima del elevado terraplén ; los tres cuartos restantes sí lo hicieron , arrojándose del otro lado … para morir ahogados . </s>
+<s> antes de que pasaran diez minutos desde el momento en que abrimos fuego la resistencia armada estaba totalmente aniquilada , la campaña había terminado , ¡ y nosotros cincuenta y cuatro éramos amos de inglaterra ! </s>
+<s> veinticinco mil hombres yacían muertos a nuestro alrededor . </s>
+<s> ¡ pero cuán traicionera es la fortuna ! </s>
+<s> al poco rato … , digamos una hora … , ocurrió algo , por mi propia culpa , que … </s>
+<s> no , pero me falta el valor para escribirlo . </s>
+<s> que la crónica termine aquí . </s>
+<s> yo , clarence , debo escribirlo en su lugar . </s>
+<s> propuso que saliéramos , él y yo , a ver si se podía prestar alguna ayuda a los heridos . </s>
+<s> me mostré rotundamente en contra del proyecto . </s>
+<s> le dije que si los heridos eran numerosos , poco podríamos hacer , y que , de cualquier modo , no sería prudente acercarnos confiadamente a ellos . </s>
+<s> pero era muy difícil disuadirle de algo una vez que había tomado una decisión , así que cortamos la corriente eléctrica de las cercas , nos hicimos acompañar por una escolta , escalamos los sucesivos bastiones que formaban los caballeros muertos y avanzamos por el campo . </s>
+<s> el primer hombre herido que pidió auxilio estaba sentado precariamente , con la espalda apoyada en un camarada muerto . </s>
+<s> cuando el jefe se inclinó sobre él para hablarle , el hombre lo reconoció y le asestó una puñalada . </s>
+<s> aquel caballero se llamaba sir meliagraunce , información que recabé al arrancarle el yelmo . </s>
+<s> no volverá a pedir ayuda . </s>
+<s> llevamos al jefe a la caverna y curamos su herida , que no era muy grave , lo mejor que pudimos . </s>
+<s> para ello contamos con la ayuda de merlín , aunque en ese momento no lo sabíamos . </s>
+<s> disfrazado de mujer , con el aspecto de una vieja y afablé campesina , la cara embadurnada y cuidadosamente afeitada , apareció en la caverna un par de días después de que el jefe resultara herido , y se ofreció para cocinar para nosotros , diciendo que los suyos se habían marchado para alistarse en unos campamentos que estaba formando el enemigo , y que ella , sola y abandonada , se moría de hambre . </s>
+<s> el jefe se había estado recuperando estupendamente y se entretenía terminando su crónica . </s>
+<s> nos alegramos con la llegada de la mujer , ya que nos encontrábamos escasos de personal . </s>
+<s> veréis , estábamos metidos en una trampa , una trampa que nosotros mismos habíamos fabricado . </s>
+<s> si nos quedábamos allí , nos matarían los muertos que nos rodeaban , pero si salíamos de nuestras defensas dejaríamos de ser invencibles . </s>
+<s> éramos al mismo tiempo vencedores y vencidos . </s>
+<s> el jefe se daba cuenta de ello ; todos nos dábamos cuenta . </s>
+<s> si pudiésemos llegar hasta alguno de aquellos campamentos nuevos y lograr un acuerdo de cualquier tipo con el enemigo … sí ; pero el jefe no podía ir , y yo tampoco , pues había sido uno de los primeros en caer enfermo por el aire venenoso que exhalaban aquellos miles de cadáveres . </s>
+<s> luego habían enfermado otros , y otros . </s>
+<s> mañana … </s>
+<s> mañana . </s>
+<s> ya ha llegado . </s>
+<s> y con el nuevo día ha llegado el final . </s>
+<s> me desperté hacia medianoche y vi que aquella bruja ejecutaba extraños pases en el aire alrededor de la cabeza y la cara del jefe . </s>
+<s> me pregunté qué podría significar . </s>
+<s> con excepción del encargado de vigilar la dinamo , todos dormían , y no se oía ningún ruido . </s>
+<s> la mujer interrumpió sus misteriosos y absurdos gestos y de puntillas se dirigió hacia la puerta . </s>
+<s> la llamé . </s>
+<s> - ¡ alto ! </s>
+<s> ¿ qué estabais haciendo ? </s>
+<s> se detuvo y dijo con tono de pérfida satisfacción : - ¡ fuisteis los vencedores y ahora sois los vencidos ! </s>
+<s> estos otros están pereciendo … y vos también pereceréis . </s>
+<s> moriréis todos en este sitio , todos y cada uno … menos él . </s>
+<s> duerme ahora … y dormirá durante trece siglos . </s>
+<s> ¡ yo soy merlín ! </s>
+<s> en aquel momento le entró tal ataque de risa tonta que se tambaleó como un borracho y quiso agarrarse de uno de nuestros cables eléctricos . </s>
+<s> todavía tiene la boca abierta de oreja a oreja , y se diría que sigue riéndose . </s>
+<s> supongo que su rostro conservará esa risotada petrificada hasta que el cadáver se convierta en polvo . </s>
+<s> el jefe no ha movido un músculo . </s>
+<s> duerme como una rosa . </s>
+<s> si no despierta hoy comprenderemos cuál es el sueño que duerme , y su cuerpo será conducido hasta uno de los rincones más recónditos de la caverna , donde jamás podrá ser encontrado ni profanado . </s>
+<s> en cuanto al resto de nosotros … , bueno , hemos acordado que si alguno consigue escapar con vida de este lugar lo consignará aquí mismo y lealmente ocultará el manuscrito junto al jefe , nuestro querido y buen líder , pues , vivo o muerto , este escrito es suyo . </s>

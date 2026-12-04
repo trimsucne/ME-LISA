@@ -1,0 +1,14 @@
+{
+  "train": {
+    "oraciones": 13506,
+    "tokens": 229307
+  },
+  "val": {
+    "oraciones": 1688,
+    "tokens": 26979
+  },
+  "test": {
+    "oraciones": 1689,
+    "tokens": 28257
+  }
+}
