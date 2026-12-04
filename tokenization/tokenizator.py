@@ -11,7 +11,6 @@ from pathlib import Path
 
 INICIO = "<s>"
 FIN = "</s>"
-UNK = "<UNK>"
 
 FIN_ORACION = {".", "?", "!", "…"}
 CIERRE = {".", "?", "!", "…", '"', "”", "»", ")"}
@@ -141,50 +140,15 @@ def dividir_corpus(oraciones, p_train=0.8, p_val=0.1):
     return oraciones[:a], oraciones[a:b], oraciones[b:]
 
 
-def contar_frecuencias(oraciones):
-    frecuencias = {}
-    for oracion in oraciones:
-        for token in oracion:
-            frecuencias[token] = frecuencias.get(token, 0) + 1
-    return frecuencias
-
-
-def construir_vocabulario(train, min_freq=2):
-    """Build vocabulary from training sentences only."""
-    if min_freq < 1:
-        raise ValueError("min_freq must be at least 1")
-    vocabulario = {
-        token for token, frecuencia in contar_frecuencias(train).items()
-        if frecuencia >= min_freq
-    }
-    vocabulario.update({INICIO, FIN, UNK})
-    return vocabulario
-
-
-def aplicar_unk(oraciones, vocabulario):
-    return [
-        [token if token in vocabulario else UNK for token in oracion]
-        for oracion in oraciones
-    ]
-
-
-def estadisticas(train, val, test, vocabulario):
+def estadisticas(train, val, test):
     def total(oraciones):
         return sum(len(oracion) for oracion in oraciones)
 
-    def unk(oraciones):
-        return sum(1 for oracion in oraciones for token in oracion if token == UNK)
-
-    resultado = {"tamano_vocabulario": len(vocabulario)}
+    resultado = {}
     for nombre, parte in (("train", train), ("val", val), ("test", test)):
-        cantidad_tokens = total(parte)
         resultado[nombre] = {
             "oraciones": len(parte),
-            "tokens": cantidad_tokens,
-            "porcentaje_unk": (
-                round(100 * unk(parte) / cantidad_tokens, 3)
-                if cantidad_tokens else 0.0
-            ),
+            "tokens": total(parte),
         }
     return resultado
 
@@ -216,15 +180,13 @@ def _procesar_documentos(rutas, p_train, p_val, quitar_encabezados):
         return list(executor.map(_leer_y_dividir, argumentos))
 
 
-def _guardar_corpus(train, val, test, vocabulario, carpeta, libros=None):
+def _guardar_corpus(train, val, test, carpeta, libros=None):
     carpeta.mkdir(parents=True, exist_ok=True)
     guardar_oraciones(carpeta / "train.txt", train)
     guardar_oraciones(carpeta / "val.txt", val)
     guardar_oraciones(carpeta / "test.txt", test)
-    with open(carpeta / "vocabulario.json", "w", encoding="utf-8") as archivo:
-        json.dump(sorted(vocabulario), archivo, ensure_ascii=False, indent=1)
 
-    resultado = estadisticas(train, val, test, vocabulario)
+    resultado = estadisticas(train, val, test)
     if libros is not None:
         resultado["libros"] = [Path(ruta).name for ruta in libros]
     with open(carpeta / "estadisticas.json", "w", encoding="utf-8") as archivo:
@@ -232,12 +194,12 @@ def _guardar_corpus(train, val, test, vocabulario, carpeta, libros=None):
     return resultado
 
 
-def procesar_archivo(ruta, salida=DEFAULT_OUTPUT_DIR, min_freq=2,
-                     p_train=0.8, p_val=0.1, quitar_encabezados=True):
+def procesar_archivo(ruta, salida=DEFAULT_OUTPUT_DIR, p_train=0.8, p_val=0.1,
+                     quitar_encabezados=True):
     """Process one document into its own output directory."""
     ruta = Path(ruta)
     stats = procesar_combinado(
-        [ruta], salida, ruta.stem, min_freq, p_train, p_val, quitar_encabezados
+        [ruta], salida, ruta.stem, p_train, p_val, quitar_encabezados
     )
     stats.pop("libros", None)
     carpeta = Path(salida) / ruta.stem
@@ -248,14 +210,11 @@ def procesar_archivo(ruta, salida=DEFAULT_OUTPUT_DIR, min_freq=2,
 
 
 def procesar_combinado(rutas, salida=DEFAULT_OUTPUT_DIR, nombre="corpus",
-                       min_freq=2, p_train=0.8, p_val=0.1,
-                       quitar_encabezados=True):
+                       p_train=0.8, p_val=0.1, quitar_encabezados=True):
     """Process documents together, splitting each before combining subsets."""
     rutas = [Path(ruta) for ruta in rutas]
     if not rutas:
         raise ValueError("At least one input .txt file is required")
-    if min_freq < 1:
-        raise ValueError("min_freq must be at least 1")
     for ruta in rutas:
         if ruta.suffix.lower() != ".txt":
             raise ValueError("Input files must use the .txt extension: {}".format(ruta))
@@ -271,26 +230,22 @@ def procesar_combinado(rutas, salida=DEFAULT_OUTPUT_DIR, nombre="corpus",
         val.extend(partes[1])
         test.extend(partes[2])
 
-    vocabulario = construir_vocabulario(train, min_freq)
-    train, val, test = (
-        aplicar_unk(parte, vocabulario) for parte in (train, val, test)
-    )
     return _guardar_corpus(
-        train, val, test, vocabulario, Path(salida) / nombre, rutas
+        train, val, test, Path(salida) / nombre, rutas
     )
 
 
 def _procesar_archivo_worker(argumentos):
-    ruta, salida, min_freq, p_train, p_val, quitar_encabezados = argumentos
+    ruta, salida, p_train, p_val, quitar_encabezados = argumentos
     ruta = Path(ruta)
     stats = procesar_archivo(
-        ruta, salida, min_freq, p_train, p_val, quitar_encabezados
+        ruta, salida, p_train, p_val, quitar_encabezados
     )
     return ruta.stem, stats
 
 
-def procesar_corpus(rutas=None, salida=DEFAULT_OUTPUT_DIR, min_freq=2,
-                    p_train=0.8, p_val=0.1, quitar_encabezados=True):
+def procesar_corpus(rutas=None, salida=DEFAULT_OUTPUT_DIR, p_train=0.8,
+                    p_val=0.1, quitar_encabezados=True):
     """Process each input document independently, in parallel when possible.
 
     With no paths, process every .txt file in default_input/. Each document
@@ -313,7 +268,7 @@ def procesar_corpus(rutas=None, salida=DEFAULT_OUTPUT_DIR, min_freq=2,
 
     argumentos = [
         (
-            str(ruta), str(salida), min_freq, p_train, p_val,
+            str(ruta), str(salida), p_train, p_val,
             quitar_encabezados,
         )
         for ruta in rutas
@@ -374,12 +329,6 @@ def _pruebas():
     assert (len(train), len(val), len(test)) == (8, 1, 1)
     assert train + val + test == oraciones
 
-    vocabulario = construir_vocabulario([[s, "a", "a", "b", e]], min_freq=2)
-    assert "a" in vocabulario and "b" not in vocabulario and UNK in vocabulario
-    assert aplicar_unk([[s, "a", "b", e]], vocabulario) == [
-        [s, "a", UNK, e]
-    ]
-
     import tempfile
 
     with tempfile.TemporaryDirectory() as directorio:
@@ -394,7 +343,7 @@ def _pruebas():
                     for indice in range(10)
                 ))
             rutas.append(ruta)
-        procesar_combinado(rutas, directorio, "mix", min_freq=1)
+        procesar_combinado(rutas, directorio, "mix")
 
         def lineas(nombre):
             with open(
@@ -407,12 +356,8 @@ def _pruebas():
             len(lineas("val.txt")),
             len(lineas("test.txt")),
         ) == (16, 2, 2)
-        with open(
-            Path(directorio) / "mix" / "vocabulario.json", encoding="utf-8"
-        ) as archivo:
-            vocabulario = set(json.load(archivo))
-        assert "uno9" not in vocabulario and "dos9" not in vocabulario
-        assert "uno0" in vocabulario
+        assert "uno9" in lineas("test.txt")[0]
+        assert not (Path(directorio) / "mix" / "vocabulario.json").exists()
 
         independientes = []
         for nombre, contenido in (
@@ -423,17 +368,15 @@ def _pruebas():
             ruta.write_text(contenido, encoding="utf-8")
             independientes.append(ruta)
         stats = procesar_corpus(
-            independientes, Path(directorio) / "separados", min_freq=1
+            independientes, Path(directorio) / "separados"
         )
         assert set(stats) == {"libro_a", "libro_b"}
         for nombre, token_esperado in (("libro_a", "alfa"), ("libro_b", "beta")):
-            with open(
-                Path(directorio) / "separados" / nombre / "vocabulario.json",
-                encoding="utf-8",
-            ) as archivo:
-                vocabulario = set(json.load(archivo))
-            assert token_esperado in vocabulario
-            assert ({"alfa", "beta"} - {token_esperado}).isdisjoint(vocabulario)
+            carpeta = Path(directorio) / "separados" / nombre
+            assert token_esperado in (carpeta / "train.txt").read_text(
+                encoding="utf-8"
+            )
+            assert not (carpeta / "vocabulario.json").exists()
     print("Todas las pruebas pasaron.")
 
 
@@ -452,7 +395,6 @@ def main(argv=None):
         "--combinar", metavar="NOMBRE",
         help="Explicitly combine all input documents into one corpus"
     )
-    parser.add_argument("--min-freq", type=int, default=2)
     parser.add_argument(
         "--conservar-encabezados", action="store_true",
         help="Keep titles and chapter numbering"
@@ -481,7 +423,7 @@ def main(argv=None):
                 key=lambda ruta: ruta.name.lower(),
             )
         resultado = procesar_combinado(
-            rutas, args.salida, args.combinar, args.min_freq,
+            rutas, args.salida, args.combinar,
             quitar_encabezados=quitar_encabezados,
         )
         stats = {args.combinar: resultado}
@@ -489,7 +431,6 @@ def main(argv=None):
         stats = procesar_corpus(
             rutas or None,
             salida=args.salida,
-            min_freq=args.min_freq,
             quitar_encabezados=quitar_encabezados,
         )
     for nombre, resultado in stats.items():
