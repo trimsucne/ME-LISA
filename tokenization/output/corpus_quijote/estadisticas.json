@@ -1,0 +1,21 @@
+{
+  "tamano_vocabulario": 10205,
+  "train": {
+    "oraciones": 8824,
+    "tokens": 378302,
+    "porcentaje_unk": 2.66
+  },
+  "val": {
+    "oraciones": 1103,
+    "tokens": 45694,
+    "porcentaje_unk": 4.92
+  },
+  "test": {
+    "oraciones": 1104,
+    "tokens": 41840,
+    "porcentaje_unk": 5.387
+  },
+  "libros": [
+    "Don Quijote de la Mancha.txt"
+  ]
+}

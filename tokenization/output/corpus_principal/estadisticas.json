@@ -1,0 +1,23 @@
+{
+  "tamano_vocabulario": 13297,
+  "train": {
+    "oraciones": 23914,
+    "tokens": 478899,
+    "porcentaje_unk": 2.562
+  },
+  "val": {
+    "oraciones": 2989,
+    "tokens": 54781,
+    "porcentaje_unk": 4.513
+  },
+  "test": {
+    "oraciones": 2991,
+    "tokens": 53196,
+    "porcentaje_unk": 4.944
+  },
+  "libros": [
+    "Crimen y Castigo.txt",
+    "Orgullo y Prejuicio.txt",
+    "Un yanqui en la corte del Rey Arturo.txt"
+  ]
+}
