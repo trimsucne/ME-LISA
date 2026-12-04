@@ -280,49 +280,51 @@ def procesar_combinado(rutas, salida=DEFAULT_OUTPUT_DIR, nombre="corpus",
     )
 
 
-def _archivos_predeterminados():
-    """Return default corpora with same grouping used by the Colab notebook."""
-    libros = sorted(DEFAULT_INPUT_DIR.glob("*.txt"), key=lambda ruta: ruta.name.lower())
-
-    def elegir(clave):
-        coincidencias = [ruta for ruta in libros if clave in ruta.name.lower()]
-        if len(coincidencias) != 1:
-            raise ValueError(
-                "Expected one default .txt file containing {!r}; found: {}".format(
-                    clave, coincidencias
-                )
-            )
-        return coincidencias[0]
-
-    return {
-        "corpus_principal": [
-            elegir("crimen"), elegir("orgullo"), elegir("yanqui")
-        ],
-        "corpus_quijote": [elegir("quijote")],
-    }
+def _procesar_archivo_worker(argumentos):
+    ruta, salida, min_freq, p_train, p_val, quitar_encabezados = argumentos
+    ruta = Path(ruta)
+    stats = procesar_archivo(
+        ruta, salida, min_freq, p_train, p_val, quitar_encabezados
+    )
+    return ruta.stem, stats
 
 
-def procesar_corpus(rutas=None, salida=DEFAULT_OUTPUT_DIR, nombre="corpus_principal",
-                    min_freq=2, p_train=0.8, p_val=0.1,
-                    quitar_encabezados=True):
-    """Process supplied documents or default input corpora.
+def procesar_corpus(rutas=None, salida=DEFAULT_OUTPUT_DIR, min_freq=2,
+                    p_train=0.8, p_val=0.1, quitar_encabezados=True):
+    """Process each input document independently, in parallel when possible.
 
-    With explicit paths, returns a mapping containing the named corpus stats.
-    Without paths, generates the default principal and Quijote corpora.
+    With no paths, process every .txt file in default_input/. Each document
+    gets its own output folder named after its file.
     """
     if rutas is None:
-        grupos = _archivos_predeterminados()
-    else:
-        if isinstance(rutas, (str, os.PathLike)):
-            rutas = [rutas]
-        grupos = {nombre: list(rutas)}
-    return {
-        nombre_corpus: procesar_combinado(
-            archivos, salida, nombre_corpus, min_freq, p_train, p_val,
-            quitar_encabezados
+        rutas = sorted(
+            DEFAULT_INPUT_DIR.glob("*.txt"),
+            key=lambda ruta: ruta.name.lower(),
         )
-        for nombre_corpus, archivos in grupos.items()
-    }
+    elif isinstance(rutas, (str, os.PathLike)):
+        rutas = [rutas]
+    rutas = [Path(ruta) for ruta in rutas]
+    if not rutas:
+        raise ValueError("No input .txt files found")
+
+    nombres = [ruta.stem for ruta in rutas]
+    if len(nombres) != len(set(nombres)):
+        raise ValueError("Input files must have unique names without extensions")
+
+    argumentos = [
+        (
+            str(ruta), str(salida), min_freq, p_train, p_val,
+            quitar_encabezados,
+        )
+        for ruta in rutas
+    ]
+    if len(argumentos) == 1:
+        resultados = [_procesar_archivo_worker(argumentos[0])]
+    else:
+        max_workers = min(len(argumentos), os.cpu_count() or 1)
+        with ProcessPoolExecutor(max_workers=max_workers) as executor:
+            resultados = list(executor.map(_procesar_archivo_worker, argumentos))
+    return dict(resultados)
 
 
 def _pruebas():
@@ -411,6 +413,27 @@ def _pruebas():
             vocabulario = set(json.load(archivo))
         assert "uno9" not in vocabulario and "dos9" not in vocabulario
         assert "uno0" in vocabulario
+
+        independientes = []
+        for nombre, contenido in (
+            ("libro_a", "Alfa alfa alfa.\n\n" * 10),
+            ("libro_b", "Beta beta beta.\n\n" * 10),
+        ):
+            ruta = Path(directorio) / (nombre + ".txt")
+            ruta.write_text(contenido, encoding="utf-8")
+            independientes.append(ruta)
+        stats = procesar_corpus(
+            independientes, Path(directorio) / "separados", min_freq=1
+        )
+        assert set(stats) == {"libro_a", "libro_b"}
+        for nombre, token_esperado in (("libro_a", "alfa"), ("libro_b", "beta")):
+            with open(
+                Path(directorio) / "separados" / nombre / "vocabulario.json",
+                encoding="utf-8",
+            ) as archivo:
+                vocabulario = set(json.load(archivo))
+            assert token_esperado in vocabulario
+            assert ({"alfa", "beta"} - {token_esperado}).isdisjoint(vocabulario)
     print("Todas las pruebas pasaron.")
 
 
@@ -425,8 +448,10 @@ def main(argv=None):
         "--salida", type=Path, default=DEFAULT_OUTPUT_DIR,
         help="Output directory (default: tokenization/output/)"
     )
-    parser.add_argument("--nombre", default="corpus_principal",
-                        help="Output corpus name when input files are provided")
+    parser.add_argument(
+        "--combinar", metavar="NOMBRE",
+        help="Explicitly combine all input documents into one corpus"
+    )
     parser.add_argument("--min-freq", type=int, default=2)
     parser.add_argument(
         "--conservar-encabezados", action="store_true",
@@ -448,13 +473,25 @@ def main(argv=None):
     rutas = [ruta for ruta in rutas if str(ruta).lower().endswith(".txt")]
     if args.archivos and not rutas:
         parser.error("No input .txt files found")
-    stats = procesar_corpus(
-        rutas or None,
-        salida=args.salida,
-        nombre=args.nombre,
-        min_freq=args.min_freq,
-        quitar_encabezados=not args.conservar_encabezados,
-    )
+    quitar_encabezados = not args.conservar_encabezados
+    if args.combinar:
+        if not rutas:
+            rutas = sorted(
+                DEFAULT_INPUT_DIR.glob("*.txt"),
+                key=lambda ruta: ruta.name.lower(),
+            )
+        resultado = procesar_combinado(
+            rutas, args.salida, args.combinar, args.min_freq,
+            quitar_encabezados=quitar_encabezados,
+        )
+        stats = {args.combinar: resultado}
+    else:
+        stats = procesar_corpus(
+            rutas or None,
+            salida=args.salida,
+            min_freq=args.min_freq,
+            quitar_encabezados=quitar_encabezados,
+        )
     for nombre, resultado in stats.items():
         print("{}: {}".format(nombre, json.dumps(resultado, ensure_ascii=False)))
 

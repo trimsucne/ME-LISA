@@ -1,0 +1,18 @@
+{
+  "tamano_vocabulario": 4518,
+  "train": {
+    "oraciones": 5070,
+    "tokens": 120636,
+    "porcentaje_unk": 4.134
+  },
+  "val": {
+    "oraciones": 634,
+    "tokens": 13099,
+    "porcentaje_unk": 6.046
+  },
+  "test": {
+    "oraciones": 634,
+    "tokens": 12750,
+    "porcentaje_unk": 7.129
+  }
+}

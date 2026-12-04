@@ -1,0 +1,634 @@
+<s> pero pasaron dos o tres días sin que pudiera obtener de dicha señora lo que necesitaba . </s>
+<s> supongo que no quiso hablar hasta que le <UNK> , pues , en realidad , sabía desde el principio en dónde estaba su amigo . </s>
+<s> wickham , en efecto , <UNK> a ella a su llegada a londres , y si hubiese habido lugar en su casa , allí se habría <UNK> . </s>
+<s> pero , al fin , nuestro buen amigo consiguió la dirección que <UNK> . </s>
+<s> estaban en la calle x . </s>
+<s> vio a wickham y luego quiso ver a lydia . </s>
+<s> nos confesó que su primer propósito era convencerla de que saliese de aquella <UNK> situación y volviese al <UNK> de su familia si se podía conseguir que la <UNK> , y le ofreció su ayuda en todo lo que estuviera a su alcance . </s>
+<s> pero encontró a lydia absolutamente decidida a seguir tal como estaba . </s>
+<s> su familia no le importaba un <UNK> y rechazó la ayuda de darcy ; no quería oír hablar de abandonar a wickham ; estaba convencida de que se <UNK> alguna vez y le tenía sin cuidado saber cuándo . </s>
+<s> en vista de esto , darcy pensó que lo único que había que hacer era <UNK> y asegurar el matrimonio ; en su primer diálogo con wickham , vio que el matrimonio no entraba en los <UNK> de éste . </s>
+<s> wickham confesó que se había visto obligado a abandonar el regimiento debido a ciertas deudas de honor que le <UNK> ; no tuvo el menor <UNK> en echar la culpa a la locura de lydia todas las <UNK> consecuencias de la <UNK> . </s>
+<s> dijo que <UNK> inmediatamente a su <UNK> , y en cuanto al porvenir , no sabía qué iba a ser de él ; debía irse a alguna parte , pero no sabía dónde y reconoció que no tenía dónde <UNK> <UNK> . </s>
+<s> » el señor darcy le preguntó por qué no se había casado con tu hermana en el acto . </s>
+<s> aunque el señor bennet no debía de ser muy rico , algo podría hacer por él y su situación <UNK> con el matrimonio . </s>
+<s> pero por la contestación que dio wickham , darcy comprendió que todavía <UNK> la esperanza de conseguir una fortuna más <UNK> <UNK> con otra muchacha en algún otro país ; no obstante , y <UNK> las circunstancias en que se hallaba , no parecía muy <UNK> a la tentación de obtener una <UNK> inmediata . </s>
+<s> » se <UNK> repetidas veces porque había muchas cosas que discutir . </s>
+<s> wickham , desde luego , necesitaba mucho más de lo que podía <UNK> , pero al fin se <UNK> a ser razonable . </s>
+<s> » cuando todo estuvo <UNK> entre ellos , lo primero que hizo el señor darcy fue <UNK> a tu tío , por lo cual vino a gracechurch street por vez primera , la tarde anterior a mi llegada . </s>
+<s> pero no pudo ver a gardiner . </s>
+<s> darcy <UNK> que tu padre seguía aún en nuestra casa , pero que iba a marcharse al día siguiente . </s>
+<s> no creyó que tu padre fuese persona más a propósito que tu tío para tratar del asunto , y entonces <UNK> su visita hasta que tu padre se hubo ido . </s>
+<s> no dejó su nombre , y al otro día supimos únicamente que había venido un caballero por una cuestión de negocios . </s>
+<s> » el sábado volvió . </s>
+<s> tu padre se había marchado y tu tío estaba en casa . </s>
+<s> como he dicho antes , hablaron largo rato los dos . </s>
+<s> » el domingo volvieron a <UNK> y entonces le vi yo también . </s>
+<s> hasta el lunes no estuvo todo decidido , y entonces fue cuando se mandó al propio a longbourn . </s>
+<s> pero nuestro <UNK> se mostró muy <UNK> ; te aseguro , elizabeth , que la obstinación es el verdadero defecto de su carácter . </s>
+<s> le han <UNK> de muchas faltas en varias ocasiones , pero ésa es la única verdadera . </s>
+<s> todo lo quiso hacer él por su cuenta , a pesar de que tu tío - - y no lo digo para que me lo <UNK> , así que te ruego no <UNK> de ello - - lo habría arreglado todo al instante . </s>
+<s> » discutieron los dos mucho tiempo , mucho más de lo que <UNK> el caballero y la señorita en cuestión . </s>
+<s> pero al cabo tu tío se vio obligado a ceder , y en lugar de <UNK> que fuese útil a su sobrina , le <UNK> a <UNK> únicamente , por más disgusto que esto le <UNK> a tu tío . </s>
+<s> así es que me figuro que tu carta de esta mañana le ha <UNK> un gran placer al darle la oportunidad de confesar la verdad y <UNK> los méritos que se deben a otro . </s>
+<s> pero te suplico que no lo <UNK> y que , como máximo , no se lo digas más que a jane . </s>
+<s> » me imagino que <UNK> lo que se ha hecho por esos jóvenes . </s>
+<s> se han pagado las deudas de wickham , que <UNK> , según creo , a muchísimo más de mil libras ; se han fijado otras mil para aumentar la dote de lydia , y se le ha conseguido a él un <UNK> . </s>
+<s> según darcy , las razones por las cuales ha hecho todo esto son <UNK> las que te he dicho antes : por su reserva no se supo quién era wickham y se le recibió y consideró de modo que no merecía . </s>
+<s> puede que haya algo de verdad en esto , aunque yo no dudo que ni la reserva de darcy ni la de nadie tenga nada que ver en el asunto . </s>
+<s> pero a pesar de sus bonitas palabras , mi querida elizabeth , puedes estar segura de que tu tío jamás habría <UNK> a no haberle creído movido por otro interés . </s>
+<s> » cuando todo estuvo resuelto , el señor darcy regresó junto a sus amigos que seguían en pemberley , pero prometió volver a londres para la boda y para <UNK> las <UNK> <UNK> . </s>
+<s> » creo que ya te lo he contado todo . </s>
+<s> si es cierto lo que dices , este relato te habrá de <UNK> muchísimo , pero me figuro que no te <UNK> . </s>
+<s> lydia vino a casa y wickham tuvo constante <UNK> a ella . </s>
+<s> el era el mismo que <UNK> en hertfordshire , pero no te diría lo mucho que me <UNK> la conducta de lydia durante su <UNK> en nuestra casa , si no fuera porque la carta de jane del miércoles me dio a entender que al llegar a longbourn se <UNK> exactamente igual , por lo que no habrá de <UNK> lo que ahora cuento . </s>
+<s> le <UNK> muchas veces con toda seriedad <UNK> ver la desgracia que había acarreado a su familia , pero si me oyó sería por casualidad , porque estoy convencida de que ni siquiera me escuchaba . </s>
+<s> hubo veces en que llegó a <UNK> ; pero me acordaba de mis <UNK> elizabeth y jane y me <UNK> de paciencia . </s>
+<s> » el señor darcy volvió puntualmente y , como lydia os dijo , <UNK> a la boda . </s>
+<s> <UNK> con nosotros al día siguiente . </s>
+<s> se disponía a salir de londres el miércoles o el jueves . </s>
+<s> ¿ te <UNK> conmigo , querida lizzy , si <UNK> esta oportunidad para decirte lo que nunca me habría atrevido a decirte antes , y es lo mucho que me gusta darcy ? </s>
+<s> su conducta con nosotros ha sido tan agradable en todo como cuando estábamos en derbyshire . </s>
+<s> su inteligencia , sus opiniones , todo me <UNK> . </s>
+<s> no le falta más que un poco de viveza , y eso si se casa <UNK> , su mujer se lo <UNK> . </s>
+<s> me parece que <UNK> muy bien ; apenas pronunció tu nombre . </s>
+<s> pero se ve que el <UNK> está de <UNK> . </s>
+<s> » te ruego que me <UNK> si he estado muy <UNK> , o por lo menos no me <UNK> hasta el punto de <UNK> de pemberley . </s>
+<s> no seré feliz del todo hasta que no haya dado la vuelta completa a la finca . </s>
+<s> un faetón bajo con un buen par de <UNK> sería lo ideal . </s>
+<s> » no puedo escribirte más . </s>
+<s> los niños me están <UNK> desde hace media hora . </s>
+<s> » tuya <UNK> , <UNK> . </s>
+<s> gardiner . » </s>
+<s> el contenido de esta carta dejó a elizabeth en una <UNK> en la que no se podía <UNK> si tomaba mayor parte el placer o la pena . </s>
+<s> las <UNK> sospechas que en su <UNK> sobre el papel de darcy en la boda de su hermana había <UNK> , sin <UNK> <UNK> porque <UNK> <UNK> de bondad demasiado grandes para ser posibles , y temiendo que fueran ciertas por la humillación que la gratitud <UNK> , quedaban , pues , <UNK> . </s>
+<s> darcy había ido detrás de ellos expresamente , había <UNK> toda la molestia y <UNK> <UNK> a aquella <UNK> , <UNK> a una mujer a la que debía <UNK> y se vio obligado a tratar con frecuencia , a <UNK> y a la <UNK> <UNK> , al hombre que más deseaba evitar y cuyo solo nombre le <UNK> pronunciar . </s>
+<s> todo lo había hecho para <UNK> a una muchacha que nada debía de <UNK> y por quien no podía sentir ninguna estimación . </s>
+<s> el corazón le decía a elizabeth que lo había hecho por ella , pero otras <UNK> <UNK> esta esperanza y pronto se dio cuenta de que <UNK> su vanidad al pretender explicar el hecho de esa manera , pues darcy no podía sentir ningún afecto por una mujer que le había rechazado y , si lo sentía , no sería capaz de <UNK> a un sentimiento tan natural como el de emparentar con wickham . </s>
+<s> ¡ darcy , cuñado de wickham ! </s>
+<s> el más <UNK> orgullo tenía que <UNK> contra ese <UNK> . </s>
+<s> verdad es que darcy había hecho tanto que elizabeth estaba <UNK> , pero dio una razón muy <UNK> . </s>
+<s> no era ningún <UNK> pensar que darcy creyese haber obrado mal ; era generoso y tenía medios para <UNK> , y aunque elizabeth se <UNK> a admitir que hubiese sido ella el <UNK> principal , cabía suponer que un resto de interés por ella había <UNK> a sus <UNK> en un asunto que <UNK> la paz de su espíritu . </s>
+<s> era muy <UNK> quedar obligados de tal forma a una persona a la que nunca podrían pagar lo que había hecho . </s>
+<s> le debían la <UNK> y la reputación de lydia . </s>
+<s> ¡ cuánto le <UNK> a elizabeth su <UNK> y las insolentes palabras que le había dirigido ! </s>
+<s> estaba <UNK> de sí misma , pero orgullosa de él , orgullosa de que se hubiera portado tan <UNK> y <UNK> . </s>
+<s> leyó una y otra vez los elogios que le tributaba su tía , y aunque no le <UNK> suficientes , le <UNK> . </s>
+<s> le daba un gran placer , aunque también la <UNK> pensar que sus tíos creían que entre darcy y ella <UNK> afecto y confianza . </s>
+<s> se levantó de su asiento y salió de su <UNK> al notar que alguien se aproximaba ; y antes de que pudiera <UNK> otro sendero , wickham la <UNK> . </s>
+<s> - - temo <UNK> tu <UNK> paseo , querida hermana - - le dijo <UNK> a su lado . </s>
+<s> - - así es , en efecto - - replicó con una sonrisa - - , pero no quiere decir que la interrupción me <UNK> . </s>
+<s> - - sentiría <UNK> . </s>
+<s> nosotros hemos sido siempre buenos amigos . </s>
+<s> y ahora somos algo más . </s>
+<s> - - cierto . </s>
+<s> ¿ y los demás , han salido ? </s>
+<s> - - no sé . </s>
+<s> la señora bennet y lydia se han ido en coche a meryton . </s>
+<s> me han dicho tus tíos , querida hermana , que has estado en pemberley . </s>
+<s> elizabeth contestó <UNK> . </s>
+<s> - - te <UNK> ese placer , y si me fuera posible <UNK> por allí de camino a <UNK> . </s>
+<s> supongo que <UNK> a la anciana ama de llaves . </s>
+<s> ¡ pobre señora reynolds ! </s>
+<s> ¡ cuánto me quería ! </s>
+<s> pero me figuro que no me <UNK> delante de vosotros . </s>
+<s> - - sí , te <UNK> . </s>
+<s> - - ¿ y qué dijo ? </s>
+<s> - - que <UNK> entrado en el ejército y que <UNK> en <UNK> pasos . </s>
+<s> ya sabes que a tanta distancia las cosas se <UNK> . </s>
+<s> - - claro - - contestó él <UNK> los labios . </s>
+<s> elizabeth creyó haberle callado , pero wickham dijo en seguida : </s>
+<s> me sorprendió ver a darcy el mes pasado en la capital . </s>
+<s> nos <UNK> varias veces . </s>
+<s> me gustaría saber qué estaba haciendo en londres . </s>
+<s> - - puede que <UNK> su matrimonio con la señorita de bourgh - - dijo elizabeth - - . </s>
+<s> debe de ser algo especial para que esté en londres en esta época del año . </s>
+<s> - - indudablemente . </s>
+<s> ¿ le <UNK> cuando <UNK> en lambton ? </s>
+<s> creo que los gardiner me dijeron que sí . </s>
+<s> - - efectivamente ; nos presentó a su hermana . </s>
+<s> - - ¿ y te gustó ? </s>
+<s> - - muchísimo . </s>
+<s> - - es verdad que he oído decir que en estos dos <UNK> años ha mejorado extraordinariamente . </s>
+<s> la última vez que la vi no <UNK> mucho . </s>
+<s> me alegro de que te <UNK> . </s>
+<s> espero que le vaya bien . </s>
+<s> - - le irá bien . </s>
+<s> ha pasado ya la edad más difícil . </s>
+<s> - - ¿ <UNK> por el pueblo de <UNK> ? </s>
+<s> - - no me acuerdo . </s>
+<s> - - te lo digo , porque ésa es la rectoría que debía haber tenido yo . </s>
+<s> ¡ es un lugar delicioso ! </s>
+<s> ¡ y qué casa parroquial tan excelente tiene ! </s>
+<s> me habría <UNK> desde todos los puntos de vista . </s>
+<s> - - ¿ te habría gustado <UNK> sermones ? </s>
+<s> - - muchísimo . </s>
+<s> lo habría tomado como una parte de mis obligaciones y pronto no me habría costado ningún esfuerzo . </s>
+<s> no puedo <UNK> , pero no hay duda de que eso habría sido lo mejor para mí . </s>
+<s> la <UNK> y el <UNK> de semejante vida habrían <UNK> todos mis anhelos . </s>
+<s> ¡ pero no pudo ser ! </s>
+<s> ¿ le oíste a darcy mencionar ese tema cuando <UNK> en kent ? </s>
+<s> - - supe de <UNK> <UNK> que la parroquia se te <UNK> sólo <UNK> y a la voluntad del actual señor de pemberley . </s>
+<s> - - ¿ eso te ha dicho ? </s>
+<s> sí , algo de eso había ; así te lo <UNK> la primera vez , ¿ te <UNK> ? </s>
+<s> - - también oí decir que hubo un tiempo en que el <UNK> sermones no te parecía tan agradable como ahora , que entonces <UNK> tu intención de no <UNK> nunca , y que el asunto se <UNK> de acuerdo contigo . </s>
+<s> - - sí , es cierto . </s>
+<s> debes recordar lo que te dije acerca de eso cuando <UNK> de ello la primera vez . </s>
+<s> estaba ya casi a la puerta de la casa , pues elizabeth había seguido paseando para <UNK> de encima . </s>
+<s> por consideración a su hermana no quiso <UNK> y sólo le dijo con una sonrisa : </s>
+<s> - - vamos , wickham ; somos hermanos . </s>
+<s> no <UNK> por el pasado . </s>
+<s> espero que de ahora en adelante no <UNK> por qué discutir . </s>
+<s> le dio la mano y él se la <UNK> con afectuosa galantería , aunque no sabía qué cara poner , y entraron en la casa . </s>
+<s> wickham quedó tan <UNK> con aquella conversación que nunca volvió a <UNK> , ni a provocar a su querida hermana elizabeth a <UNK> . </s>
+<s> y ella se alegró de haber dicho lo suficiente para que no <UNK> el tema más . </s>
+<s> llegó el día de la partida del joven matrimonio , y la señora bennet se vio forzada a una separación que al parecer iba a durar un año , por lo menos , ya que de ningún modo entraba en los <UNK> del señor bennet el que fuesen todos a <UNK> . </s>
+<s> - - ¡ oh , señor ! </s>
+<s> ¡ no lo sé ! </s>
+<s> ¡ acaso <UNK> dos o tres años ! </s>
+<s> - - <UNK> muy a menudo , querida . </s>
+<s> - - tan a menudo como pueda . </s>
+<s> pero ya sabes que las mujeres casadas no <UNK> de mucho tiempo para escribir . </s>
+<s> mis hermanas sí <UNK> <UNK> ; no <UNK> otra cosa que hacer . </s>
+<s> el adiós de wickham fue mucho más <UNK> que el de su mujer . </s>
+<s> sonrió , estuvo muy agradable y dijo cosas encantadoras . </s>
+<s> - - es un joven muy <UNK> - - dijo el señor bennet en cuanto se habían ido - - ; no he visto nunca otro igual . </s>
+<s> es una <UNK> de sonrisas y nos hace la <UNK> a todos . </s>
+<s> estoy <UNK> de él . </s>
+<s> <UNK> al mismo sir william lucas a que consiga un <UNK> más valioso . </s>
+<s> la pérdida de su hija <UNK> en la tristeza a la señora bennet por varios días . </s>
+<s> - - muchas veces pienso - - decía - - que no hay nada peor que separarse de las personas <UNK> . </s>
+<s> ¡ se queda una tan <UNK> sin ellas ! </s>
+<s> - - pues ya ves , ésa es una consecuencia de casar a las hijas - - observó elizabeth - - . </s>
+<s> te hará más feliz que las otras cuatro <UNK> <UNK> . </s>
+<s> no es eso . </s>
+<s> lydia no me <UNK> porque se haya casado , sino porque el regimiento de su marido está lejos . </s>
+<s> si hubiera estado más cerca , no se habría marchado tan pronto . </s>
+<s> pero el <UNK> que este suceso le causó se <UNK> en seguida y su mente empezó a <UNK> de nuevo con gran agitación ante la <UNK> de noticias que <UNK> por aquel entonces . </s>
+<s> el ama de llaves de netherfield había recibido órdenes de preparar la llegada de su amo que iba a tener lugar dentro de dos o tres días , para dedicarse a la <UNK> durante unas semanas . </s>
+<s> la señora bennet estaba <UNK> . </s>
+<s> miraba a jane y sonreía y <UNK> la cabeza <UNK> . </s>
+<s> - - bueno , bueno , ¿ <UNK> viene el señor bingley , hermana ? </s>
+<s> - - pues fue la señora philips la primera en darle la noticia - - . </s>
+<s> pues mejor . </s>
+<s> aunque no me importa . </s>
+<s> tú sabes que nada tenemos que ver con él y que no quiero volver a verlo . </s>
+<s> si quiere venir a netherfield , que venga . </s>
+<s> ¿ y quién sabe lo que puede pasar ? </s>
+<s> pero no nos importa . </s>
+<s> ya sabes que hace tiempo <UNK> no volver a decir palabra de esto . </s>
+<s> ¿ es cierto que viene ? </s>
+<s> - - puedes estar segura - - respondió la otra - - , porque la señora <UNK> estuvo en meryton ayer tarde ; la vi pasar y <UNK> dispuesta a saber la verdad ; ella me dijo que sí , que su amo llegaba . </s>
+<s> vendrá el jueves a más <UNK> ; puede que llegue el miércoles . </s>
+<s> la señora <UNK> me dijo que iba a la <UNK> a <UNK> carne para el miércoles y llevaba tres <UNK> de <UNK> <UNK> para <UNK> . </s>
+<s> al saber la noticia , jane mudó de color . </s>
+<s> hacía meses que entre ella y elizabeth no se hablaba de bingley , pero ahora en cuanto estuvieron solas le dijo : </s>
+<s> - - he notado , elizabeth , que cuando mi tía <UNK> la noticia del día , me estabas mirando . </s>
+<s> ya sé que pareció que me dio <UNK> , pero no te <UNK> que era por alguna <UNK> . </s>
+<s> me <UNK> confusa un momento porque me di cuenta de que me <UNK> observando . </s>
+<s> te aseguro que la noticia no me da tristeza ni gusto . </s>
+<s> de una cosa me alegro : de que viene solo , porque así lo veremos menos . </s>
+<s> no es que tenga miedo por mí , pero temo los comentarios de la gente . </s>
+<s> elizabeth no sabía qué pensar . </s>
+<s> si no le hubiera visto en derbyshire , habría podido creer que venía tan sólo por el <UNK> motivo , pero no dudaba de que aún <UNK> a jane , y hasta se <UNK> a pensar que venía con la aprobación de su amigo o que se había atrevido incluso a venir sin ella . </s>
+<s> « es duro - - pensaba a veces - - que este pobre hombre no pueda venir a una casa que ha alquilado <UNK> sin levantar todas estas <UNK> . </s>
+<s> yo le <UNK> en paz . » </s>
+<s> a pesar de lo que su hermana decía y creía de buena fe , elizabeth pudo notar que la <UNK> de la llegada de bingley le <UNK> . </s>
+<s> estaba distinta y más <UNK> que de costumbre . </s>
+<s> el tema del que habían <UNK> sus padres <UNK> hacía un año , <UNK> ahora de nuevo . </s>
+<s> - - querido mío , supongo que en cuanto llegue el señor bingley <UNK> a <UNK> . </s>
+<s> - - no y no . </s>
+<s> me <UNK> a hacerlo el año pasado , <UNK> que se iba a casar con una de mis hijas . </s>
+<s> pero todo acabó en agua de <UNK> , y no quiero volver a hacer semejante <UNK> como un tonto . </s>
+<s> su mujer le observó lo absolutamente <UNK> que sería aquella atención por parte de todos los señores de la vecindad en cuanto bingley llegase a netherfield . </s>
+<s> - - es una etiqueta que me <UNK> - - repuso el señor bennet - - . </s>
+<s> si quiere nuestra compañía , que la busque ; ya sabe dónde <UNK> . </s>
+<s> no puedo perder el tiempo corriendo detrás de los vecinos cada vez que se van y <UNK> . </s>
+<s> - - bueno , será muy <UNK> que no le <UNK> ; pero eso no me <UNK> invitarle a comer . </s>
+<s> vamos a tener en breve a la mesa a la señora long y a los <UNK> , y como <UNK> a nosotros <UNK> <UNK> , habrá justamente un lugar para él . </s>
+<s> <UNK> con esta decisión , quedó perfectamente dispuesta a soportar la descortesía de su esposo , aunque le <UNK> enormemente que , con tal motivo , todos los vecinos viesen a bingley antes que ellos . </s>
+<s> al acercarse el día de la llegada , jane dijo : </s>
+<s> - - a pesar de todo , empiezo a sentir que venga . </s>
+<s> no me importaría nada y le veré con la mayor indiferencia , pero no puedo resistir oír hablar de él <UNK> . </s>
+<s> mi madre lo hace con la mejor intención , pero no sabe , ni sabe nadie , el sufrimiento que me causa . </s>
+<s> no seré feliz hasta que bingley se haya ido de netherfield . </s>
+<s> - - querría decirte algo para <UNK> - - contestó elizabeth - - , pero no puedo . </s>
+<s> debes comprenderlo . </s>
+<s> y la <UNK> satisfacción de <UNK> paciencia a los que <UNK> me está <UNK> porque a ti nunca te falta . </s>
+<s> bingley llegó . </s>
+<s> la señora bennet trató de obtener con ayuda de las <UNK> las primeras noticias , para aumentar la ansiedad y el mal humor que la <UNK> . </s>
+<s> contaba los días que debían <UNK> para invitarle , ya que no <UNK> esperanzas de verlo antes . </s>
+<s> pero a la tercera mañana de la llegada de bingley al condado , desde la ventana de su <UNK> le vio que entraba por la <UNK> a caballo y se dirigía hacia la casa . </s>
+<s> llamó al punto a sus hijas para que <UNK> su gozo . </s>
+<s> jane se negó a dejar su lugar junto a la mesa . </s>
+<s> pero elizabeth , para complacer a su madre , se acercó a la ventana , miró y vio que bingley entraba con darcy , y se volvió a sentar al lado de su hermana . </s>
+<s> - - mamá , viene otro caballero con él - - dijo catherine - - . </s>
+<s> ¿ quién será ? </s>
+<s> - - supongo que algún conocido suyo , querida ; no le conozco . </s>
+<s> - - ¡ oh ! </s>
+<s> - - exclamó catherine - - . </s>
+<s> parece aquel señor que antes estaba con él . </s>
+<s> el señor … </s>
+<s> ¿ cómo se llama ? </s>
+<s> aquel señor alto y orgulloso . </s>
+<s> - - ¡ <UNK> dios ! </s>
+<s> ¿ el señor darcy ? </s>
+<s> pues sí , es él . </s>
+<s> bueno ; cualquier amigo del señor bingley será siempre <UNK> a esta casa ; si no fuera por eso … </s>
+<s> no puedo verle ni en <UNK> . </s>
+<s> jane miró a elizabeth con asombro e interés . </s>
+<s> sabía muy poco de su encuentro en derbyshire y , por consiguiente , comprendía el horror que había de <UNK> a su hermana ver a darcy casi por primera vez después de la carta <UNK> . </s>
+<s> las dos hermanas estaban bastante <UNK> ; cada una sufría por la otra , y como es natural , por sí misma . </s>
+<s> entretanto la madre seguía <UNK> sobre su odio a darcy y sobre su decisión de estar cortés con él sólo por consideración a bingley . </s>
+<s> ninguna de las chicas la escuchaba . </s>
+<s> elizabeth estaba <UNK> por algo que jane no podía sospechar , pues nunca se había atrevido a <UNK> la carta de la señora gardiner , ni a <UNK> el cambio de sus sentimientos por darcy . </s>
+<s> para jane , darcy no era más que el hombre cuyas proposiciones había rechazado elizabeth y cuyos méritos <UNK> . </s>
+<s> pero para elizabeth , darcy era el hombre a quien su familia debía el mayor de los favores , y a quien ella miraba con un interés , si no tan <UNK> , por lo menos tan razonable y justo como el que jane sentía por bingley . </s>
+<s> su asombro ante la <UNK> de darcy a netherfield , a longbourn , <UNK> de nuevo voluntariamente , era casi igual al que experimentó al verlo tan cambiado en derbyshire . </s>
+<s> el color , que había desaparecido de su semblante , <UNK> en seguida <UNK> a sus mejillas , y una sonrisa de placer dio <UNK> a sus ojos al pensar que el cariño y los deseos de darcy seguían siendo los mismos . </s>
+<s> pero no quería <UNK> por seguro . </s>
+<s> « primero veré cómo se <UNK> - - se dijo - - y luego dios <UNK> si puedo tener esperanzas . » </s>
+<s> se puso a trabajar atentamente y se esforzó por mantener la calma . </s>
+<s> no <UNK> levantar los ojos , hasta que su creciente curiosidad le hizo mirar a su hermana cuando la criada fue a abrir la puerta . </s>
+<s> jane estaba más pálida que de costumbre , pero más <UNK> de lo que elizabeth hubiese creído . </s>
+<s> cuando entraron los dos caballeros , <UNK> , pero los recibió con bastante tranquilidad , y sin dar ninguna muestra de resentimiento ni de innecesaria complacencia . </s>
+<s> elizabeth habló a los dos jóvenes lo menos que la educación <UNK> , y se dedicó a <UNK> con más <UNK> que nunca . </s>
+<s> sólo se <UNK> a dirigir una mirada a darcy . </s>
+<s> éste estaba tan serio como siempre , y a ella se le <UNK> que se parecía más al darcy que había conocido en hertfordshire que al que había visto en pemberley . </s>
+<s> pero quizá en presencia de su madre no se sentía igual que en presencia de sus tíos . </s>
+<s> era una suposición <UNK> , pero no improbable . </s>
+<s> miró también un instante a bingley , y le pareció que estaba contento y <UNK> a la vez . </s>
+<s> la señora bennet le recibió con unos <UNK> que dejaron <UNK> a sus dos hijas , especialmente por el contraste con su fría y <UNK> manera de <UNK> y tratar a darcy . </s>
+<s> particularmente elizabeth , sabiendo que su madre le debía a darcy la <UNK> de su hija <UNK> de tan <UNK> infamia , se entristeció profundamente por aquella <UNK> . </s>
+<s> darcy preguntó cómo estaban los señores gardiner , y elizabeth le contestó con cierta turbación . </s>
+<s> después , apenas dijo nada . </s>
+<s> no estaba sentado al lado de elizabeth , y acaso se debía a esto su silencio ; pero no estaba así en derbyshire . </s>
+<s> allí , cuando no podía hablarle a ella hablaba con sus amigos ; pero ahora pasaron varios minutos sin que se le <UNK> la voz , y cuando elizabeth , incapaz de contener su curiosidad , <UNK> la vista hacia él , le encontraba con más frecuencia mirando a jane que a ella , y a menudo mirando sólo al <UNK> . </s>
+<s> parecía más <UNK> y menos deseoso de agradar que en su último encuentro . </s>
+<s> elizabeth estaba decepcionada y <UNK> consigo misma por ello . </s>
+<s> « ¿ cómo pude <UNK> que estuviese de otro modo ? se decía - - . </s>
+<s> ni siquiera sé por qué ha venido aquí . » </s>
+<s> no tenía humor para hablar con nadie más que con él , pero le faltaba valor para <UNK> la palabra . </s>
+<s> le preguntó por su hermana , pero ya no supo más qué decirle . </s>
+<s> - - mucho tiempo ha pasado , señor bingley , desde que se fue usted - - dijo la señora bennet . </s>
+<s> - - efectivamente - - dijo bingley . </s>
+<s> - - empezaba a temer - - continuó ella - - que ya no volvería . </s>
+<s> la gente dice que por san <UNK> piensa usted abandonar esta comarca ; pero espero que no sea cierto . </s>
+<s> han ocurrido muchas cosas en la vecindad desde que usted se fue ; la señorita lucas se <UNK> y está <UNK> en hunsford , y también se <UNK> una de mis hijas . </s>
+<s> supongo que lo habrá usted sabido , seguramente lo habrá leído en los <UNK> . </s>
+<s> salió en el <UNK> y en el <UNK> , sólo que no estaba bien <UNK> . </s>
+<s> decía solamente : « el caballero george wickham <UNK> matrimonio con la señorita lydia bennet » , sin mencionar a su padre ni decir dónde vivía la novia ni nada . </s>
+<s> la <UNK> debió de ser obra de mi hermano gardiner , y no comprendo cómo pudo hacer una cosa tan <UNK> . </s>
+<s> ¿ lo vio usted ? </s>
+<s> bingley respondió que sí y la felicitó . </s>
+<s> elizabeth no se atrevía a levantar los ojos y no pudo ver qué cara ponía darcy . </s>
+<s> - - es delicioso tener una hija bien casada - - siguió diciendo - - , pero al mismo tiempo , señor bingley , es muy duro que se me haya ido tan lejos . </s>
+<s> se han <UNK> a <UNK> , que <UNK> muy al norte , según creo , y allí estarán no sé cuánto tiempo . </s>
+<s> el regimiento de mi <UNK> está destinado allí , porque habrán usted oído decir que ha dejado la guarnición del condado y que se ha pasado a los regulares . </s>
+<s> gracias a dios tiene todavía algunos amigos , aunque quizá no tantos como merece . </s>
+<s> elizabeth , sabiendo que esto iba dirigido a darcy , sintió tanta vergüenza que apenas podía sostenerse en la silla . </s>
+<s> sin embargo , hizo un <UNK> esfuerzo para hablar y preguntó a bingley si pensaba permanecer mucho tiempo en el campo . </s>
+<s> el respondió que unas semanas . </s>
+<s> - - cuando haya <UNK> usted todos sus <UNK> , señor bingley - - dijo la señora bennet - - , venga y <UNK> todos los que quiera en la propiedad de mi esposo . </s>
+<s> estoy segura que tendrá mucho gusto en ello y de que le <UNK> sus mejores <UNK> . </s>
+<s> el <UNK> de elizabeth aumentó con tan innecesaria y <UNK> atención . </s>
+<s> no le cabía la menor duda de que todas aquellas ilusiones que <UNK> después de un año <UNK> otra vez del mismo modo . </s>
+<s> pensó que años <UNK> de felicidad no podrían <UNK> a ella y a jane de aquellos momentos de penosa confusión . </s>
+<s> « no deseo más que una cosa - - se dijo - - , y es no volver a ver a ninguno de estos dos hombres . </s>
+<s> todo el placer que pueda proporcionar su compañía no basta para <UNK> esta vergüenza . </s>
+<s> ¡ ojalá no tuviera que volver a <UNK> nunca ! » </s>
+<s> pero aquella <UNK> que no podrían <UNK> años <UNK> de felicidad , se <UNK> poco después al observar que la belleza de su hermana volvía a <UNK> la admiración de su antiguo enamorado . </s>
+<s> al principio bingley habló muy poco con jane , pero a cada instante parecía más <UNK> de ella . </s>
+<s> la encontraba tan hermosa como el año anterior , tan <UNK> y tan afable , aunque no tan <UNK> . </s>
+<s> jane deseaba que no se le <UNK> ninguna variación y creía que hablaba como siempre , pero su mente estaba tan ocupada que a veces no se daba cuenta de su silencio . </s>
+<s> cuando los caballeros se levantaron para irse , la señora bennet no olvidó su <UNK> invitación . </s>
+<s> los dos jóvenes <UNK> y se acordó que <UNK> en longbourn dentro de pocos días . </s>
+<s> - - me debía una visita , señor bingley añadió la señora bennet - - , pues cuando se fue usted a la capital el último invierno , me prometió comer en familia con nosotros en cuanto regresara . </s>
+<s> ya ve que no lo he olvidado . </s>
+<s> estaba muy <UNK> porque no volvió usted para cumplir su compromiso . </s>
+<s> bingley pareció un poco <UNK> por esa reflexión , y dijo que lo sentía mucho , pero que sus asuntos le habían <UNK> . </s>
+<s> darcy y él se marcharon . </s>
+<s> la señora bennet había estado a punto de <UNK> a comer aquel mismo día , pero a pesar de que siempre se comía bien en su casa , no creía que dos platos fuesen de ningún modo suficientes para un hombre que le inspiraba tan <UNK> <UNK> , ni para <UNK> el <UNK> y el orgullo de otro que tenía diez mil libras al año de renta . </s>
+<s> en cuanto se marcharon , elizabeth salió a pasear para recobrar el ánimo o , mejor dicho , para meditar la causa que le había hecho <UNK> . </s>
+<s> la conducta de darcy la tenía asombrada y <UNK> . </s>
+<s> ¿ por qué vino - - se decía - - para estar en silencio , serio e indiferente ? » </s>
+<s> no podía <UNK> de modo <UNK> . </s>
+<s> « si pudo estar amable y complaciente con mis tíos en londres , ¿ por qué no conmigo ? </s>
+<s> si me temía , ¿ por qué vino ? </s>
+<s> y si ya no le <UNK> nada , ¿ por qué estuvo tan callado ? </s>
+<s> ¡ qué hombre más <UNK> ! </s>
+<s> no quiero pensar más en él . » </s>
+<s> involuntariamente mantuvo esta <UNK> durante un rato , porque se le acercó su hermana , cuyo alegre aspecto demostraba que estaba más satisfecha de la visita que ella . </s>
+<s> - - ahora - - le dijo - - , pasado este primer encuentro , me siento completamente tranquila . </s>
+<s> sé que soy fuerte y que ya no me <UNK> delante de él . </s>
+<s> me alegro de que venga a comer el martes , porque así se <UNK> que nos <UNK> simplemente como amigos <UNK> . </s>
+<s> - - sí , muy <UNK> - - contestó elizabeth <UNK> - - . </s>
+<s> ¡ oh , jane ! </s>
+<s> ¡ ten cuidado ! </s>
+<s> - - lizzy , querida , no vas a creer que soy tan débil como para correr ningún peligro . </s>
+<s> - - creo que estás en uno muy grande , porque él te ama como siempre . </s>
+<s> no volvieron a ver a bingley hasta el martes , y , entretanto , la señora bennet se entregó a todos los <UNK> planes que la alegría y la constante dulzura del caballero habían hecho <UNK> en media hora de visita . </s>
+<s> el martes se <UNK> en longbourn un <UNK> grupo de gente y los señores que con más <UNK> eran <UNK> llegaron con toda <UNK> . </s>
+<s> cuando entraron en el comedor , elizabeth observó atentamente a bingley para ver si <UNK> el lugar que siempre le había tocado en <UNK> <UNK> al lado de su hermana ; su prudente madre , pensando lo mismo , se guardó mucho de invitarle a que tomase asiento a su lado . </s>
+<s> bingley pareció dudar , pero jane <UNK> a mirar sonriente a su alrededor y la cosa quedó decidida : bingley se sentó al lado de jane . </s>
+<s> elizabeth , con <UNK> satisfacción , miró a darcy . </s>
+<s> éste <UNK> la mirada con <UNK> indiferencia , elizabeth habría imaginado que bingley había obtenido ya permiso de su amigo para disfrutar de su felicidad si no hubiese sorprendido los ojos de éste <UNK> también hacia darcy , con una expresión <UNK> , pero de <UNK> . </s>
+<s> la conducta de bingley con jane durante la comida <UNK> la admiración que sentía por ella , y aunque era más <UNK> que antes , elizabeth se quedó convencida de que si sólo <UNK> de él , su dicha y la de jane quedaría pronto <UNK> . </s>
+<s> a pesar de que no se atrevía a confiar en el resultado , elizabeth se quedó muy satisfecha y se sintió todo lo animada que su mal humor le <UNK> . </s>
+<s> darcy estaba al otro lado de la mesa , sentado al lado de la señora bennet , y elizabeth comprendía lo poco grata que les era a los dos semejante <UNK> , y lo poco <UNK> que resultaba para nadie . </s>
+<s> no estaba lo bastante cerca para oír lo que decían , pero pudo observar que casi no se hablaban y lo <UNK> y <UNK> que eran sus modales cuando lo hacían . </s>
+<s> esta antipatía de su madre por darcy le hizo más <UNK> a elizabeth el recuerdo de lo que todos le debían , y había momentos en que habría dado cualquier cosa por poder decir que su bondad no era <UNK> ni <UNK> por toda la familia . </s>
+<s> esperaba que la tarde le daría oportunidad de estar al lado de darcy y que no acabaría la visita sin poder cambiar con él algo más que el sencillo saludo de la llegada . </s>
+<s> estaba tan <UNK> y <UNK> que mientras esperaba en el salón la entrada de los caballeros , su <UNK> casi la puso de mal <UNK> . </s>
+<s> de la presencia de darcy dependía para ella toda esperanza de placer en aquella tarde . </s>
+<s> « si no se <UNK> hacia mí - - se decía - - me daré por vencida . » </s>
+<s> entraron los caballeros y pareció que darcy iba a hacer lo que ella <UNK> ; pero <UNK> las señoras se habían <UNK> alrededor de la mesa en donde la señora bennet <UNK> el té y elizabeth servía el café , estaban todas tan <UNK> que no quedaba ningún <UNK> libre a su lado ni lugar para otra silla . </s>
+<s> al acercarse los caballeros , una de las muchachas se <UNK> a elizabeth y le dijo al oído : </s>
+<s> - - los hombres no <UNK> a <UNK> ; ya lo tengo decidido ; no nos hacen ninguna falta , ¿ no es cierto ? </s>
+<s> darcy entonces se fue a otro lado de la estancia . </s>
+<s> elizabeth le seguía con la vista y <UNK> a todos con quienes <UNK> ; apenas tenía paciencia para servir el café , y llegó a ponerse <UNK> consigo misma por ser tan tonta . </s>
+<s> « ¡ un hombre al que he rechazado ! </s>
+<s> loca debo estar si espero que <UNK> su amor . </s>
+<s> no hay un solo hombre que no se <UNK> contra la debilidad que <UNK> una segunda <UNK> a la misma mujer . </s>
+<s> no hay <UNK> mayor para ellos . » </s>
+<s> se <UNK> un poco al ver que darcy venía a <UNK> la <UNK> de café , y ella aprovechó la oportunidad para preguntarle : </s>
+<s> - - ¿ sigue su hermana en pemberley ? </s>
+<s> - - sí , estará allí hasta las navidades . </s>
+<s> - - ¿ y está sola ? </s>
+<s> ¿ se han ido ya todos sus amigos ? </s>
+<s> - - sólo la <UNK> la señora annesley ; los demás se han ido a <UNK> a pasar estas tres semanas . </s>
+<s> a elizabeth no se le ocurrió más que decir , pero si él hubiese querido hablar , ¡ con qué placer le habría contestado ! </s>
+<s> no obstante , se quedó a su lado unos minutos , en silencio , hasta que la muchacha de antes se puso a <UNK> con elizabeth , y entonces él se retiró . </s>
+<s> una vez quitado el <UNK> de té y <UNK> las mesas de juego , se levantaron todas las señoras . </s>
+<s> elizabeth creyó entonces que podría estar con él , pero sus esperanzas <UNK> por el <UNK> cuando vio que su madre se <UNK> de darcy y le <UNK> a sentarse a su mesa de whist . </s>
+<s> elizabeth <UNK> ya a todas sus ilusiones . </s>
+<s> toda la tarde estuvieron <UNK> en mesas diferentes , pero los ojos de darcy se <UNK> tan a menudo donde ella estaba , que tanto el uno como el otro perdieron todas las <UNK> . </s>
+<s> la señora bennet había <UNK> que los dos caballeros de netherfield se <UNK> a cenar , pero fueron los primeros en pedir su coche y no hubo manera de <UNK> . </s>
+<s> - - bueno , niñas - - dijo la madre en cuanto se hubieron ido todos - - , ¿ qué me <UNK> ? </s>
+<s> a mi modo de ver todo ha ido hoy a pedir de boca . </s>
+<s> la comida ha estado tan bien presentada como las mejores que he visto ; el <UNK> <UNK> , en su punto , y todo el mundo dijo que las <UNK> eran <UNK> ; la <UNK> , cincuenta veces mejor que la que nos <UNK> la semana pasada en casa de los lucas ; y hasta el señor darcy reconoció que las <UNK> estaban muy bien <UNK> , y eso que él debe de tener dos o tres <UNK> <UNK> . </s>
+<s> y , por otra parte , jane querida , nunca <UNK> más guapa que esta tarde ; la señora long lo afirmó cuando yo le <UNK> su parecer . </s>
+<s> y ¿ qué crees que me dijo , además ? </s>
+<s> « ¡ oh , señora bennet , por fin la tendremos en netherfield ! » </s>
+<s> así lo dijo . </s>
+<s> <UNK> que la señora long es la mejor persona del mundo , y sus sobrinas son unas muchachas muy bien educadas y no son <UNK> del todo ; me gustan mucho . </s>
+<s> total que la señora bennet estaba de <UNK> humor . </s>
+<s> se había fijado lo bastante en la conducta de bingley para con jane para convencerse de que al fin lo iba a conseguir . </s>
+<s> estaba tan <UNK> y sus <UNK> sobre el gran porvenir que esperaba a su familia fueron tan lejos de lo razonable , que se disgustó muchísimo al ver que bingley no se <UNK> al día siguiente para <UNK> . </s>
+<s> - - ha sido un día muy agradable - - dijo jane a elizabeth - - . </s>
+<s> ¡ qué <UNK> y qué cordial fue la fiesta ! </s>
+<s> espero que se <UNK> . </s>
+<s> elizabeth se sonrió . </s>
+<s> - - no te <UNK> . </s>
+<s> me <UNK> que seas así , lizzy . </s>
+<s> te aseguro que ahora he aprendido a disfrutar de su conversación y que no veo en él más que un muchacho inteligente y amable . </s>
+<s> me encanta su proceder y no me importa que jamás haya pensado en mí . </s>
+<s> sólo encuentro que su trato es dulce y más atento que el de ningún otro hombre . </s>
+<s> - - ¡ eres cruel ! </s>
+<s> - - contestó su hermana - - . </s>
+<s> no me <UNK> sonreír y me estás <UNK> a hacerlo a cada momento . </s>
+<s> - - ¡ qué difícil es que te <UNK> en algunos casos ! </s>
+<s> - - ¡ y qué imposible en otros ! </s>
+<s> - - ¿ por qué te <UNK> en <UNK> de que siento más de lo que confieso ? </s>
+<s> - - no sabría qué <UNK> . </s>
+<s> a todos nos gusta dar <UNK> , pero sólo <UNK> lo que no merece la pena saber . </s>
+<s> <UNK> , pero si <UNK> en tu indiferencia , es mejor que yo no sea tu <UNK> . </s>
+<s> pocos días después de aquella visita , bingley volvió a longbourn , solo . </s>
+<s> su amigo se había ido a londres por la mañana , pero iba a regresar dentro de diez días . </s>
+<s> pasó con ellas una hora , y estuvo de excelente humor . </s>
+<s> la señora bennet le invitó a comer , bingley dijo que lo sentía , pero que estaba <UNK> en otro sitio . </s>
+<s> - - la próxima vez que venga - - repuso la señora bennet - - espero que <UNK> más suerte . </s>
+<s> - - tendré mucho gusto - - respondió bingley . </s>
+<s> y añadió que , si se lo <UNK> , <UNK> cualquier oportunidad para visitarles . </s>
+<s> - - ¿ puede usted venir mañana ? </s>
+<s> bingley dijo que sí , pues no tenía ningún compromiso para el día siguiente . </s>
+<s> llegó tan temprano que ninguna de las señoras estaba <UNK> , la señora bennet corrió al cuarto de sus hijas , en <UNK> y a medio <UNK> , <UNK> : </s>
+<s> - - ¡ jane , querida , date prisa y ve abajo ! </s>
+<s> ¡ ha venido el señor bingley ! </s>
+<s> es él , sin duda . </s>
+<s> ¡ ven , <UNK> ! </s>
+<s> <UNK> en seguida a ayudar a vestirse a la señorita jane . </s>
+<s> no te <UNK> del <UNK> de la señorita elizabeth . </s>
+<s> - - <UNK> en cuanto podamos - - dijo jane - - , pero me parece que catherine está más <UNK> que nosotras , porque subió hace media hora . </s>
+<s> - - ¡ <UNK> con lo que <UNK> ! </s>
+<s> ¿ qué tiene que ver en esto catherine ? </s>
+<s> tú eres la que debe <UNK> en seguida . </s>
+<s> ¿ dónde está tu <UNK> ? </s>
+<s> pero cuando su madre había salido , jane no quiso <UNK> sin alguna de sus hermanas . </s>
+<s> por la tarde , la madre volvió a intentar que bingley se <UNK> a solas con jane . </s>
+<s> después del té , el señor bennet se retiró a su biblioteca como de costumbre , y mary subió a tocar el piano . </s>
+<s> <UNK> desaparecido dos de los cinco obstáculos , la señora bennet se puso a mirar y a hacer <UNK> y <UNK> a elizabeth y a catherine sin que ellas lo <UNK> . </s>
+<s> catherine lo advirtió antes que elizabeth y preguntó con toda <UNK> : </s>
+<s> - - ¿ qué pasa , mamá ? </s>
+<s> ¿ por qué me haces <UNK> ? </s>
+<s> ¿ qué quieres que haga ? </s>
+<s> - - nada , niña , nada . </s>
+<s> no te hacía ninguna <UNK> . </s>
+<s> siguió sentada cinco minutos más , pero era incapaz de <UNK> una ocasión tan <UNK> . </s>
+<s> se levantó de pronto y le dijo a catherine : </s>
+<s> - - ven , cariño . </s>
+<s> tengo que hablar contigo . </s>
+<s> y se la llevó de la habitación . </s>
+<s> jane miró al instante a elizabeth <UNK> su pesar por aquella salida tan <UNK> y pidiéndole que no se fuera . </s>
+<s> pero a los pocos minutos la señora bennet abrió la puerta y le dijo a elizabeth : </s>
+<s> - - ven , querida . </s>
+<s> tengo que hablarte . </s>
+<s> elizabeth no tuvo más remedio que salir . </s>
+<s> - - <UNK> solos , ¿ <UNK> ? </s>
+<s> - - le dijo su madre en el vestíbulo - - . </s>
+<s> catherine y yo nos vamos arriba a mi cuarto . </s>
+<s> elizabeth no se atrevió a discutir con su madre ; pero se quedó en el vestíbulo hasta que la vio <UNK> con catherine , y entonces volvió al salón . </s>
+<s> los planes de la señora bennet no se <UNK> aquel día . </s>
+<s> bingley era un modelo de gentileza , pero no el novio <UNK> de su hija . </s>
+<s> su soltura y su alegría <UNK> en gran parte a la animación de la reunión de la noche ; aguantó toda la <UNK> y las <UNK> de la madre y escuchó todas sus <UNK> advertencias con una paciencia y una serenidad que dejaron muy complacida a jane . </s>
+<s> apenas <UNK> que le <UNK> para quedarse a cenar y , antes de que se fuera , la señora bennet le hizo una nueva invitación para que viniese a la mañana siguiente a <UNK> con su marido . </s>
+<s> después de este día , jane ya no dijo que bingley le fuese indiferente . </s>
+<s> las dos hermanas no hablaron una palabra acerca de él , pero elizabeth se <UNK> con la feliz convicción de que todo se <UNK> pronto , si darcy no volvía antes del tiempo indicado . </s>
+<s> sin embargo , estaba seriamente convencida de que todo esto habría tenido igualmente lugar sin la ausencia de dicho caballero . </s>
+<s> bingley <UNK> puntualmente a la <UNK> , y él y el señor bennet pasaron juntos la mañana del modo <UNK> . </s>
+<s> el señor bennet estuvo mucho más agradable de lo que su compañero esperaba . </s>
+<s> no había nada en bingley de presunción o de <UNK> que el otro pudiese ridiculizar o <UNK> <UNK> , por lo que estuvo con él más <UNK> y menos <UNK> de lo que solía . </s>
+<s> naturalmente , bingley regresó con el señor bennet a la casa para comer , y por la tarde la señora bennet volvió a <UNK> para <UNK> solo con su hija . </s>
+<s> elizabeth tenía que escribir una carta , y fue con ese fin al saloncillo poco después del té , pues como los demás se habían sentado a jugar , su presencia ya no era <UNK> para <UNK> las <UNK> de su madre . </s>
+<s> pero al entrar en el salón , después de haber terminado la carta , vio con <UNK> sorpresa que había razón para temer que su madre se hubiera salido con la suya . </s>
+<s> en efecto , al abrir la puerta <UNK> a . su hermana y a bingley solos , <UNK> en la chimenea como <UNK> en la más interesante conversación ; y por si esto no hubiese dado lugar a todas las sospechas , los rostros de ambos al volverse rápidamente y separarse lo habrían dicho todo . </s>
+<s> la situación debió de ser muy <UNK> para ellos , pero elizabeth iba a marcharse , cuando bingley , que , como jane , se había sentado , se levantó de pronto , dijo algunas palabras al oído de jane y salió de la estancia . </s>
+<s> jane no podía tener secretos para elizabeth , sobre todo , no podía <UNK> una noticia que sabía que la <UNK> . </s>
+<s> la <UNK> entre sus brazos y le confesó con la más viva <UNK> que era la mujer más dichosa del mundo . </s>
+<s> - - ¡ es demasiado ! </s>
+<s> - - añadió . </s>
+<s> ¡ es demasiado ! </s>
+<s> no lo merezco . </s>
+<s> ¡ oh ! </s>
+<s> ¿ por qué no serán todos tan felices como yo ? </s>
+<s> la enhorabuena de elizabeth fue tan <UNK> y tan ardiente y <UNK> tanto placer que no puede expresarse con palabras . </s>
+<s> cada una de sus frases <UNK> fue una fuente de dicha para jane . </s>
+<s> pero no pudo quedarse con elizabeth ni contarle la mitad de las cosas que tenía que <UNK> todavía . </s>
+<s> - - voy a ver al instante a mamá - - dijo - - . </s>
+<s> no puedo ignorar su afectuosa solicitud ni <UNK> que se <UNK> por otra persona . </s>
+<s> él acaba de ir a hablar con papá . </s>
+<s> ¡ oh , lizzy ! </s>
+<s> lo que voy a decir <UNK> de alegría a toda la familia . </s>
+<s> ¿ cómo podré resistir tanta dicha ? </s>
+<s> se fue <UNK> en busca de su madre que había <UNK> <UNK> la partida de cartas y estaba arriba con catherine . </s>
+<s> elizabeth se quedó sonriendo ante la facilidad y rapidez con que se había resuelto un asunto que había causado tantos meses de <UNK> y de dolor . </s>
+<s> « ¡ he aquí en qué ha <UNK> - - se dijo - - la <UNK> <UNK> de su amigo y toda la falsedad y las <UNK> de sus hermanas ! </s>
+<s> no podía darse un <UNK> más feliz , más prudente y más razonable . » </s>
+<s> a los pocos minutos entró bingley , que había terminado su corta <UNK> con el señor bennet . </s>
+<s> - - ¿ dónde está su hermana ? </s>
+<s> - - le dijo al instante de abrir la puerta . </s>
+<s> - - arriba , con mamá . </s>
+<s> creo que <UNK> en seguida . </s>
+<s> entonces bingley cerró la puerta y le pidió su <UNK> , <UNK> que le considerase como un hermano . </s>
+<s> elizabeth le dijo de todo corazón lo mucho que se alegraba de aquel futuro parentesco . </s>
+<s> se dieron las manos <UNK> y hasta que <UNK> jane , bingley estuvo hablando de su felicidad y de las perfecciones de su amada . </s>
+<s> elizabeth no creyó <UNK> sus esperanzas de dicha , a pesar del amor que <UNK> al joven , pues al buen entendimiento y al excelente corazón de jane se <UNK> la <UNK> de sentimientos y <UNK> con su <UNK> . </s>
+<s> la tarde transcurrió en medio del <UNK> general la satisfacción de jane daba a su rostro una luz y una expresión tan dulce que le hacían parecer más hermosa que nunca . </s>
+<s> catherine sonreía pensando que pronto le llegaría su <UNK> . </s>
+<s> la señora bennet dio su consentimiento y expresó su aprobación en términos <UNK> que , no obstante , no <UNK> a describir el <UNK> que sentía , y durante media hora no pudo hablarle a bingley de otra cosa . </s>
+<s> cuando el señor bennet se reunió con ellos para la cena , su voz y su aspecto <UNK> su alegría . </s>
+<s> pero ni una palabra salió de sus labios que <UNK> al asunto hasta que el invitado se despidió . </s>
+<s> tan pronto como se hubo ido , el señor bennet se volvió a su hija y le dijo : </s>
+<s> - - te <UNK> , jane . </s>
+<s> serás una mujer muy feliz . </s>
+<s> jane corrió hacia su padre , le dio un <UNK> y las gracias por su bondad . </s>
+<s> - - eres una buena muchacha - - añadió el padre - - y <UNK> la suerte que has tenido . </s>
+<s> os <UNK> muy bien . </s>
+<s> <UNK> caracteres son muy <UNK> . </s>
+<s> <UNK> tan <UNK> el uno con el otro que nunca <UNK> nada , tan <UNK> que os <UNK> cualquier criado , y tan <UNK> que siempre <UNK> más de lo que <UNK> . </s>
+<s> - - eso sí que no . </s>
+<s> la imprudencia o el descuido en cuestiones de dinero sería <UNK> para mí . </s>
+<s> - - ¡ gastar más de lo tenga ! </s>
+<s> - - exclamó la señora bennet - - . </s>
+<s> ¿ qué estás diciendo ? </s>
+<s> bingley posee cuatro o cinco mil libras anuales , y puede que más . </s>
+<s> después , dirigiéndose a su hija , añadió : </s>
+<s> ¡ oh , jane , querida , vida mía , soy tan feliz que no voy a poder <UNK> ojo en toda la noche ! </s>
+<s> ya sabía yo que esto llegaría ; siempre dije que al final se <UNK> todo . </s>
+<s> estaba segura de que tu <UNK> no iba a ser en <UNK> . </s>
+<s> recuerdo que en cuanto lo vi la primera vez que llegó a hertfordshire , pensé que por fuerza <UNK> que <UNK> . </s>
+<s> ¡ es el hombre más guapo que he visto en mi vida ! </s>
+<s> wickham y lydia quedaron <UNK> . </s>
+<s> jane era ahora su hija favorita , sin ninguna comparación ; en aquel momento las demás no le <UNK> nada . </s>
+<s> las hermanas menores pronto empezaron a pedirle a jane todo lo que deseaban y que ella iba a poder <UNK> en breve . </s>
+<s> mary quería <UNK> la biblioteca de netherfield , y catherine le suplicó que <UNK> allí unos cuantos bailes en invierno . </s>
+<s> bingley , como era natural , iba a longbourn todos los días . </s>
+<s> con frecuencia llegaba antes del almuerzo y se quedaba hasta después de la cena , menos cuando algún bárbaro <UNK> , nunca <UNK> lo bastante , le <UNK> a comer , y bingley se creía obligado a aceptar . </s>
+<s> elizabeth tenía pocas oportunidades de conversar con su hermana , pues mientras bingley estaba presente , jane no tenía ojos ni oídos para nadie más ; pero resultaba muy útil al uno y al otro en las horas de separación que a veces se <UNK> . </s>
+<s> en ausencia de jane , bingley <UNK> siempre a elizabeth para darse el gusto de hablar de su amada ; y cuando bingley se iba , jane <UNK> constantemente al mismo consuelo . </s>
+<s> - - ¡ no sabes lo feliz que me ha hecho - - le dijo una noche a su hermana - - al <UNK> que ignoraba que yo había estado en londres la pasada <UNK> ! </s>
+<s> ¡ me parecía imposible ! </s>
+<s> - - me lo figuraba . </s>
+<s> pero ¿ cómo se <UNK> ? </s>
+<s> - - debe de haber sido cosa de sus hermanas . </s>
+<s> la verdad es que no querían saber nada conmigo , cosa que no me extraña , pues bingley hubiese podido encontrar algo mejor desde todos los puntos de vista . </s>
+<s> pero cuando vean , como supongo que verán , que su hermano es feliz a mi lado , se <UNK> y <UNK> a ser amigas , aunque nunca como antes . </s>
+<s> - - esto es lo más <UNK> que te he oído decir en mi vida - - exclamó elizabeth - - . </s>
+<s> ¡ <UNK> ! </s>
+<s> me <UNK> de veras que <UNK> en la <UNK> amistad de la señorita bingley . </s>
+<s> - - ¿ <UNK> , elizabeth , que al irse a la capital el pasado noviembre me <UNK> de veras y sólo la certeza de que me era indiferente le impidió volver ? </s>
+<s> - - se <UNK> un poquito , en realidad ; pero esto habla muy en favor de su modestia . </s>
+<s> esto <UNK> a jane , naturalmente , a hacer un <UNK> de la falta de presunción de su novio y del poco valor que daba a sus propias cualidades . </s>
+<s> elizabeth se alegró de que no hubiese <UNK> a su amigo <UNK> de la intromisión de éste , pues a pesar de que jane poseía el corazón más generoso y <UNK> al <UNK> del mundo , esto podía haber <UNK> en ella algún prejuicio contra darcy . </s>
+<s> - - soy indudablemente la <UNK> más afortunada de la tierra exclamó jane . </s>
+<s> ¡ oh , lizzy , qué pena me da ser la más feliz de la casa ! </s>
+<s> ¡ si por lo menos tú también lo <UNK> ! </s>
+<s> ¡ si hubiera otro hombre como bingley para ti ! </s>
+<s> - - aunque me <UNK> <UNK> como él nunca sería tan dichosa como tú . </s>
+<s> mientras no tenga tu carácter , jamás podré disfrutar de tanta felicidad . </s>
+<s> no , no ; déjame como estoy . </s>
+<s> si tengo buena suerte , puede que con el tiempo <UNK> otro collins . </s>
+<s> el estado de los asuntos de la familia de longbourn no podía permanecer en secreto . </s>
+<s> la señora bennet tuvo el privilegio de <UNK> a la señora philips y ésta se <UNK> a <UNK> sin previo permiso por las casas de todos los vecinos de meryton . </s>
+<s> los bennet no tardaron en ser <UNK> la familia más afortunada del mundo , a pesar de que pocas semanas antes , con ocasión de la fuga de lydia , se les había considerado como la gente más <UNK> de la tierra . </s>
+<s> una mañana , aproximadamente una semana después de la <UNK> de bingley , mientras éste se hallaba <UNK> en el saloncillo con las señoras de longbourn , fueron <UNK> por el ruido de un carruaje y miraron a la ventana , <UNK> un landó de cuatro caballos que <UNK> la <UNK> de césped de delante de la casa . </s>
+<s> era demasiado temprano para visitas y además el <UNK> del coche no correspondía a ninguno de los vecinos ; los caballos eran de <UNK> y ni el carruaje ni la <UNK> de los <UNK> les eran conocidos . </s>
+<s> pero era evidente que alguien venía a la casa . </s>
+<s> bingley le propuso a jane irse a pasear al <UNK> de <UNK> para evitar que el <UNK> les <UNK> . </s>
+<s> se fueron los dos , y las tres que se quedaron en el comedor continuaron sus conjeturas , aunque con poca satisfacción , hasta que se abrió la puerta y entró la visita . </s>
+<s> era lady catherine de bourgh . </s>
+<s> verdad es que todas esperaban alguna sorpresa , pero ésta fue superior a todas las <UNK> . </s>
+<s> aunque la señora bennet y catherine no conocían a aquella señora , no se quedaron menos <UNK> que elizabeth . </s>
+<s> entró en la estancia con aire todavía más antipático que de costumbre ; contestó al saludo de elizabeth con una simple inclinación de cabeza , y se sentó sin decir palabra . </s>
+<s> elizabeth le había dicho su nombre a la señora bennet , cuando entró su señoría , aunque ésta no había <UNK> ninguna presentación . </s>
+<s> la señora bennet , <UNK> aunque muy <UNK> al ver en su casa a persona de tanto rango , la recibió con la mayor cortesía . </s>
+<s> estuvieron <UNK> todas en silencio durante un rato , hasta que al fin lady catherine dijo con <UNK> a elizabeth : </s>
+<s> - - supongo que estará usted bien , y <UNK> que esa señora es su madre . </s>
+<s> elizabeth contestó que sí <UNK> . </s>
+<s> - - y esa otra imagino que será una de sus hermanas . </s>
+<s> - - sí , señora - - respondió la señora bennet muy <UNK> de poder hablar con lady catherine - - . </s>
+<s> es la <UNK> ; la más joven de todas se ha casado hace poco , y la mayor está en el jardín paseando con un caballero que creo no <UNK> en formar parte de nuestra familia . </s>
+<s> - - tienen ustedes una finca muy pequeña - - dijo su señoría después de un corto silencio . </s>
+<s> - - no es nada en comparación con rosings , señora ; hay que reconocerlo ; pero le aseguro que es mucho mejor que la de sir william lucas . </s>
+<s> - - ésta ha de ser una habitación muy molesta en las tardes de verano ; las ventanas <UNK> por completo a <UNK> . </s>
+<s> la señora bennet le aseguró que nunca estaban allí después de comer , y añadió : </s>
+<s> - - ¿ puedo <UNK> la libertad de preguntar a su señoría qué tal ha dejado a los señores collins ? </s>
+<s> - - muy bien ; les vi <UNK> por la noche . </s>
+<s> elizabeth esperaba que ahora le daría alguna carta de charlotte , pues éste parecía el único motivo probable de su visita ; pero lady catherine no sacó ninguna carta , y elizabeth siguió con su <UNK> . </s>
+<s> la señora bennet suplicó <UNK> a su señoría que tomase algo , pero lady catherine <UNK> el <UNK> con gran firmeza y sin excesiva educación . </s>
+<s> luego <UNK> , le dijo a elizabeth : </s>
+<s> - - señorita bennet , me parece que ahí , a un lado de la pradera , hay un sitio <UNK> y <UNK> . </s>
+<s> me gustaría dar una vuelta por él si me hiciese el honor de <UNK> . </s>
+<s> - - <UNK> , querida - - exclamó la madre - - , <UNK> a su señoría todos los paseos . </s>
+<s> creo que la <UNK> le va a <UNK> . </s>
+<s> elizabeth <UNK> , corrió a su cuarto a buscar su <UNK> y esperó abajo a su <UNK> <UNK> . </s>
+<s> al pasar por el vestíbulo , lady catherine abrió las <UNK> del comedor y del salón y después de una corta <UNK> declaró que eran piezas <UNK> , después de lo cual siguió andando . </s>
+<s> el carruaje seguía en la puerta y elizabeth vio que la <UNK> de su señoría estaba en él . </s>
+<s> <UNK> en silencio por el sendero de <UNK> que conducía a los <UNK> . </s>
+<s> elizabeth estaba decidida a no dar conversación a <UNK> señora que parecía más <UNK> y desagradable aún que de costumbre . </s>
+<s> ¿ cómo pude decir alguna vez que se parecía a su sobrino ? , se dijo al mirarla a la cara . </s>
+<s> cuando entraron en un <UNK> , lady catherine le dijo lo siguiente : </s>
+<s> - - seguramente <UNK> usted , señorita bennet , la razón de mi viaje hasta aquí . </s>
+<s> su propio corazón y su conciencia tienen que decirle el motivo de mi visita . </s>
+<s> elizabeth la <UNK> con el natural asombro : </s>
+<s> - - está usted equivocada , señora . </s>
+<s> de ningún modo puedo <UNK> el honor de su presencia . </s>
+<s> - - señorita bennet - - repuso su señoría con tono <UNK> - - , debe usted saber que no me gustan las <UNK> ; por muy poco <UNK> que usted quiera ser , yo no soy así . </s>
+<s> mi carácter ha sido siempre <UNK> por su <UNK> y franqueza y en un asunto de tanta importancia como el que aquí me trae me <UNK> mucho menos de mi modo de ser . </s>
+<s> ha llegado a mis oídos que no sólo su hermana está a punto de casarse muy <UNK> , sino que usted , señorita bennet , es posible que se una después con mi sobrino darcy . </s>
+<s> aun sabiendo que esto es una <UNK> falsedad y aunque no quiero <UNK> a mi sobrino , <UNK> que haya algún <UNK> de verdad en ello , <UNK> en el acto venir a <UNK> a usted mis sentimientos . </s>
+<s> - - si creyó usted de veras que eso era imposible - replicó elizabeth roja de asombro y de desdén - , me <UNK> que se haya molestado en venir tan lejos . </s>
+<s> ¿ qué es lo que se <UNK> ? </s>
+<s> - - ante todo , intentar que esa noticia sea <UNK> en todas sus partes . </s>
+<s> - - su <UNK> a longbourn para visitarme a mí y a mi familia - - observó elizabeth fríamente - - , la <UNK> con más <UNK> de verdad , si es que tal noticia ha <UNK> . </s>
+<s> - - ¿ que si ha <UNK> ? </s>
+<s> ¿ pretende <UNK> ? </s>
+<s> ¿ no han sido ustedes mismos los que se han tomado el trabajo de <UNK> ? </s>
+<s> - - jamás he oído nada que se le parezca . </s>
+<s> - - ¿ y va usted a decirme también que no hay ningún <UNK> de lo que le digo ? </s>
+<s> - - no presumo de tanta franqueza como su señoría . </s>
+<s> usted puede hacerme preguntas que yo puedo no querer contestar . </s>
+<s> - - ¡ es <UNK> ! </s>
+<s> señorita bennet , <UNK> en que me <UNK> . </s>
+<s> ¿ le ha hecho mi sobrino proposiciones de matrimonio ? </s>
+<s> - - su señoría ha <UNK> ya que eso era imposible . </s>
+<s> - - debe <UNK> , tiene que <UNK> mientras darcy <UNK> el <UNK> de la razón . </s>
+<s> pero sus artes y sus <UNK> pueden haberle hecho olvidar en un momento de <UNK> lo que debe a toda su familia y a sí mismo . </s>
+<s> a lo mejor le ha <UNK> usted a hacerlo . </s>
+<s> - - si lo hubiese hecho , no sería yo quien lo <UNK> . </s>
+<s> - - señorita bennet , ¿ sabe usted quién soy ? </s>
+<s> no estoy acostumbrada a ese <UNK> . </s>
+<s> soy casi el familiar más cercano que tiene mi sobrino en el mundo , y tengo motivos para saber cuáles son sus más <UNK> <UNK> . </s>
+<s> - - pero no los tiene usted para saber cuáles son los míos , ni el proceder de usted es el más indicado para <UNK> a ser más <UNK> . </s>
+<s> - - <UNK> bien : ese matrimonio al que tiene usted la presunción de <UNK> nunca podrá realizarse , nunca . </s>
+<s> el señor darcy está <UNK> con mi hija . </s>
+<s> ¿ qué tiene usted que decir ahora ? </s>
+<s> - - sólo esto : que si es así , no tiene usted razón para suponer que me hará proposición alguna . </s>
+<s> lady catherine vaciló un momento y luego dijo : </s>
+<s> - - el compromiso entre ellos es <UNK> . </s>
+<s> desde su infancia han sido <UNK> el uno para el otro . </s>
+<s> era el mayor deseo de la madre de él y de la de ella . </s>
+<s> desde que <UNK> <UNK> su unión ; y ahora , en el momento en que los anhelos de las dos hermanas iban a realizarse , ¿ lo va a impedir la <UNK> de una muchacha de <UNK> <UNK> , sin ninguna categoría y <UNK> por completo a la familia ? </s>
+<s> ¿ no valen nada para usted los deseos de los amigos de darcy , <UNK> a su <UNK> compromiso con la señorita de bourgh ? </s>
+<s> ¿ ha perdido usted toda noción de decencia y de delicadeza ? </s>
+<s> ¿ no me ha oído usted decir que desde su edad más temprana fue destinado a su prima ? </s>
+<s> - - sí , lo he oído decir ; pero , ¿ qué tiene que ver eso conmigo ? </s>
+<s> si no hubiera otro <UNK> para que yo me casara con su sobrino , tenga por seguro que no dejaría de <UNK> nuestra boda por suponer que su madre y su tía deseaban que se uniese con la señorita de bourgh . </s>
+<s> ustedes dos hicieron lo que pudieron con <UNK> ese matrimonio , pero su <UNK> depende de otros . </s>
+<s> si el señor darcy no se siente <UNK> a su prima ni por el honor ni por la inclinación , ¿ por qué no habría de <UNK> a otra ? </s>
+<s> y si soy yo la <UNK> , ¿ por qué no habría de aceptarlo ? </s>
+<s> - - porque se lo <UNK> el honor , el decoro , la prudencia e incluso el interés . </s>
+<s> sí , señorita bennet , el interés ; porque no <UNK> usted ser <UNK> por la familia o los amigos de darcy si obra usted <UNK> contra la voluntad de todos . </s>
+<s> será usted <UNK> , <UNK> y <UNK> por todas las relaciones de darcy . </s>
+<s> su <UNK> será una <UNK> ; sus nombres no serán nunca <UNK> por ninguno de nosotros . </s>
+<s> - - <UNK> desgracias son <UNK> - - replicó elizabeth - - . </s>

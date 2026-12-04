@@ -5,9 +5,10 @@ An application that, given several training corpora, enables text generation usi
 ## Tokenization
 
 Run `python tokenization/tokenizator.py` to process the default books in
-`default_input/`. Outputs are written to `tokenization/output/`; document
-tokenization runs in parallel, and each corpus contains `train.txt`, `val.txt`,
-`test.txt`, `vocabulario.json`, and `estadisticas.json`.
+`default_input/` independently. Outputs are written to `tokenization/output/`,
+one folder per input document; document tokenization runs in parallel. Each
+folder contains `train.txt`, `val.txt`, `test.txt`, `vocabulario.json`, and
+`estadisticas.json`.
 
 Pass one or more `.txt` paths to process a custom corpus:
 
@@ -17,8 +18,10 @@ from tokenization import procesar_corpus
 stats = procesar_corpus(
     ["path/to/book.txt"],
     salida="path/to/output",
-    nombre="my_corpus",
 )
 ```
+
+For deliberate multi-document grouping, call `procesar_combinado(...)` or run
+`python tokenization/tokenizator.py --combinar my_corpus book1.txt book2.txt`.
 
 Run `python tokenization/tokenizator.py --test` for tokenizer tests.
