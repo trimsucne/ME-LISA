@@ -1,7 +1,9 @@
+#!/usr/bin/env python3
+"""Count repetitions or the n-grams in the tokens train.txt files"""
+
 import json
 from pathlib import Path
 
-"""Count repetitions or the n-grams in the tokens train.txt files"""
 OUTPUT_DIR = Path(__file__).resolve().parent / "output"
 
 def gen_tokens(path: str):
@@ -28,15 +30,19 @@ def count_ngram(n, file_path):
     for _ in range(n-2):
         token = next(gen, None)
         if token is None:
-            return counter
-        key.append(token)
+            key = None
+        else:
+            key.append(token)
 
     key = tuple(key)
 
     for token in gen:
-        ngram = key + (token,)
-        counter[ngram] = counter.get(ngram, 0) + 1
-        key = ngram[1:]
+
+        sub_dict = counter.setdefault(key, {})
+
+        sub_dict[token] = sub_dict.get(token, 0) + 1
+
+        key = key[1::] + (token, )
 
     return counter
 

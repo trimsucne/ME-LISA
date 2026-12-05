@@ -30,3 +30,19 @@ For deliberate multi-document grouping, call `procesar_combinado(...)` or run
 `python tokenization/tokenizator.py --combinar my_corpus book1.txt book2.txt`.
 
 Run `python tokenization/tokenizator.py --test` for tokenizer tests.
+
+## Probabilities
+
+Call `get_probabilities(n, count_output_dir)` to combine each corpus's counts
+from `count/output/<corpus>/<n>-gram.json` into one model file,
+`probabilities/output/<n>-gram.json`:
+
+```python
+from probabilities.probabilities import get_probabilities
+
+files = get_probabilities(3, "count/output")
+```
+
+Each file maps a complete n-gram tuple to its conditional probability.
+Unigrams are normalized by total token count; higher orders divide each
+n-gram count by the summed counts sharing its prefix across all corpora.
