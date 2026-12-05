@@ -4,11 +4,15 @@ An application that, given several training corpora, enables text generation usi
 
 ## Tokenization
 
-Run `python tokenization/tokenizator.py` to process the default books in
-`default_input/` independently. Outputs are written to `tokenization/output/`,
-one folder per input document; document tokenization runs in parallel. Each
-folder contains raw `train.txt`, `val.txt`, `test.txt` sentence tokens and
-`estadisticas.json` with sentence/token counts. Tokenizer does not build
+Run `python main.py` to process default books in `default_input/`. Corpus
+tokenization runs in parallel; as each corpus finishes, its n-gram counts
+(orders 5 through 1) are queued in parallel without waiting for other corpora.
+Tokenized files are written to `tokenization/output/<corpus>/`, with
+`train.txt`, `val.txt`, `test.txt`, and `estadisticas.json`. Counts are written
+to `count/output/<corpus>/<order>-gram.json`.
+
+Run `python tokenization/tokenizator.py` to tokenize corpora without counting.
+This command processes corpora sequentially. Tokenizer does not build
 vocabularies or replace out-of-vocabulary words; model code owns that policy.
 
 Pass one or more `.txt` paths to process a custom corpus:

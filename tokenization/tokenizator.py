@@ -5,7 +5,6 @@ import argparse
 import glob
 import json
 import os
-from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 
@@ -172,12 +171,7 @@ def _procesar_documentos(rutas, p_train, p_val, quitar_encabezados):
         (str(ruta), p_train, p_val, quitar_encabezados)
         for ruta in rutas
     ]
-    if len(argumentos) < 2:
-        return [_leer_y_dividir(argumento) for argumento in argumentos]
-
-    max_workers = min(len(argumentos), os.cpu_count() or 1)
-    with ProcessPoolExecutor(max_workers=max_workers) as executor:
-        return list(executor.map(_leer_y_dividir, argumentos))
+    return [_leer_y_dividir(argumento) for argumento in argumentos]
 
 
 def _guardar_corpus(train, val, test, carpeta, libros=None):
@@ -217,9 +211,9 @@ def procesar_combinado(rutas, salida=DEFAULT_OUTPUT_DIR, nombre="corpus",
         raise ValueError("At least one input .txt file is required")
     for ruta in rutas:
         if ruta.suffix.lower() != ".txt":
-            raise ValueError("Input files must use the .txt extension: {}".format(ruta))
+            raise ValueError(f"Input files must use the .txt extension: {ruta}")
         if not ruta.is_file():
-            raise FileNotFoundError("Input file does not exist: {}".format(ruta))
+            raise FileNotFoundError(f"Input file does not exist: {ruta}")
 
     partes_por_libro = _procesar_documentos(
         rutas, p_train, p_val, quitar_encabezados
@@ -273,12 +267,7 @@ def procesar_corpus(rutas=None, salida=DEFAULT_OUTPUT_DIR, p_train=0.8,
         )
         for ruta in rutas
     ]
-    if len(argumentos) == 1:
-        resultados = [_procesar_archivo_worker(argumentos[0])]
-    else:
-        max_workers = min(len(argumentos), os.cpu_count() or 1)
-        with ProcessPoolExecutor(max_workers=max_workers) as executor:
-            resultados = list(executor.map(_procesar_archivo_worker, argumentos))
+    resultados = [_procesar_archivo_worker(argumento) for argumento in argumentos]
     return dict(resultados)
 
 
@@ -301,12 +290,7 @@ def main(argv=None):
         "--conservar-encabezados", action="store_true",
         help="Keep titles and chapter numbering"
     )
-    parser.add_argument("--test", action="store_true", help="Run tokenizer tests")
     args = parser.parse_args(argv)
-
-    if args.test:
-        _pruebas()
-        return
 
     rutas = []
     for patron in args.archivos:
@@ -336,7 +320,7 @@ def main(argv=None):
             quitar_encabezados=quitar_encabezados,
         )
     for nombre, resultado in stats.items():
-        print("{}: {}".format(nombre, json.dumps(resultado, ensure_ascii=False)))
+        print(f"{nombre}: {json.dumps(resultado, ensure_ascii=False)}")
 
 
 if __name__ == "__main__":
