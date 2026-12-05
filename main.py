@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """Orchestrate corpus tokenization and parallel n-gram counting."""
 
 import os
@@ -20,10 +21,8 @@ def run_pipeline(corpus_paths=None, max_ngram=MAX_NGRAM, max_workers=None):
         raise ValueError("max_ngram must be a positive integer")
 
     if corpus_paths is None:
-        corpus_paths = sorted(
-            DEFAULT_INPUT_DIR.glob("*.txt"),
-            key=lambda path: path.name.lower(),
-        )
+        corpus_paths = sorted(DEFAULT_INPUT_DIR.glob("*.txt"), 
+                              key=lambda path: path.name.lower())
     else:
         corpus_paths = [Path(path) for path in corpus_paths]
     if not corpus_paths:
@@ -33,16 +32,13 @@ def run_pipeline(corpus_paths=None, max_ngram=MAX_NGRAM, max_workers=None):
     if len(names) != len(set(names)):
         raise ValueError("Input files must have unique names without extensions")
 
-    worker_count = max_workers or min(
-        os.cpu_count() or 1,
-        max(len(corpus_paths), max_ngram),
-    )
+    worker_count = max_workers or min(os.cpu_count() or 1, 
+                                      max(len(corpus_paths), max_ngram))
     pending = {}
     with ProcessPoolExecutor(max_workers=worker_count) as executor:
         for corpus_path in corpus_paths:
-            future = executor.submit(
-                procesar_archivo, corpus_path, TOKEN_OUTPUT_DIR
-            )
+            future = executor.submit(procesar_archivo, corpus_path,
+                                     TOKEN_OUTPUT_DIR)
             pending[future] = ("tokenize", corpus_path, None)
 
         while pending:
@@ -52,21 +48,14 @@ def run_pipeline(corpus_paths=None, max_ngram=MAX_NGRAM, max_workers=None):
                 future.result()
 
                 if task_type == "tokenize":
-                    train_file = (
-                        TOKEN_OUTPUT_DIR / corpus_path.stem / "train.txt"
-                    )
+                    train_file = (TOKEN_OUTPUT_DIR / corpus_path.stem / "train.txt")
                     print(f"Tokenized {corpus_path.name}")
                     for order in range(max_ngram, 0, -1):
-                        count_future = executor.submit(
-                            run_count, order, train_file, COUNT_OUTPUT_DIR
-                        )
-                        pending[count_future] = (
-                            "count", corpus_path, order
-                        )
+                        count_future = executor.submit(run_count, order, train_file,
+                                                       COUNT_OUTPUT_DIR)
+                        pending[count_future] = ("count", corpus_path, order)
                 else:
-                    print(
-                        f"Counted {ngram_order}-gram for {corpus_path.name}"
-                    )
+                    print(f"Counted {ngram_order}-gram for {corpus_path.name}")
 
 
 if __name__ == "__main__":
