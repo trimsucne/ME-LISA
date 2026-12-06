@@ -4,6 +4,7 @@ from tkinterdnd2 import TkinterDnD as td, DND_FILES
 from pathlib import Path
 from collections.abc import Callable
 import customtkinter as ctk
+from .TrainingInterface import processFiles, DEFAULT_INP_DIR, DEFAULT_OUT_DIR
 
 class FileDragDrop(ctk.CTkFrame):
     def __init__(self, master = None, cnf = {}, onChange: Callable[[FileDragDrop]]|None = None, **kw):
@@ -69,7 +70,7 @@ class FileDragDrop(ctk.CTkFrame):
             return ret + "..."
     
     def clickHandle(self, event):
-        files = tkf.askopenfilenames(filetypes=(("Archivos de texto","*.txt"), ("Todos los archivos", "*")))
+        files = tkf.askopenfilenames(initialdir=str(DEFAULT_INP_DIR), filetypes=(("Archivos de texto","*.txt"), ("Todos los archivos", "*")))
 
         for file in files:
             self.path = file
@@ -142,7 +143,7 @@ class TrainingTab(ttk.Frame):
         lbl = ctk.CTkLabel(top, text="Entrenamiento", font=('TkDefaultFont', 25, "bold"))
         lbl.pack(anchor="w", side="left", pady=10)
         
-        ctk.CTkButton(top, text="Entrenar").pack(side="right")
+        ctk.CTkButton(top, text="Entrenar", command=self.train).pack(side="right")
         
         fileUp = ctk.CTkFrame(self)
         fileUp.pack(expand=True, fill="both")
@@ -197,6 +198,11 @@ class TrainingTab(ttk.Frame):
         else:
             delta = int(-1 * (event.delta / 120)) if abs(event.delta) >= 120 else int(-1 * event.delta)
             self.files._parent_canvas.xview_scroll(delta, "units")
+    
+    def train(self):
+        saveTo = tkf.askdirectory(title="Guardar Entrenamiento", parent=self,initialdir=DEFAULT_OUT_DIR, mustexist=False)
+        if saveTo:
+            processFiles(self.filePaths, Path(saveTo))
     
     def newFile(self, newFile: FileDragDrop):
         if newFile.path not in self.filePaths:

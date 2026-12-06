@@ -5,8 +5,8 @@ from pathlib import Path
 from collections.abc import Callable
 import customtkinter as ctk
 
-from TrainingTab import TrainingTab
-from GenerateTab import GenerateTab
+from .TrainingTab import TrainingTab
+from .GenerateTab import GenerateTab
 
 class MainApp(ctk.CTk, td.DnDWrapper):
     def __init__(self):
