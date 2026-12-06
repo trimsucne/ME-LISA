@@ -7,10 +7,6 @@ import json
 import os
 from pathlib import Path
 
-
-INICIO = "<s>"
-FIN = "</s>"
-
 FIN_ORACION = {".", "?", "!", "…"}
 CIERRE = {".", "?", "!", "…", '"', "”", "»", ")"}
 RAYAS = "-–—‒―"
@@ -92,7 +88,7 @@ def dividir_oraciones(tokens):
             terminada = True
     if actual:
         oraciones.append(actual)
-    return [[INICIO] + [token.lower() for token in oracion] + [FIN]
+    return [[token for token in oracion]
             for oracion in oraciones]
 
 

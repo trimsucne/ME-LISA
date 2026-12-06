@@ -155,13 +155,13 @@ def get_probs(n, probs_output_dir):
 def adapt_base(base):
     if base == "":
         return ["S"]
-    return ["S"] + base.lower().split()
+    return ["S"] + base.split()
 
 
 if __name__ == "__main__":
     result = generate(
         {1: 0.05, 2: 0.1, 3: 0.2, 4: 0.3, 5: 0.35},
-        r"C:\Users\secoe\Documents\Projects\Stochastic Models\ME-LISA\probabilities\output\probs",
+        r"C:\Users\santi\NoOneDrive\college\stocastic_modeling\Melisa\probabilities\output\probs",
         lenght=50,
         top_k=30
     )

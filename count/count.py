@@ -28,7 +28,7 @@ def count_ngram(n, file_path):
             counter["count"] += 1
         return counter
 
-    key = ['S']
+    key = ['<S>']
 
     for _ in range(n-2):
         token = next(gen, None)
