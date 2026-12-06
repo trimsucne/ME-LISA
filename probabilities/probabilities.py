@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """
 Process counts per-model count output files to get the models probabilites
-It applies an smoothing or backoff technique for OOV words (TODO).
 """
 
 import json
