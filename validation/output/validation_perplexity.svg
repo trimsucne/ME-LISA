@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="480" viewBox="0 0 810 480">
+<rect width="100%" height="100%" fill="white"/>
+<text x="405.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="18">Perplejidad sobre validación</text>
+<line x1="82" y1="390.0" x2="620" y2="390.0" stroke="#e5e7eb"/>
+<text x="72" y="394.0" text-anchor="end" font-family="sans-serif" font-size="11">10^2</text>
+<line x1="82" y1="335.7" x2="620" y2="335.7" stroke="#e5e7eb"/>
+<text x="72" y="339.7" text-anchor="end" font-family="sans-serif" font-size="11">10^3</text>
+<line x1="82" y1="281.3" x2="620" y2="281.3" stroke="#e5e7eb"/>
+<text x="72" y="285.3" text-anchor="end" font-family="sans-serif" font-size="11">10^4</text>
+<line x1="82" y1="227.0" x2="620" y2="227.0" stroke="#e5e7eb"/>
+<text x="72" y="231.0" text-anchor="end" font-family="sans-serif" font-size="11">10^5</text>
+<line x1="82" y1="172.7" x2="620" y2="172.7" stroke="#e5e7eb"/>
+<text x="72" y="176.7" text-anchor="end" font-family="sans-serif" font-size="11">10^6</text>
+<line x1="82" y1="118.3" x2="620" y2="118.3" stroke="#e5e7eb"/>
+<text x="72" y="122.3" text-anchor="end" font-family="sans-serif" font-size="11">10^7</text>
+<line x1="82" y1="64.0" x2="620" y2="64.0" stroke="#e5e7eb"/>
+<text x="72" y="68.0" text-anchor="end" font-family="sans-serif" font-size="11">10^8</text>
+<line x1="82" y1="64" x2="82" y2="390" stroke="#374151"/>
+<line x1="82" y1="390" x2="620" y2="390" stroke="#374151"/>
+<text x="20" y="227.0" transform="rotate(-90 20 227.0)" text-anchor="middle" font-family="sans-serif" font-size="12">Perplejidad (escala logarítmica)</text>
+<text x="126.8" y="412" text-anchor="end" transform="rotate(-30 126.8 412)" font-family="sans-serif" font-size="10">Crimen y Castigo</text>
+<text x="216.5" y="412" text-anchor="end" transform="rotate(-30 216.5 412)" font-family="sans-serif" font-size="10">Don Quijote de la Mancha</text>
+<text x="306.2" y="412" text-anchor="end" transform="rotate(-30 306.2 412)" font-family="sans-serif" font-size="10">El Mundo Como Obra De Arte</text>
+<text x="395.8" y="412" text-anchor="end" transform="rotate(-30 395.8 412)" font-family="sans-serif" font-size="10">El Mundo y sus Demonios</text>
+<text x="485.5" y="412" text-anchor="end" transform="rotate(-30 485.5 412)" font-family="sans-serif" font-size="10">Orgullo y Prejuicio</text>
+<text x="575.2" y="412" text-anchor="end" transform="rotate(-30 575.2 412)" font-family="sans-serif" font-size="10">Un yanqui en la corte del Rey Arturo</text>
+<polyline points="126.8,336.0 216.5,336.1 306.2,330.6 395.8,296.5 485.5,339.3 575.2,319.7" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="126.8" cy="336.0" r="3" fill="#2563eb"/>
+<circle cx="216.5" cy="336.1" r="3" fill="#2563eb"/>
+<circle cx="306.2" cy="330.6" r="3" fill="#2563eb"/>
+<circle cx="395.8" cy="296.5" r="3" fill="#2563eb"/>
+<circle cx="485.5" cy="339.3" r="3" fill="#2563eb"/>
+<circle cx="575.2" cy="319.7" r="3" fill="#2563eb"/>
+<line x1="638" y1="64" x2="660" y2="64" stroke="#2563eb" stroke-width="3"/>
+<text x="666" y="68" font-family="sans-serif" font-size="11">1-gram</text>
+<polyline points="126.8,293.4 216.5,288.9 306.2,283.5 395.8,222.2 485.5,298.6 575.2,249.6" fill="none" stroke="#dc2626" stroke-width="2"/>
+<circle cx="126.8" cy="293.4" r="3" fill="#dc2626"/>
+<circle cx="216.5" cy="288.9" r="3" fill="#dc2626"/>
+<circle cx="306.2" cy="283.5" r="3" fill="#dc2626"/>
+<circle cx="395.8" cy="222.2" r="3" fill="#dc2626"/>
+<circle cx="485.5" cy="298.6" r="3" fill="#dc2626"/>
+<circle cx="575.2" cy="249.6" r="3" fill="#dc2626"/>
+<line x1="638" y1="86" x2="660" y2="86" stroke="#dc2626" stroke-width="3"/>
+<text x="666" y="90" font-family="sans-serif" font-size="11">2-gram</text>
+<polyline points="126.8,165.9 216.5,181.3 306.2,186.7 395.8,119.6 485.5,165.5 575.2,137.1" fill="none" stroke="#059669" stroke-width="2"/>
+<circle cx="126.8" cy="165.9" r="3" fill="#059669"/>
+<circle cx="216.5" cy="181.3" r="3" fill="#059669"/>
+<circle cx="306.2" cy="186.7" r="3" fill="#059669"/>
+<circle cx="395.8" cy="119.6" r="3" fill="#059669"/>
+<circle cx="485.5" cy="165.5" r="3" fill="#059669"/>
+<circle cx="575.2" cy="137.1" r="3" fill="#059669"/>
+<line x1="638" y1="108" x2="660" y2="108" stroke="#059669" stroke-width="3"/>
+<text x="666" y="112" font-family="sans-serif" font-size="11">3-gram</text>
+<polyline points="126.8,112.3 216.5,130.4 306.2,146.0 395.8,92.9 485.5,112.9 575.2,98.5" fill="none" stroke="#9333ea" stroke-width="2"/>
+<circle cx="126.8" cy="112.3" r="3" fill="#9333ea"/>
+<circle cx="216.5" cy="130.4" r="3" fill="#9333ea"/>
+<circle cx="306.2" cy="146.0" r="3" fill="#9333ea"/>
+<circle cx="395.8" cy="92.9" r="3" fill="#9333ea"/>
+<circle cx="485.5" cy="112.9" r="3" fill="#9333ea"/>
+<circle cx="575.2" cy="98.5" r="3" fill="#9333ea"/>
+<line x1="638" y1="130" x2="660" y2="130" stroke="#9333ea" stroke-width="3"/>
+<text x="666" y="134" font-family="sans-serif" font-size="11">4-gram</text>
+<polyline points="126.8,103.3 216.5,118.8 306.2,137.4 395.8,90.0 485.5,103.9 575.2,93.5" fill="none" stroke="#ea580c" stroke-width="2"/>
+<circle cx="126.8" cy="103.3" r="3" fill="#ea580c"/>
+<circle cx="216.5" cy="118.8" r="3" fill="#ea580c"/>
+<circle cx="306.2" cy="137.4" r="3" fill="#ea580c"/>
+<circle cx="395.8" cy="90.0" r="3" fill="#ea580c"/>
+<circle cx="485.5" cy="103.9" r="3" fill="#ea580c"/>
+<circle cx="575.2" cy="93.5" r="3" fill="#ea580c"/>
+<line x1="638" y1="152" x2="660" y2="152" stroke="#ea580c" stroke-width="3"/>
+<text x="666" y="156" font-family="sans-serif" font-size="11">5-gram</text>
+<polyline points="126.8,366.5 216.5,363.8 306.2,370.4 395.8,319.5 485.5,368.3 575.2,342.2" fill="none" stroke="#0891b2" stroke-width="2"/>
+<circle cx="126.8" cy="366.5" r="3" fill="#0891b2"/>
+<circle cx="216.5" cy="363.8" r="3" fill="#0891b2"/>
+<circle cx="306.2" cy="370.4" r="3" fill="#0891b2"/>
+<circle cx="395.8" cy="319.5" r="3" fill="#0891b2"/>
+<circle cx="485.5" cy="368.3" r="3" fill="#0891b2"/>
+<circle cx="575.2" cy="342.2" r="3" fill="#0891b2"/>
+<line x1="638" y1="174" x2="660" y2="174" stroke="#0891b2" stroke-width="3"/>
+<text x="666" y="178" font-family="sans-serif" font-size="11">interpolated</text>
+</svg>

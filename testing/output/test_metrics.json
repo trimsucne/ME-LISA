@@ -1,0 +1,254 @@
+[
+  {
+    "corpus": "Crimen y Castigo",
+    "model": "1-gram",
+    "tokens": 24879,
+    "log_loss": 7.042541779827415,
+    "perplexity": 1144.2924527985253
+  },
+  {
+    "corpus": "Crimen y Castigo",
+    "model": "2-gram",
+    "tokens": 24879,
+    "log_loss": 9.114564281429988,
+    "perplexity": 9086.67452525169
+  },
+  {
+    "corpus": "Crimen y Castigo",
+    "model": "3-gram",
+    "tokens": 24879,
+    "log_loss": 14.581667398522871,
+    "perplexity": 2151481.857040862
+  },
+  {
+    "corpus": "Crimen y Castigo",
+    "model": "4-gram",
+    "tokens": 24879,
+    "log_loss": 16.393717095577166,
+    "perplexity": 13173490.800414715
+  },
+  {
+    "corpus": "Crimen y Castigo",
+    "model": "5-gram",
+    "tokens": 24879,
+    "log_loss": 16.749131689131907,
+    "perplexity": 18795568.63537904
+  },
+  {
+    "corpus": "Crimen y Castigo",
+    "model": "interpolated",
+    "tokens": 24879,
+    "log_loss": 5.807798715217928,
+    "perplexity": 332.8855426789785
+  },
+  {
+    "corpus": "Don Quijote de la Mancha",
+    "model": "1-gram",
+    "tokens": 39632,
+    "log_loss": 6.986623429486917,
+    "perplexity": 1082.0616433829878
+  },
+  {
+    "corpus": "Don Quijote de la Mancha",
+    "model": "2-gram",
+    "tokens": 39632,
+    "log_loss": 9.098175094446548,
+    "perplexity": 8938.96504284573
+  },
+  {
+    "corpus": "Don Quijote de la Mancha",
+    "model": "3-gram",
+    "tokens": 39632,
+    "log_loss": 13.712554609813608,
+    "perplexity": 902166.7147183637
+  },
+  {
+    "corpus": "Don Quijote de la Mancha",
+    "model": "4-gram",
+    "tokens": 39632,
+    "log_loss": 15.687963515400098,
+    "perplexity": 6504231.450195878
+  },
+  {
+    "corpus": "Don Quijote de la Mancha",
+    "model": "5-gram",
+    "tokens": 39632,
+    "log_loss": 16.096836228574467,
+    "perplexity": 9789649.661992135
+  },
+  {
+    "corpus": "Don Quijote de la Mancha",
+    "model": "interpolated",
+    "tokens": 39632,
+    "log_loss": 5.859725059190239,
+    "perplexity": 350.6277288945874
+  },
+  {
+    "corpus": "El Mundo Como Obra De Arte",
+    "model": "1-gram",
+    "tokens": 14151,
+    "log_loss": 7.94947549914774,
+    "perplexity": 2834.0880789631124
+  },
+  {
+    "corpus": "El Mundo Como Obra De Arte",
+    "model": "2-gram",
+    "tokens": 14151,
+    "log_loss": 10.741391663275254,
+    "perplexity": 46230.344243406245
+  },
+  {
+    "corpus": "El Mundo Como Obra De Arte",
+    "model": "3-gram",
+    "tokens": 14151,
+    "log_loss": 15.241832412529893,
+    "perplexity": 4163357.5602411795
+  },
+  {
+    "corpus": "El Mundo Como Obra De Arte",
+    "model": "4-gram",
+    "tokens": 14151,
+    "log_loss": 16.58255995133705,
+    "perplexity": 15911615.7588168
+  },
+  {
+    "corpus": "El Mundo Como Obra De Arte",
+    "model": "5-gram",
+    "tokens": 14151,
+    "log_loss": 16.751548759709816,
+    "perplexity": 18841053.79960421
+  },
+  {
+    "corpus": "El Mundo Como Obra De Arte",
+    "model": "interpolated",
+    "tokens": 14151,
+    "log_loss": 6.693410045949503,
+    "perplexity": 807.0697097980421
+  },
+  {
+    "corpus": "El Mundo y sus Demonios",
+    "model": "1-gram",
+    "tokens": 7669,
+    "log_loss": 10.988140077599226,
+    "perplexity": 59168.233324283436
+  },
+  {
+    "corpus": "El Mundo y sus Demonios",
+    "model": "2-gram",
+    "tokens": 7669,
+    "log_loss": 15.740789743431886,
+    "perplexity": 6857062.790970536
+  },
+  {
+    "corpus": "El Mundo y sus Demonios",
+    "model": "3-gram",
+    "tokens": 7669,
+    "log_loss": 17.072061432582487,
+    "perplexity": 25959843.793499082
+  },
+  {
+    "corpus": "El Mundo y sus Demonios",
+    "model": "4-gram",
+    "tokens": 7669,
+    "log_loss": 17.28047316309573,
+    "perplexity": 31975264.03997814
+  },
+  {
+    "corpus": "El Mundo y sus Demonios",
+    "model": "5-gram",
+    "tokens": 7669,
+    "log_loss": 17.324950639400203,
+    "perplexity": 33429544.720061347
+  },
+  {
+    "corpus": "El Mundo y sus Demonios",
+    "model": "interpolated",
+    "tokens": 7669,
+    "log_loss": 10.583293272125252,
+    "perplexity": 39469.88567406169
+  },
+  {
+    "corpus": "Orgullo y Prejuicio",
+    "model": "1-gram",
+    "tokens": 11482,
+    "log_loss": 6.931479595308277,
+    "perplexity": 1024.0079766929036
+  },
+  {
+    "corpus": "Orgullo y Prejuicio",
+    "model": "2-gram",
+    "tokens": 11482,
+    "log_loss": 9.08539366014881,
+    "perplexity": 8825.439304848878
+  },
+  {
+    "corpus": "Orgullo y Prejuicio",
+    "model": "3-gram",
+    "tokens": 11482,
+    "log_loss": 14.416438370797717,
+    "perplexity": 1823810.1701135042
+  },
+  {
+    "corpus": "Orgullo y Prejuicio",
+    "model": "4-gram",
+    "tokens": 11482,
+    "log_loss": 16.54740677724396,
+    "perplexity": 15361989.119148351
+  },
+  {
+    "corpus": "Orgullo y Prejuicio",
+    "model": "5-gram",
+    "tokens": 11482,
+    "log_loss": 16.956129842014715,
+    "perplexity": 23118179.146199558
+  },
+  {
+    "corpus": "Orgullo y Prejuicio",
+    "model": "interpolated",
+    "tokens": 11482,
+    "log_loss": 5.821227053688279,
+    "perplexity": 337.3857902179158
+  },
+  {
+    "corpus": "Un yanqui en la corte del Rey Arturo",
+    "model": "1-gram",
+    "tokens": 10853,
+    "log_loss": 7.502699659097519,
+    "perplexity": 1812.9301071925067
+  },
+  {
+    "corpus": "Un yanqui en la corte del Rey Arturo",
+    "model": "2-gram",
+    "tokens": 10853,
+    "log_loss": 10.424460610263516,
+    "perplexity": 33673.303125322214
+  },
+  {
+    "corpus": "Un yanqui en la corte del Rey Arturo",
+    "model": "3-gram",
+    "tokens": 10853,
+    "log_loss": 15.434153055612637,
+    "perplexity": 5046235.388419328
+  },
+  {
+    "corpus": "Un yanqui en la corte del Rey Arturo",
+    "model": "4-gram",
+    "tokens": 10853,
+    "log_loss": 17.105905363894763,
+    "perplexity": 26853463.469958264
+  },
+  {
+    "corpus": "Un yanqui en la corte del Rey Arturo",
+    "model": "5-gram",
+    "tokens": 10853,
+    "log_loss": 17.296794315237833,
+    "perplexity": 32501419.23896806
+  },
+  {
+    "corpus": "Un yanqui en la corte del Rey Arturo",
+    "model": "interpolated",
+    "tokens": 10853,
+    "log_loss": 6.563802056665149,
+    "perplexity": 708.962090877819
+  }
+]

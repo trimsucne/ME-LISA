@@ -225,4 +225,7 @@ __marimo__/
 
 # Output Files
 *.json
+!validation/output/validation_weights.json
+!validation/output/validation_metrics.json
+!testing/output/test_metrics.json
 generated_*.txt

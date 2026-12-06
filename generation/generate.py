@@ -125,8 +125,6 @@ def get_options(n, prob_dict: dict, new_base, probs_output_dir):
 
     unigram_options = {}
     for token, probability in prob_dict["tokens"].items():
-        # Unigram files use one-token tuples with repr().
-        token = token[2:-3]
         unigram_options[token] = unigram_options.get(token, 0.0) + probability
     return unigram_options
 

@@ -43,9 +43,41 @@ from probabilities.probabilities import get_probabilities
 files = get_probabilities(3, "count/output")
 ```
 
-Each file maps a complete n-gram tuple to its conditional probability.
-Unigrams are normalized by total token count; higher orders divide each
-n-gram count by the summed counts sharing its prefix across all corpora.
+Each file contains conditional probabilities. Unigrams map tokens to their
+probabilities and are normalized by total token count; higher orders map
+contexts to next-token distributions, normalized by the summed counts for
+that context across all corpora.
+
+## Validation and testing
+
+After training the probability models with `python main.py`, tune the
+interpolation weights using each corpus's validation split:
+
+```powershell
+python validation\validate.py
+```
+
+The script fits one set of weights by maximizing validation likelihood and
+writes `validation/output/validation_weights.json`,
+`validation/output/validation_metrics.csv`,
+`validation/output/validation_metrics.json`, and
+`validation/output/validation_perplexity.svg`. The report compares each
+n-gram order with the interpolated model, by corpus.
+
+Evaluate the tuned weights once on the held-out test splits:
+
+```powershell
+python testing\test.py
+```
+
+Test results are written under `testing/output/` in CSV, JSON, and SVG
+formats. Both scripts accept `--corpus-dir`, `--probabilities-dir`, and
+`--output-dir`; the test script also accepts `--weights-file`.
+
+The evaluation treats all sentence lines as the same flattened token stream
+used by the training counter. Tokens with zero probability under every
+available order use a fixed `1e-12` floor so perplexity remains finite and
+reports remain comparable.
 
 ## Generation
 
