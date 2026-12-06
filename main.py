@@ -5,8 +5,9 @@ import os
 from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
 from pathlib import Path
 
-from count.count import run_count
 from tokenization.tokenizator import procesar_archivo
+from count.count import run_count
+from probabilities.probabilities import get_probabilities
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent
@@ -56,6 +57,7 @@ def run_pipeline(corpus_paths=None, max_ngram=MAX_NGRAM, max_workers=None):
                         pending[count_future] = ("count", corpus_path, order)
                 else:
                     print(f"Counted {ngram_order}-gram for {corpus_path.name}")
+
 
 
 if __name__ == "__main__":
