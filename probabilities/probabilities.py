@@ -49,9 +49,16 @@ def get_total_counts(n, count_output_dir, output_dir=OUTPUT_DIR):
 def get_probabilities(n, count_output_dir, output_dir=OUTPUT_DIR):
     if not isinstance(n, int) or n < 1:
             raise ValueError("n must be a positive integer")
-    counts = get_total_counts(n, count_output_dir, output_dir)
-    probabilities = {}
+    probabilities = get_total_counts(n, count_output_dir, output_dir)
 
+    if n == 1:
+        probabilities["tokens"] = {ngram: obs / probabilities["count"]
+                                   for ngram, obs in probabilities["tokens"].items()}
+        del probabilities["count"]
+    else:
+        probabilities = {ngram: {"tokens": {word: obs / sub_dict["count"]
+                                 for word, obs in sub_dict["tokens"].items()}}
+                                 for ngram, sub_dict in probabilities.items()}
 
     # Write JSON
     output_sub_dir = (output_dir / "probs")
