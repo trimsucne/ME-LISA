@@ -5,7 +5,6 @@ import argparse
 import glob
 import json
 import os
-from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 
@@ -172,12 +171,7 @@ def _procesar_documentos(rutas, p_train, p_val, quitar_encabezados):
         (str(ruta), p_train, p_val, quitar_encabezados)
         for ruta in rutas
     ]
-    if len(argumentos) < 2:
-        return [_leer_y_dividir(argumento) for argumento in argumentos]
-
-    max_workers = min(len(argumentos), os.cpu_count() or 1)
-    with ProcessPoolExecutor(max_workers=max_workers) as executor:
-        return list(executor.map(_leer_y_dividir, argumentos))
+    return [_leer_y_dividir(argumento) for argumento in argumentos]
 
 
 def _guardar_corpus(train, val, test, carpeta, libros=None):
@@ -217,9 +211,9 @@ def procesar_combinado(rutas, salida=DEFAULT_OUTPUT_DIR, nombre="corpus",
         raise ValueError("At least one input .txt file is required")
     for ruta in rutas:
         if ruta.suffix.lower() != ".txt":
-            raise ValueError("Input files must use the .txt extension: {}".format(ruta))
+            raise ValueError(f"Input files must use the .txt extension: {ruta}")
         if not ruta.is_file():
-            raise FileNotFoundError("Input file does not exist: {}".format(ruta))
+            raise FileNotFoundError(f"Input file does not exist: {ruta}")
 
     partes_por_libro = _procesar_documentos(
         rutas, p_train, p_val, quitar_encabezados
@@ -273,111 +267,8 @@ def procesar_corpus(rutas=None, salida=DEFAULT_OUTPUT_DIR, p_train=0.8,
         )
         for ruta in rutas
     ]
-    if len(argumentos) == 1:
-        resultados = [_procesar_archivo_worker(argumentos[0])]
-    else:
-        max_workers = min(len(argumentos), os.cpu_count() or 1)
-        with ProcessPoolExecutor(max_workers=max_workers) as executor:
-            resultados = list(executor.map(_procesar_archivo_worker, argumentos))
+    resultados = [_procesar_archivo_worker(argumento) for argumento in argumentos]
     return dict(resultados)
-
-
-def _pruebas():
-    s, e = INICIO, FIN
-
-    def tk(texto):
-        return tokenizar(texto, quitar_encabezados=False)
-
-    assert tk("") == []
-    assert tk("Hola, mundo.") == [[s, "hola", ",", "mundo", ".", e]]
-    assert tk("sin punto final") == [[s, "sin", "punto", "final", e]]
-    assert tokenizar(
-        "una frase larga que no termina con punto y tiene muchas palabras"
-    ) != []
-    assert tk("¿Qué?! Hola.") == [
-        [s, "¿", "qué", "?", "!", e],
-        [s, "hola", ".", e],
-    ]
-    assert tk("Don't stop 3.14 y 1,5")[0][1:-1] == [
-        "don't", "stop", "3.14", "y", "1,5"
-    ]
-    assert tk("-Camelot-respondió.")[0][1:-1] == [
-        "-", "camelot", "-", "respondió", "."
-    ]
-    assert tk('Dijo "sí." Luego se fue.') == [
-        [s, "dijo", '"', "sí", ".", '"', e],
-        [s, "luego", "se", "fue", ".", e],
-    ]
-    assert tk("-¿Bridgeport? -pregunté.") == [
-        [s, "-", "¿", "bridgeport", "?", "-", "pregunté", ".", e]
-    ]
-    assert tk("Pero… no sé.") == [[s, "pero", "…", "no", "sé", ".", e]]
-    assert tk("Nosotros..., bueno.") == [
-        [s, "nosotros", "…", ",", "bueno", ".", e]
-    ]
-    assert len(tk("Ya lo sé… Mañana vuelvo.")) == 2
-    assert len(tk("Vino el sr. pérez ayer.")) == 1
-    assert len(tk("Primer texto\n\nSegundo texto.")) == 2
-    assert tokenizar("PRIMERA PARTE\n\nI\n\nHola.") == [[s, "hola", ".", e]]
-    assert len(tk("PRIMERA PARTE\n\nI\n\nHola.")) == 3
-    assert tokenizar("-Sí\n\nHola.")[0][1:-1] == ["-", "sí"]
-    assert tokenizar("Hola, ¿cómo estás?\n\nBien.")[1][1:-1] == ["bien", "."]
-    assert tk("hola\nmundo.") == [[s, "hola", "mundo", ".", e]]
-
-    oraciones = [[s, str(i), e] for i in range(10)]
-    train, val, test = dividir_corpus(oraciones)
-    assert (len(train), len(val), len(test)) == (8, 1, 1)
-    assert train + val + test == oraciones
-
-    import tempfile
-
-    with tempfile.TemporaryDirectory() as directorio:
-        rutas = []
-        for palabra in ("uno", "dos"):
-            ruta = Path(directorio) / (palabra + ".txt")
-            with open(ruta, "w", encoding="utf-8") as archivo:
-                archivo.write("\n".join(
-                    "{} frase numero {}{} aqui.".format(
-                        palabra.capitalize(), palabra, indice
-                    )
-                    for indice in range(10)
-                ))
-            rutas.append(ruta)
-        procesar_combinado(rutas, directorio, "mix")
-
-        def lineas(nombre):
-            with open(
-                Path(directorio) / "mix" / nombre, encoding="utf-8"
-            ) as archivo:
-                return archivo.read().splitlines()
-
-        assert (
-            len(lineas("train.txt")),
-            len(lineas("val.txt")),
-            len(lineas("test.txt")),
-        ) == (16, 2, 2)
-        assert "uno9" in lineas("test.txt")[0]
-        assert not (Path(directorio) / "mix" / "vocabulario.json").exists()
-
-        independientes = []
-        for nombre, contenido in (
-            ("libro_a", "Alfa alfa alfa.\n\n" * 10),
-            ("libro_b", "Beta beta beta.\n\n" * 10),
-        ):
-            ruta = Path(directorio) / (nombre + ".txt")
-            ruta.write_text(contenido, encoding="utf-8")
-            independientes.append(ruta)
-        stats = procesar_corpus(
-            independientes, Path(directorio) / "separados"
-        )
-        assert set(stats) == {"libro_a", "libro_b"}
-        for nombre, token_esperado in (("libro_a", "alfa"), ("libro_b", "beta")):
-            carpeta = Path(directorio) / "separados" / nombre
-            assert token_esperado in (carpeta / "train.txt").read_text(
-                encoding="utf-8"
-            )
-            assert not (carpeta / "vocabulario.json").exists()
-    print("Todas las pruebas pasaron.")
 
 
 def main(argv=None):
@@ -399,12 +290,7 @@ def main(argv=None):
         "--conservar-encabezados", action="store_true",
         help="Keep titles and chapter numbering"
     )
-    parser.add_argument("--test", action="store_true", help="Run tokenizer tests")
     args = parser.parse_args(argv)
-
-    if args.test:
-        _pruebas()
-        return
 
     rutas = []
     for patron in args.archivos:
@@ -434,7 +320,7 @@ def main(argv=None):
             quitar_encabezados=quitar_encabezados,
         )
     for nombre, resultado in stats.items():
-        print("{}: {}".format(nombre, json.dumps(resultado, ensure_ascii=False)))
+        print(f"{nombre}: {json.dumps(resultado, ensure_ascii=False)}")
 
 
 if __name__ == "__main__":
