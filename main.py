@@ -5,8 +5,9 @@ import os
 from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
 from pathlib import Path
 
-from count.count import run_count
 from tokenization.tokenizator import procesar_archivo
+from count.count import run_count
+from probabilities.probabilities import get_probabilities
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent
@@ -35,6 +36,7 @@ def run_pipeline(corpus_paths=None, max_ngram=MAX_NGRAM, max_workers=None):
     worker_count = max_workers or min(os.cpu_count() or 1, 
                                       max(len(corpus_paths), max_ngram))
     pending = {}
+    completed_counts = {order: 0 for order in range(1, max_ngram + 1)}
     with ProcessPoolExecutor(max_workers=worker_count) as executor:
         for corpus_path in corpus_paths:
             future = executor.submit(procesar_archivo, corpus_path,
@@ -54,8 +56,19 @@ def run_pipeline(corpus_paths=None, max_ngram=MAX_NGRAM, max_workers=None):
                         count_future = executor.submit(run_count, order, train_file,
                                                        COUNT_OUTPUT_DIR)
                         pending[count_future] = ("count", corpus_path, order)
-                else:
+                elif task_type == "count":
                     print(f"Counted {ngram_order}-gram for {corpus_path.name}")
+                    completed_counts[ngram_order] += 1
+                    if completed_counts[ngram_order] == len(corpus_paths):
+                        probabilities_future = executor.submit(
+                            get_probabilities, ngram_order, COUNT_OUTPUT_DIR
+                        )
+                        pending[probabilities_future] = (
+                            "probabilities", None, ngram_order
+                        )
+                else:
+                    print(f"Obtained probabilities for {ngram_order}-gram")
+
 
 
 if __name__ == "__main__":

@@ -9,10 +9,7 @@ from pathlib import Path
 
 OUTPUT_DIR = Path(__file__).resolve().parent / "output"
 
-def get_probabilities(n, count_output_dir, output_dir=OUTPUT_DIR):
-    if not isinstance(n, int) or n < 1:
-        raise ValueError("n must be a positive integer")
-
+def get_total_counts(n, count_output_dir, output_dir=OUTPUT_DIR):
     count_output_dir = Path(count_output_dir)
     corpus_dirs = sorted((path for path in count_output_dir.iterdir() if path.is_dir()),
                          key=lambda path: path.name.lower())
@@ -27,10 +24,50 @@ def get_probabilities(n, count_output_dir, output_dir=OUTPUT_DIR):
 
         with open(count_file, "r", encoding="utf-8") as file:
             corpus_counts = json.load(file)
-        for ngram_key, count in corpus_counts.items():
-            counts[ngram_key] = counts.get(ngram_key, 0) + count
+        if n == 1:
+            counts["tokens"] = counts.get("tokens", {})
+            for ngram_key, count in corpus_counts["tokens"].items():
+                counts["tokens"][ngram_key] = counts["tokens"].get(ngram_key, 0) + count
+            counts["count"] = counts.get("count", 0) + corpus_counts["count"]
+        else:
+            # counts = {ngram: {tokens: {word: count}, count: num}}
+            for ngram_key, sub_dict in corpus_counts.items():
+                counts[ngram_key] = counts.get(ngram_key, {"tokens": {}, "count": 0})
+                for word, count in sub_dict["tokens"].items():
+                    counts[ngram_key]["tokens"][word] = counts[ngram_key]["tokens"].get(word, 0) + count
+                counts[ngram_key]["count"] += sub_dict["count"]
+
+    # Write JSON
+    output_sub_dir = (output_dir / "counts")
+    output_sub_dir.mkdir(parents=True, exist_ok=True)
+    output_file = output_sub_dir / f"{n}-gram.json"
+    with open(output_file, "w", encoding="utf-8") as file:
+        json.dump(counts, file, ensure_ascii=False, indent=2)
+    return counts
 
 
-    output_file = None
-    return output_file
+def get_probabilities(n, count_output_dir, output_dir=OUTPUT_DIR):
+    if not isinstance(n, int) or n < 1:
+            raise ValueError("n must be a positive integer")
+    probabilities = get_total_counts(n, count_output_dir, output_dir)
 
+    if n == 1:
+        probabilities["tokens"] = {ngram: obs / probabilities["count"]
+                                   for ngram, obs in probabilities["tokens"].items()}
+        del probabilities["count"]
+    else:
+        probabilities = {ngram: {"tokens": {word: obs / sub_dict["count"]
+                                 for word, obs in sub_dict["tokens"].items()}}
+                                 for ngram, sub_dict in probabilities.items()}
+
+    # Write JSON
+    output_sub_dir = (output_dir / "probs")
+    output_sub_dir.mkdir(parents=True, exist_ok=True)
+    output_file = output_sub_dir / f"{n}-gram.json"
+    with open(output_file, "w", encoding="utf-8") as file:
+        json.dump(probabilities, file, ensure_ascii=False, indent=2)
+    return probabilities
+
+
+if __name__ == "__main__":
+    get_total_counts(2, r"C:\Users\secoe\Documents\Projects\Stochastic Models\ME-LISA\count\output")
