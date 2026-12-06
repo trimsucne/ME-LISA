@@ -72,3 +72,15 @@ generate(
     top_k=10,
 )
 ```
+
+## GUI
+
+Run the GUI from the project root with `python run_gui.py`. The training tab
+builds n-gram probability files in the selected output directory; after
+training, the generation tab uses that model. Enter non-negative n-gram
+weights that sum to 1, then generate one word or a requested number of words.
+Generated text stays in the GUI until saved with **Guardar**. Training calls
+the root `main.py` parallel `run_pipeline()` with GUI-specific output
+directories; each selected corpus is processed separately, not merged. The
+GUI calls root `main.py` generation helpers and receives model paths directly
+from the training run.
