@@ -1,0 +1,211 @@
+import tkinter as tk
+from tkinter import ttk, filedialog as tkf, font
+from tkinterdnd2 import TkinterDnD as td, DND_FILES
+from pathlib import Path
+from collections.abc import Callable
+import customtkinter as ctk
+
+class FileDragDrop(ctk.CTkFrame):
+    def __init__(self, master = None, cnf = {}, onChange: Callable[[FileDragDrop]]|None = None, **kw):
+        self._fg = ctk.ThemeManager.theme["CTkButton"]["fg_color"][0]
+        self._hover_soft = ctk.ThemeManager.theme["CTkButton"]["hover_color"][0]
+        self._hover_hard = ctk.ThemeManager.theme["CTkButton"]["hover_color"][1]
+        super().__init__(master, fg_color=self._fg, corner_radius=20, **kw)
+        
+        self._path = Path()
+        self._text = tk.StringVar()
+        kw.pop("textvarianle", None)
+        self._lbl0 = ctk.CTkLabel(self, font=("TkDefaultFont", 15, "bold"), text="Arrastra los\narchivos aquí")
+        self._lbl0.pack(padx=20, pady=5)
+        self.lblFont = ctk.CTkFont(size=8)
+        self._lbl = ctk.CTkLabel(self, height=10, font=self.lblFont, textvariable=self._text)
+        self._lbl.pack(expand=True, fill="x", padx=6, pady=6)
+        
+        self.bind("<Enter>", lambda e: self.setColor(self._hover_soft))
+        self.bind("<Leave>", lambda e: self.setColor(self._fg))
+        self.bind("<B1-Motion>", lambda e: self.setColor(self._hover_hard))
+        self.bind("<ButtonRelease-1>", self.clickHandle)
+        self._lbl0.bind("<Enter>", lambda e: self.setColor(self._hover_soft))
+        self._lbl0.bind("<Leave>", lambda e: self.setColor(self._fg))
+        self._lbl0.bind("<B1-Motion>", lambda e: self.setColor(self._hover_hard))
+        self._lbl0.bind("<ButtonRelease-1>", self.clickHandle)
+        self._lbl.bind("<Enter>", lambda e: self.setColor(self._hover_soft))
+        self._lbl.bind("<Leave>", lambda e: self.setColor(self._fg))
+        self._lbl.bind("<B1-Motion>", lambda e: self.setColor(self._hover_hard))
+        self._lbl.bind("<ButtonRelease-1>", self.clickHandle)
+        
+        self.drop_target_register(DND_FILES)
+        self.dnd_bind("<<Drop>>", self.dropHandle)
+        self.dnd_bind("<<DropEnter>>", lambda e: self.setColor(self._hover_hard))
+        self.dnd_bind("<<DropLeave>>", lambda e: self.setColor(self._fg))
+        
+        self.onChange = onChange
+    
+    def setOnChange(self, onChange: Callable[[FileDragDrop]]):
+        self.onChange = onChange
+    
+    def setColor(self, color):
+        self.configure(fg_color=color)
+    
+    def shortenText(self) -> str:
+        width = self._lbl.winfo_width() - 5
+        if self.lblFont.measure(ret:=str(self._path)) <= width:
+            return ret
+        past = []
+        for part in reversed(self._path.parts[1:]):
+            new = "../"+"/".join([part] + past)
+            if self.lblFont.measure(new) <= width:
+                past.insert(0, part)
+            else:
+                break
+        
+        if past:
+            return "../" + "/".join(past)
+        elif self.lblFont.measure(ret:="../"+self._path.stem) <= width:
+            return ret
+        else:
+            while self.lblFont.measure(ret + "...") > width and len(ret) > 3:
+                ret = ret[:-1]
+            return ret + "..."
+    
+    def clickHandle(self, event):
+        files = tkf.askopenfilenames(filetypes=(("Archivos de texto","*.txt"), ("Todos los archivos", "*")))
+
+        for file in files:
+            self.path = file
+    
+    def dropHandle(self, event):
+        files = self.winfo_toplevel().splitlist(event.data)
+        for file in files:
+            self.text = file
+    
+    def setPathText(self, string):
+        path = Path(string)
+        if path.is_file():
+            self._path = path
+            self._text.set(self.shortenText())
+            if self.onChange is not None: self.onChange(self)
+        else:
+            print(f"Saltando \"{path.name}\", porque no es un archivo")
+    
+    @property
+    def path(self): return self._path
+    path = path.setter(setPathText)
+        
+    @property
+    def text(self): return self._text.get()
+    text = text.setter(setPathText)
+
+class FileFrame(ctk.CTkFrame):
+    def __init__(self, master, path: Path, name: str, text: str, scrollBind: Callable[[tk.Event]], pathSet: set[Path]):
+        super().__init__(master, corner_radius=10)
+        self._path = path
+        self._name = name
+        
+        (lbl:=ctk.CTkLabel(self, text=name, font=("TkDefaultFont", 12, "bold"))).grid(row=0, column=0, padx=5)
+        (btn:=ctk.CTkButton(
+            self,
+            width=28,
+            text="X",
+            font=("TkDefaultFont", 15, "bold"),
+            command=self.destroy
+        )).grid(row=0, column=1, padx=5)
+        
+        self.text = ctk.CTkTextbox(self, activate_scrollbars=False)
+        self.text.grid(row=1,column=0, columnspan=2, padx=20)
+        
+        self.text.insert("0.0", text)
+        self.text.configure(state="disabled")
+        
+        self.bind("<MouseWheel>", scrollBind)
+        btn.bind("<MouseWheel>", scrollBind)
+        lbl.bind("<MouseWheel>", scrollBind)
+        self.text.bind("<Shift-MouseWheel>", scrollBind)
+        self.text.bind("<Shift-Button-4>", scrollBind)
+        self.text.bind("<Shift-Button-5>", scrollBind)
+        
+        self._pathSet = pathSet
+    
+    def destroy(self):
+        if self._path in self._pathSet:
+            self._pathSet.remove(self._path)
+        return super().destroy()
+        
+
+class TrainingTab(ttk.Frame):
+    def __init__(self, master = None):
+        super().__init__(master)
+        
+        top = tk.Frame(self)
+        top.pack(side="top", fill="x", padx=20)
+        
+        lbl = ctk.CTkLabel(top, text="Entrenamiento", font=('TkDefaultFont', 25, "bold"))
+        lbl.pack(anchor="w", side="left", pady=10)
+        
+        ctk.CTkButton(top, text="Entrenar").pack(side="right")
+        
+        fileUp = ctk.CTkFrame(self)
+        fileUp.pack(expand=True, fill="both")
+        self.DnD = FileDragDrop(fileUp, onChange=self.newFile)
+        self.DnD.pack(padx=20, side="left")
+        
+        self.filePaths = set()
+        
+        self.files = ctk.CTkScrollableFrame(fileUp, orientation="horizontal")
+        self.files.pack(expand=True, fill="both", side="right")
+        self.files.bind("<MouseWheel>", self.scrollUpdate)
+        
+        models = ctk.CTkFrame(self)
+        models.pack(fill="both", pady=20)
+        
+        ctk.CTkLabel(
+            models,
+            text="Ingresa los modelos a utilizar:",
+            font=("TkDefaultFont", 15, "bold")
+        ).pack(side="left", padx=20)
+        selection = ctk.CTkFrame(models, fg_color="transparent", corner_radius=10)
+        selection.pack(side="right", fill="both", expand=True, pady=20)
+        ctk.CTkLabel(selection, text="N-gramas").grid(row=0, column=0, padx=5)
+        ctk.CTkLabel(selection, text="skip-grama").grid(row=1, column=0, padx=5)
+        
+        self.n_gram = ctk.CTkComboBox(
+            selection, corner_radius=10,
+            values= ["modelo-1", "modelo-2", "modelo-3"]
+        )
+        self.n_gram.set("Seleccione un modelo")
+        self.n_gram.grid(row=0, column=1, sticky="we", padx=10, pady=10)
+        
+        self.skip_gram = ctk.CTkComboBox(
+            selection, corner_radius=10,
+            values= ["skip-1", "skip-2", "skip-3"]
+        )
+        self.skip_gram.set("Seleccione un modelo")
+        self.skip_gram.grid(row=1, column=1, sticky="we", padx=10, pady=10)
+        
+        selection.columnconfigure(0, weight=1)
+        selection.columnconfigure(1, weight=2)
+    
+    
+    def scrollUpdate(self, event):
+        if self.files._parent_canvas.xview() == (0.0, 1.0):
+            print("blocked")
+            return
+        if event.num == 4:
+            self.files._parent_canvas.xview_scroll(-1, "units")
+        elif event.num == 5:
+            self.files._parent_canvas.xview_scroll(1, "units")
+        else:
+            delta = int(-1 * (event.delta / 120)) if abs(event.delta) >= 120 else int(-1 * event.delta)
+            self.files._parent_canvas.xview_scroll(delta, "units")
+    
+    def newFile(self, newFile: FileDragDrop):
+        if newFile.path not in self.filePaths:
+            self.filePaths.add(newFile.path)
+            try:
+                with open(newFile.path, "r", encoding="utf-8") as f:
+                    prev = f.read(512)
+            except:
+                print(f"Couldn't read file \"{newFile.text}\"")
+                return
+            
+            FileFrame(self.files, newFile.path, newFile.text, prev, self.scrollUpdate, self.filePaths).pack(side="left", fill="y", expand=True, padx=10)
