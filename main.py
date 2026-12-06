@@ -60,12 +60,11 @@ def run_pipeline(corpus_paths=None, max_ngram=MAX_NGRAM, max_workers=None):
                     print(f"Counted {ngram_order}-gram for {corpus_path.name}")
                     completed_counts[ngram_order] += 1
                     if completed_counts[ngram_order] == len(corpus_paths):
-                        probabilities_future = executor.submit(
-                            get_probabilities, ngram_order, COUNT_OUTPUT_DIR
-                        )
-                        pending[probabilities_future] = (
-                            "probabilities", None, ngram_order
-                        )
+                        probabilities_future = executor.submit(get_probabilities,
+                                                               ngram_order,
+                                                               COUNT_OUTPUT_DIR)
+                        pending[probabilities_future] = ("probabilities", None,
+                                                         ngram_order)
                 else:
                     print(f"Obtained probabilities for {ngram_order}-gram")
 
