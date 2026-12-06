@@ -54,7 +54,7 @@ def run_count(n, file_path, output_dir=OUTPUT_DIR):
     # JSON object keys must be strings, so keep tuple notation with repr.
     json_counts = {}
     if n == 1:
-        json_counts["tokens"] = {repr(ngram): frequency
+        json_counts["tokens"] = {ngram[0]: frequency
                                     for ngram, frequency in counts["tokens"].items()}
         json_counts["count"] = counts["count"]
     else:

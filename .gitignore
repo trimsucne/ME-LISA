@@ -223,5 +223,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# JSON Files
+# Output Files
 *.json
+generated_*.txt
