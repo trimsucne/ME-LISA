@@ -53,5 +53,14 @@ def get_probabilities(n, count_output_dir, output_dir=OUTPUT_DIR):
     probabilities = {}
 
 
+    # Write JSON
+    output_sub_dir = (output_dir / "probs")
+    output_sub_dir.mkdir(parents=True, exist_ok=True)
+    output_file = output_sub_dir / f"{n}-gram.json"
+    with open(output_file, "w", encoding="utf-8") as file:
+        json.dump(probabilities, file, ensure_ascii=False, indent=2)
+    return probabilities
+
+
 if __name__ == "__main__":
     get_total_counts(2, r"C:\Users\secoe\Documents\Projects\Stochastic Models\ME-LISA\count\output")
