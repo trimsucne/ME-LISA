@@ -10,7 +10,7 @@ from pathlib import Path
 from datetime import datetime
 
 OUTPUT_DIR = Path(__file__).resolve().parent / "output"
-CACHED_PROBS: dict[int, dict] = {}
+CACHED_PROBS: dict[tuple[Path, int, int, int], dict] = {}
 
 
 # Model
@@ -125,26 +125,30 @@ def get_options(n, prob_dict: dict, new_base, probs_output_dir):
 
     unigram_options = {}
     for token, probability in prob_dict["tokens"].items():
-        # Unigram files use one-token tuples with repr().
-        token = token[2:-3]
         unigram_options[token] = unigram_options.get(token, 0.0) + probability
     return unigram_options
 
 
 def get_probs(n, probs_output_dir):
-    if n in CACHED_PROBS:
-        return CACHED_PROBS[n]
-
-    probs_output_dir = Path(probs_output_dir)
+    probs_output_dir = Path(probs_output_dir).resolve()
     ngram_file = probs_output_dir / f"{n}-gram.json"
     if not ngram_file.is_file():
         raise FileNotFoundError(
             f"Missing {n}-gram file for {probs_output_dir.name} output dir."
         )
+    file_stats = ngram_file.stat()
+    cache_key = (
+        probs_output_dir,
+        n,
+        file_stats.st_mtime_ns,
+        file_stats.st_size,
+    )
+    if cache_key in CACHED_PROBS:
+        return CACHED_PROBS[cache_key]
 
     with open(ngram_file, "r", encoding="utf-8") as file:
         result = json.load(file)
-    CACHED_PROBS[n] = result
+    CACHED_PROBS[cache_key] = result
     return result
 
 

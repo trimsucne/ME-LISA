@@ -1,10 +1,11 @@
 import tkinter as tk
 from tkinter import ttk, filedialog as tkf, font
+from tkinter import messagebox
 from tkinterdnd2 import TkinterDnD as td, DND_FILES
 from pathlib import Path
 from collections.abc import Callable
 import customtkinter as ctk
-from .TrainingInterface import processFiles, DEFAULT_INP_DIR, DEFAULT_OUT_DIR
+from .TrainingInterface import DEFAULT_INP_DIR, DEFAULT_OUT_DIR, processFiles
 
 class FileDragDrop(ctk.CTkFrame):
     def __init__(self, master = None, cnf = {}, onChange: Callable[[FileDragDrop]]|None = None, **kw):
@@ -134,8 +135,9 @@ class FileFrame(ctk.CTkFrame):
         
 
 class TrainingTab(ttk.Frame):
-    def __init__(self, master = None):
+    def __init__(self, master=None, on_model_trained=None):
         super().__init__(master)
+        self.on_model_trained = on_model_trained
         
         top = tk.Frame(self)
         top.pack(side="top", fill="x", padx=20)
@@ -202,7 +204,18 @@ class TrainingTab(ttk.Frame):
     def train(self):
         saveTo = tkf.askdirectory(title="Guardar Entrenamiento", parent=self,initialdir=DEFAULT_OUT_DIR, mustexist=False)
         if saveTo:
-            processFiles(self.filePaths, Path(saveTo))
+            try:
+                probs_dir = processFiles(self.filePaths, Path(saveTo))
+            except (FileNotFoundError, OSError, ValueError) as error:
+                messagebox.showerror("Error de entrenamiento", str(error), parent=self)
+                return
+            if self.on_model_trained is not None:
+                self.on_model_trained(probs_dir)
+            messagebox.showinfo(
+                "Entrenamiento completado",
+                f"Modelo disponible en:\n{probs_dir}",
+                parent=self,
+            )
     
     def newFile(self, newFile: FileDragDrop):
         if newFile.path not in self.filePaths:
