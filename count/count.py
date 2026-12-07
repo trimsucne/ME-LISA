@@ -12,13 +12,44 @@ def gen_tokens(path: str):
             for token in line.strip().removeprefix("<s>").removesuffix("</s>").split():
                 yield token
 
+def count_nskip(n, gen):
+    counter = {}
+    key = ['<S>']
+    
+    memory = []
+
+    key = tuple(key)
+
+    memory.append(key)
+    '''
+     a b c d e f g h i
+     a b
+     a
+    '''
+    back = 0
+    for token in gen:
+        if len(memory) > n*-1:
+            sub_dict = counter.setdefault(memory[back], {})
+            sub_dict["tokens"] = sub_dict.get("tokens", {})
+            sub_dict["tokens"][token] = sub_dict["tokens"].get(token, 0) + 1
+            sub_dict["count"] = sub_dict.get("count", 0) + 1
+            back += 1
+        key = key[1::] + (token, )
+        memory.append(key)
+
+    return counter
+
+
 def count_ngram(n, file_path):
-    if n < 1:
-        raise ValueError("n must be a positive integer")
+    if n < 1 and n > -1:
+        raise ValueError("n must be >= 1 or <=-1")
 
     gen = gen_tokens(file_path)
-    counter = {}
 
+    if n < 0:
+        return count_nskip(n, gen)
+
+    counter = {}
     if n == 1:
         counter["tokens"] = {}
         counter["count"] = 0
@@ -28,7 +59,7 @@ def count_ngram(n, file_path):
             counter["count"] += 1
         return counter
 
-    key = ['S']
+    key = ['<S>']
 
     for _ in range(n-2):
         token = next(gen, None)
@@ -69,4 +100,4 @@ def run_count(n, file_path, output_dir=OUTPUT_DIR):
 
 
 if __name__ == "__main__":
-    run_count(2, r"C:\Users\secoe\Documents\Projects\Stochastic Models\ME-LISA\tokenization\output\Crimen y Castigo\train.txt")
+    run_count(-2, r"C:\Users\santi\NoOneDrive\college\stocastic_modeling\Melisa\tokenization\output\Crimen y Castigo\train.txt")

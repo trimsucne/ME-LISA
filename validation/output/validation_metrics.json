@@ -1,0 +1,254 @@
+[
+  {
+    "corpus": "Crimen y Castigo",
+    "model": "1-gram",
+    "tokens": 23603,
+    "log_loss": 6.893624051951443,
+    "perplexity": 985.9681501003453
+  },
+  {
+    "corpus": "Crimen y Castigo",
+    "model": "2-gram",
+    "tokens": 23603,
+    "log_loss": 8.697465153107936,
+    "perplexity": 5987.715023301104
+  },
+  {
+    "corpus": "Crimen y Castigo",
+    "model": "3-gram",
+    "tokens": 23603,
+    "log_loss": 14.103642334679089,
+    "perplexity": 1333933.0738602066
+  },
+  {
+    "corpus": "Crimen y Castigo",
+    "model": "4-gram",
+    "tokens": 23603,
+    "log_loss": 16.375475365253394,
+    "perplexity": 12935362.07707487
+  },
+  {
+    "corpus": "Crimen y Castigo",
+    "model": "5-gram",
+    "tokens": 23603,
+    "log_loss": 16.75499849690827,
+    "perplexity": 18906162.723523133
+  },
+  {
+    "corpus": "Don Quijote de la Mancha",
+    "model": "1-gram",
+    "tokens": 43488,
+    "log_loss": 6.89033922964078,
+    "perplexity": 982.7347334302967
+  },
+  {
+    "corpus": "Don Quijote de la Mancha",
+    "model": "2-gram",
+    "tokens": 43488,
+    "log_loss": 8.890983523108979,
+    "perplexity": 7266.162108650365
+  },
+  {
+    "corpus": "Don Quijote de la Mancha",
+    "model": "3-gram",
+    "tokens": 43488,
+    "log_loss": 13.451336431505409,
+    "perplexity": 694770.2063338206
+  },
+  {
+    "corpus": "Don Quijote de la Mancha",
+    "model": "4-gram",
+    "tokens": 43488,
+    "log_loss": 15.607763687230182,
+    "perplexity": 6002962.691448138
+  },
+  {
+    "corpus": "Don Quijote de la Mancha",
+    "model": "5-gram",
+    "tokens": 43488,
+    "log_loss": 16.096904772988882,
+    "perplexity": 9790320.710793601
+  },
+  {
+    "corpus": "El Mundo Como Obra De Arte",
+    "model": "1-gram",
+    "tokens": 18108,
+    "log_loss": 7.121569169518172,
+    "perplexity": 1238.3921568447038
+  },
+  {
+    "corpus": "El Mundo Como Obra De Arte",
+    "model": "2-gram",
+    "tokens": 18108,
+    "log_loss": 9.117197948208375,
+    "perplexity": 9110.637339257535
+  },
+  {
+    "corpus": "El Mundo Como Obra De Arte",
+    "model": "3-gram",
+    "tokens": 18108,
+    "log_loss": 13.221558609201004,
+    "perplexity": 552140.9347242786
+  },
+  {
+    "corpus": "El Mundo Como Obra De Arte",
+    "model": "4-gram",
+    "tokens": 18108,
+    "log_loss": 14.947149265290363,
+    "perplexity": 3100733.5338605717
+  },
+  {
+    "corpus": "El Mundo Como Obra De Arte",
+    "model": "5-gram",
+    "tokens": 18108,
+    "log_loss": 15.310048194043167,
+    "perplexity": 4457275.193099627
+  },
+  {
+    "corpus": "El Mundo y sus Demonios",
+    "model": "1-gram",
+    "tokens": 17896,
+    "log_loss": 8.568008626209158,
+    "perplexity": 5260.643445063589
+  },
+  {
+    "corpus": "El Mundo y sus Demonios",
+    "model": "2-gram",
+    "tokens": 17896,
+    "log_loss": 11.716058905695704,
+    "perplexity": 122523.59537139889
+  },
+  {
+    "corpus": "El Mundo y sus Demonios",
+    "model": "3-gram",
+    "tokens": 17896,
+    "log_loss": 16.06591000281188,
+    "perplexity": 9491526.420568064
+  },
+  {
+    "corpus": "El Mundo y sus Demonios",
+    "model": "4-gram",
+    "tokens": 17896,
+    "log_loss": 17.19387334270408,
+    "perplexity": 29322724.1809369
+  },
+  {
+    "corpus": "El Mundo y sus Demonios",
+    "model": "5-gram",
+    "tokens": 17896,
+    "log_loss": 17.319040185102654,
+    "perplexity": 33232543.68012095
+  },
+  {
+    "corpus": "Orgullo y Prejuicio",
+    "model": "1-gram",
+    "tokens": 11831,
+    "log_loss": 6.752337205977023,
+    "perplexity": 856.057208250588
+  },
+  {
+    "corpus": "Orgullo y Prejuicio",
+    "model": "2-gram",
+    "tokens": 11831,
+    "log_loss": 8.479850094005693,
+    "perplexity": 4816.727786379474
+  },
+  {
+    "corpus": "Orgullo y Prejuicio",
+    "model": "3-gram",
+    "tokens": 11831,
+    "log_loss": 14.121119040100796,
+    "perplexity": 1357450.736283009
+  },
+  {
+    "corpus": "Orgullo y Prejuicio",
+    "model": "4-gram",
+    "tokens": 11831,
+    "log_loss": 16.348823361079482,
+    "perplexity": 12595162.392294327
+  },
+  {
+    "corpus": "Orgullo y Prejuicio",
+    "model": "5-gram",
+    "tokens": 11831,
+    "log_loss": 16.7316165992168,
+    "perplexity": 18469228.83895347
+  },
+  {
+    "corpus": "Un yanqui en la corte del Rey Arturo",
+    "model": "1-gram",
+    "tokens": 13369,
+    "log_loss": 7.583272000146813,
+    "perplexity": 1965.0480956209706
+  },
+  {
+    "corpus": "Un yanqui en la corte del Rey Arturo",
+    "model": "2-gram",
+    "tokens": 13369,
+    "log_loss": 10.553554966025219,
+    "perplexity": 38313.399333148736
+  },
+  {
+    "corpus": "Un yanqui en la corte del Rey Arturo",
+    "model": "3-gram",
+    "tokens": 13369,
+    "log_loss": 15.322192624484556,
+    "perplexity": 4511736.291794893
+  },
+  {
+    "corpus": "Un yanqui en la corte del Rey Arturo",
+    "model": "4-gram",
+    "tokens": 13369,
+    "log_loss": 16.95914120887912,
+    "perplexity": 23187901.391787183
+  },
+  {
+    "corpus": "Un yanqui en la corte del Rey Arturo",
+    "model": "5-gram",
+    "tokens": 13369,
+    "log_loss": 17.16976389324233,
+    "perplexity": 28624223.51171132
+  },
+  {
+    "corpus": "Crimen y Castigo",
+    "model": "interpolated",
+    "tokens": 23603,
+    "log_loss": 5.601331900743243,
+    "perplexity": 270.786828528482
+  },
+  {
+    "corpus": "Don Quijote de la Mancha",
+    "model": "interpolated",
+    "tokens": 43488,
+    "log_loss": 5.716584278964413,
+    "perplexity": 303.86522946003925
+  },
+  {
+    "corpus": "El Mundo Como Obra De Arte",
+    "model": "interpolated",
+    "tokens": 18108,
+    "log_loss": 5.434439856505011,
+    "perplexity": 229.16444734317014
+  },
+  {
+    "corpus": "El Mundo y sus Demonios",
+    "model": "interpolated",
+    "tokens": 17896,
+    "log_loss": 7.593868923199309,
+    "perplexity": 1985.9822821670969
+  },
+  {
+    "corpus": "Orgullo y Prejuicio",
+    "model": "interpolated",
+    "tokens": 11831,
+    "log_loss": 5.523209186564758,
+    "perplexity": 250.43744945380243
+  },
+  {
+    "corpus": "Un yanqui en la corte del Rey Arturo",
+    "model": "interpolated",
+    "tokens": 13369,
+    "log_loss": 6.629971117338426,
+    "perplexity": 757.4602928565726
+  }
+]

@@ -135,9 +135,10 @@ class FileFrame(ctk.CTkFrame):
         
 
 class TrainingTab(ttk.Frame):
-    def __init__(self, master=None, on_model_trained=None):
+    def __init__(self, master, on_model_trained, submit_task):
         super().__init__(master)
         self.on_model_trained = on_model_trained
+        self.submit_task = submit_task
         
         top = tk.Frame(self)
         top.pack(side="top", fill="x", padx=20)
@@ -145,7 +146,14 @@ class TrainingTab(ttk.Frame):
         lbl = ctk.CTkLabel(top, text="Entrenamiento", font=('TkDefaultFont', 25, "bold"))
         lbl.pack(anchor="w", side="left", pady=10)
         
-        ctk.CTkButton(top, text="Entrenar", command=self.train).pack(side="right")
+        self.status_label = ctk.CTkLabel(top, text="")
+        self.status_label.pack(side="right", padx=12)
+        self.train_button = ctk.CTkButton(
+            top,
+            text="Entrenar",
+            command=self.train,
+        )
+        self.train_button.pack(side="right")
         
         fileUp = ctk.CTkFrame(self)
         fileUp.pack(expand=True, fill="both")
@@ -196,15 +204,48 @@ class TrainingTab(ttk.Frame):
             row=1, column=1, sticky="ew", padx=10, pady=(0, 5)
         )
         ctk.CTkLabel(selection, text="skip-grama").grid(row=2, column=0, padx=5)
-        ctk.CTkLabel(
+        skipInput = ctk.CTkFrame(selection, fg_color="transparent")
+        skipInput.grid(row=2, column=1, sticky="w", padx=10, pady=(5, 0))
+        self.skip_entry = ctk.CTkEntry(
+            skipInput,
+            width=75,
+            corner_radius=10,
+            placeholder_text="Saltos",
+        )
+        self.skip_entry.pack(side="left", padx=(0, 5))
+        ctk.CTkButton(
+            skipInput,
+            text="Añadir",
+            width=70,
+            command=self.add_skip_order,
+        ).pack(side="left")
+        self.skip_choices = {}
+        self.skip_choices_frame = ctk.CTkScrollableFrame(
             selection,
-            text="No disponible: falta implementación del modelo",
-            text_color="gray",
-        ).grid(row=2, column=1, sticky="w", padx=10, pady=5)
+            orientation="horizontal",
+            height=40,
+            fg_color="transparent",
+        )
+        self.skip_choices_frame.grid(
+            row=3, column=1, sticky="ew", padx=10, pady=(0, 5)
+        )
 
         selection.columnconfigure(0, weight=1)
         selection.columnconfigure(1, weight=2)
     
+    def _add_model_choice(self, order, choices, frame, label):
+        if order in choices:
+            choices[order].set(True)
+            return
+        selected = tk.BooleanVar(value=True)
+        checkbox = ctk.CTkCheckBox(
+            frame,
+            text=label,
+            variable=selected,
+        )
+        checkbox.pack(side="left", padx=8, pady=5)
+        choices[order] = selected
+
     def add_ngram_order(self):
         value = self.order_entry.get().strip()
         try:
@@ -223,25 +264,53 @@ class TrainingTab(ttk.Frame):
                 parent=self,
             )
             return
-        if order in self.ngram_choices:
-            self.ngram_choices[order].set(True)
-        else:
-            selected = tk.BooleanVar(value=True)
-            checkbox = ctk.CTkCheckBox(
-                self.ngram_choices_frame,
-                text=f"{order}-grama",
-                variable=selected,
-            )
-            checkbox.pack(side="left", padx=8, pady=5)
-            self.ngram_choices[order] = selected
+        labels = {1: "Unigrama", 2: "Bigrama", 3: "Trigrama"}
+        self._add_model_choice(
+            order,
+            self.ngram_choices,
+            self.ngram_choices_frame,
+            labels.get(order, f"{order}-grama"),
+        )
         self.order_entry.delete(0, "end")
 
-    def selected_ngram_orders(self):
-        return tuple(
+    def add_skip_order(self):
+        value = self.skip_entry.get().strip()
+        try:
+            skip_distance = int(value)
+        except ValueError:
+            messagebox.showerror(
+                "Orden inválido",
+                "Ingresa un número entero positivo de saltos.",
+                parent=self,
+            )
+            return
+        if skip_distance < 1:
+            messagebox.showerror(
+                "Orden inválido",
+                "La cantidad de saltos debe ser mayor que cero.",
+                parent=self,
+            )
+            return
+        self._add_model_choice(
+            -skip_distance,
+            self.skip_choices,
+            self.skip_choices_frame,
+            f"Skip-{skip_distance}",
+        )
+        self.skip_entry.delete(0, "end")
+
+    def selected_model_orders(self):
+        ngram_orders = (
             order
             for order, selected in sorted(self.ngram_choices.items())
             if selected.get()
         )
+        skip_orders = (
+            order
+            for order, selected in sorted(self.skip_choices.items())
+            if selected.get()
+        )
+        return tuple(sorted((*ngram_orders, *skip_orders)))
     
     def scrollUpdate(self, event):
         if self.files._parent_canvas.xview() == (0.0, 1.0):
@@ -256,32 +325,51 @@ class TrainingTab(ttk.Frame):
             self.files._parent_canvas.xview_scroll(delta, "units")
     
     def train(self):
-        saveTo = tkf.askdirectory(title="Guardar Entrenamiento", parent=self,initialdir=DEFAULT_OUT_DIR, mustexist=False)
-        if saveTo:
-            ngram_orders = self.selected_ngram_orders()
-            if not ngram_orders:
-                messagebox.showerror(
-                    "Modelos requeridos",
-                    "Añade y selecciona al menos un orden n-grama.",
-                    parent=self,
-                )
-                return
-            try:
-                probs_dir = processFiles(
-                    self.filePaths,
-                    Path(saveTo),
-                    ngram_orders,
-                )
-            except (FileNotFoundError, OSError, ValueError) as error:
-                messagebox.showerror("Error de entrenamiento", str(error), parent=self)
-                return
-            if self.on_model_trained is not None:
-                self.on_model_trained(probs_dir, ngram_orders)
-            messagebox.showinfo(
-                "Entrenamiento completado",
-                f"Modelo disponible en:\n{probs_dir}",
+        model_orders = self.selected_model_orders()
+        if not model_orders:
+            messagebox.showerror(
+                "Modelos requeridos",
+                "Añade y selecciona al menos un modelo n-grama o skip-grama.",
                 parent=self,
             )
+            return
+        if not self.filePaths:
+            messagebox.showerror(
+                "Corpus requeridos",
+                "Añade al menos un archivo .txt para entrenar.",
+                parent=self,
+            )
+            return
+
+        saveTo = tkf.askdirectory(title="Guardar Entrenamiento", parent=self,initialdir=DEFAULT_OUT_DIR, mustexist=False)
+        if saveTo:
+            files = set(self.filePaths)
+            self.submit_task(
+                "Entrenamiento",
+                lambda: processFiles(files, Path(saveTo), model_orders),
+                self._training_completed,
+                self._training_failed,
+            )
+
+    def set_busy(self, busy, task_name):
+        self.train_button.configure(state="disabled" if busy else "normal")
+        self.status_label.configure(
+            text="Entrenando..." if busy and task_name == "Entrenamiento" else ""
+        )
+
+    def _training_completed(self, result):
+        if self.on_model_trained is not None:
+            self.on_model_trained(result)
+        messagebox.showinfo(
+            "Entrenamiento completado",
+            f"Modelo entrenado.\nModelos disponibles en:\n"
+            f"{result['probabilities_dir']}\n\n"
+            "Para ver métricas, abre Evaluación y pulsa «Evaluar modelo».",
+            parent=self,
+        )
+
+    def _training_failed(self, error):
+        messagebox.showerror("Error de entrenamiento", str(error), parent=self)
     
     def newFile(self, newFile: FileDragDrop):
         if newFile.path not in self.filePaths:

@@ -43,9 +43,41 @@ from probabilities.probabilities import get_probabilities
 files = get_probabilities(3, "count/output")
 ```
 
-Each file maps a complete n-gram tuple to its conditional probability.
-Unigrams are normalized by total token count; higher orders divide each
-n-gram count by the summed counts sharing its prefix across all corpora.
+Each file contains conditional probabilities. Unigrams map tokens to their
+probabilities and are normalized by total token count; higher orders map
+contexts to next-token distributions, normalized by the summed counts for
+that context across all corpora.
+
+## Validation and testing
+
+After training the probability models with `python main.py`, tune the
+interpolation weights using each corpus's validation split:
+
+```powershell
+python validation\validate.py
+```
+
+The script fits one set of weights by maximizing validation likelihood and
+writes `validation/output/validation_weights.json`,
+`validation/output/validation_metrics.csv`,
+`validation/output/validation_metrics.json`, and
+`validation/output/validation_perplexity.svg`. The report compares each
+n-gram order with the interpolated model, by corpus.
+
+Evaluate the tuned weights once on the held-out test splits:
+
+```powershell
+python testing\test.py
+```
+
+Test results are written under `testing/output/` in CSV, JSON, and SVG
+formats. Both scripts accept `--corpus-dir`, `--probabilities-dir`, and
+`--output-dir`; the test script also accepts `--weights-file`.
+
+The evaluation treats all sentence lines as the same flattened token stream
+used by the training counter. Tokens with zero probability under every
+available order use a fixed `1e-12` floor so perplexity remains finite and
+reports remain comparable.
 
 ## Generation
 
@@ -75,13 +107,29 @@ generate(
 
 ## GUI
 
-Run the GUI from the project root with `python run_gui.py`. The training tab
-lets you add any positive n-gram orders to train. After training, generation
-shows weight controls only for those selected orders. Weights must be
-non-negative and sum to 1. Lower orders up to the highest selected order are
-also trained to support backoff, but are not included in interpolation unless
-selected. Generate one word or a requested number of words; generated text
-stays in the GUI until saved with **Guardar**. Training calls the root
-`main.py` parallel `run_pipeline()` with GUI-specific output directories; each
-selected corpus is processed separately, not merged. Skip-gram remains
-unavailable because its training and probability model are not implemented.
+Install GUI dependencies with `python -m pip install -r gui\requirements.txt`,
+then run GUI from project root with `python run_gui.py`. In training tab,
+add/select exact n-gram orders and skip distances. Only selected orders are
+counted and converted to probabilities. Training finishes with a confirmation;
+it does not run evaluation. Skip model `Skip-k` represents a context token with
+`k` intervening tokens. Generation is available immediately with uniform
+weights and requires weights to sum to 1. Training, evaluation, and generation
+run in a background worker; UI stays responsive and disables conflicting
+actions until each task finishes.
+
+Model probabilities are learned from training split only. Validation split fits
+the interpolation weights when `Evaluar modelo` is pressed; validation data is
+not added to model training. The evaluation tab starts empty. It shows
+per-model and interpolated perplexity for train, validation, and test data,
+plus the SVG reports rendered in the GUI. Empty validation/test splits appear
+as unavailable. Reports (CSV, JSON, SVG) and fitted weights are saved under
+the selected output directory's `evaluation/` folder. Each selected corpus
+remains separate for evaluation; training probabilities combine counts from
+all selected corpora.
+
+The GUI's `Evaluación` tab shows the result table and per-split perplexity
+charts. Generation's `Top-k` setting restricts sampling to the highest-ranked
+next-word candidates; displayed candidate probabilities are normalized over
+that shortlist, and the sampled word is highlighted. The shown random number
+is the RNG draw used for the last generated word. Training, evaluation, and
+generation progress also prints to the console.
