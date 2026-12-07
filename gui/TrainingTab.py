@@ -169,25 +169,79 @@ class TrainingTab(ttk.Frame):
         selection = ctk.CTkFrame(models, fg_color="transparent", corner_radius=10)
         selection.pack(side="right", fill="both", expand=True, pady=20)
         ctk.CTkLabel(selection, text="N-gramas").grid(row=0, column=0, padx=5)
-        ctk.CTkLabel(selection, text="skip-grama").grid(row=1, column=0, padx=5)
-        
-        self.n_gram = ctk.CTkComboBox(
-            selection, corner_radius=10,
-            values= ["modelo-1", "modelo-2", "modelo-3"]
+        orderInput = ctk.CTkFrame(selection, fg_color="transparent")
+        orderInput.grid(row=0, column=1, sticky="w", padx=10, pady=(5, 0))
+        self.order_entry = ctk.CTkEntry(
+            orderInput,
+            width=75,
+            corner_radius=10,
+            placeholder_text="Orden",
         )
-        self.n_gram.set("Seleccione un modelo")
-        self.n_gram.grid(row=0, column=1, sticky="we", padx=10, pady=10)
-        
-        self.skip_gram = ctk.CTkComboBox(
-            selection, corner_radius=10,
-            values= ["skip-1", "skip-2", "skip-3"]
+        self.order_entry.pack(side="left", padx=(0, 5))
+        ctk.CTkButton(
+            orderInput,
+            text="Añadir",
+            width=70,
+            command=self.add_ngram_order,
+        ).pack(side="left")
+
+        self.ngram_choices = {}
+        self.ngram_choices_frame = ctk.CTkScrollableFrame(
+            selection,
+            orientation="horizontal",
+            height=40,
+            fg_color="transparent",
         )
-        self.skip_gram.set("Seleccione un modelo")
-        self.skip_gram.grid(row=1, column=1, sticky="we", padx=10, pady=10)
-        
+        self.ngram_choices_frame.grid(
+            row=1, column=1, sticky="ew", padx=10, pady=(0, 5)
+        )
+        ctk.CTkLabel(selection, text="skip-grama").grid(row=2, column=0, padx=5)
+        ctk.CTkLabel(
+            selection,
+            text="No disponible: falta implementación del modelo",
+            text_color="gray",
+        ).grid(row=2, column=1, sticky="w", padx=10, pady=5)
+
         selection.columnconfigure(0, weight=1)
         selection.columnconfigure(1, weight=2)
     
+    def add_ngram_order(self):
+        value = self.order_entry.get().strip()
+        try:
+            order = int(value)
+        except ValueError:
+            messagebox.showerror(
+                "Orden inválido",
+                "Ingresa un número entero positivo.",
+                parent=self,
+            )
+            return
+        if order < 1:
+            messagebox.showerror(
+                "Orden inválido",
+                "El orden n-grama debe ser mayor que cero.",
+                parent=self,
+            )
+            return
+        if order in self.ngram_choices:
+            self.ngram_choices[order].set(True)
+        else:
+            selected = tk.BooleanVar(value=True)
+            checkbox = ctk.CTkCheckBox(
+                self.ngram_choices_frame,
+                text=f"{order}-grama",
+                variable=selected,
+            )
+            checkbox.pack(side="left", padx=8, pady=5)
+            self.ngram_choices[order] = selected
+        self.order_entry.delete(0, "end")
+
+    def selected_ngram_orders(self):
+        return tuple(
+            order
+            for order, selected in sorted(self.ngram_choices.items())
+            if selected.get()
+        )
     
     def scrollUpdate(self, event):
         if self.files._parent_canvas.xview() == (0.0, 1.0):
@@ -204,13 +258,25 @@ class TrainingTab(ttk.Frame):
     def train(self):
         saveTo = tkf.askdirectory(title="Guardar Entrenamiento", parent=self,initialdir=DEFAULT_OUT_DIR, mustexist=False)
         if saveTo:
+            ngram_orders = self.selected_ngram_orders()
+            if not ngram_orders:
+                messagebox.showerror(
+                    "Modelos requeridos",
+                    "Añade y selecciona al menos un orden n-grama.",
+                    parent=self,
+                )
+                return
             try:
-                probs_dir = processFiles(self.filePaths, Path(saveTo))
+                probs_dir = processFiles(
+                    self.filePaths,
+                    Path(saveTo),
+                    ngram_orders,
+                )
             except (FileNotFoundError, OSError, ValueError) as error:
                 messagebox.showerror("Error de entrenamiento", str(error), parent=self)
                 return
             if self.on_model_trained is not None:
-                self.on_model_trained(probs_dir)
+                self.on_model_trained(probs_dir, ngram_orders)
             messagebox.showinfo(
                 "Entrenamiento completado",
                 f"Modelo disponible en:\n{probs_dir}",
