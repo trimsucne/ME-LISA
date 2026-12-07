@@ -82,19 +82,20 @@ class GenerateTab(ttk.Frame):
         ctk.CTkLabel(weightsFrame, text="Pesos de los n-gramas", font=("TkDefaultFont", 15, "bold")).pack(
             side="top")
         
-        cardsFrame = ctk.CTkScrollableFrame(
+        self.cards_frame = ctk.CTkScrollableFrame(
             weightsFrame,
             height=nextWord.winfo_reqheight()-48,
             fg_color="transparent",
             orientation="horizontal"
         )
-        cardsFrame.pack(fill="x", expand=True)
-        
+        self.cards_frame.pack(fill="x", expand=True)
         self.weight_cards = []
-        for n in range(1, 10):
-            nwCard = Card(cardsFrame, n)
-            nwCard.pack(side="left", padx=10, pady=5)
-            self.weight_cards.append(nwCard)
+        self.model_orders = ()
+        self.model_placeholder = ctk.CTkLabel(
+            self.cards_frame,
+            text="Entrena un modelo para configurar sus pesos",
+        )
+        self.model_placeholder.pack(side="left", padx=10, pady=5)
         
         # output
         txtOutFrame = ctk.CTkFrame(self, corner_radius=20)
@@ -128,10 +129,29 @@ class GenerateTab(ttk.Frame):
         self.output_text = ctk.CTkTextbox(txtOutFrame, height=100, corner_radius=10)
         self.output_text.pack(fill="both", expand=True, pady=5, padx=10)
 
-    def set_model_dir(self, probs_output_dir):
+    def set_model_dir(self, probs_output_dir, model_orders):
+        model_orders = tuple(sorted(model_orders))
+        if not model_orders:
+            raise ValueError("At least one n-gram order must be selected")
+
+        for card in self.weight_cards:
+            card.destroy()
+        self.weight_cards.clear()
+        if self.model_placeholder.winfo_exists():
+            self.model_placeholder.destroy()
         self.probs_output_dir = Path(probs_output_dir)
+        self.model_orders = model_orders
+
+        default_weight = 1.0 / len(self.model_orders)
+        for order in self.model_orders:
+            card = Card(self.cards_frame, order)
+            card.num.set(str(default_weight))
+            card.pack(side="left", padx=10, pady=5)
+            self.weight_cards.append(card)
 
     def _weights(self):
+        if not self.weight_cards:
+            raise ValueError("Entrena un modelo antes de configurar pesos")
         weights = {}
         for card in self.weight_cards:
             value = card.num.get().strip()
