@@ -229,3 +229,7 @@ __marimo__/
 !validation/output/validation_metrics.json
 !testing/output/test_metrics.json
 generated_*.txt
+*.txt
+
+!requirements.txt
+!default_input/*.txt
