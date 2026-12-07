@@ -21,7 +21,12 @@ from generation.generate import (
     get_word_sample,
 )
 from count.count import count_ngram
-from main import generate_text_with_details, train_and_evaluate
+from main import (
+    evaluate_trained_model,
+    generate_text_with_details,
+    train_and_evaluate,
+    train_models,
+)
 
 
 class EvaluationTests(unittest.TestCase):
@@ -226,7 +231,7 @@ class EvaluationTests(unittest.TestCase):
 
             self.assertEqual(set(models), {-1, 2})
 
-    def test_training_evaluates_only_selected_ngram_and_skipgram_models(self):
+    def test_training_and_evaluation_run_as_separate_steps(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             corpus = root / "sample.txt"
@@ -238,14 +243,31 @@ class EvaluationTests(unittest.TestCase):
                 encoding="utf-8",
             )
             output_dir = root / "model"
+            stale_corpus = output_dir / "tokenization" / "old-corpus"
+            stale_corpus.mkdir(parents=True)
+            for split in ("train", "val", "test"):
+                (stale_corpus / f"{split}.txt").write_text(
+                    "stale corpus data\n",
+                    encoding="utf-8",
+                )
 
-            result = train_and_evaluate(
+            training_result = train_models(
                 [corpus],
                 output_dir,
                 model_orders=(-1, 2),
                 max_workers=2,
             )
 
+            self.assertFalse((output_dir / "evaluation").exists())
+            self.assertEqual(training_result["weights"], {-1: 0.5, 2: 0.5})
+            self.assertNotIn("metrics", training_result)
+            result = evaluate_trained_model(training_result)
+
+            for rows in result["metrics"].values():
+                self.assertEqual(
+                    {row["corpus"] for row in rows},
+                    {"sample"},
+                )
             self.assertEqual(set(result["weights"]), {-1, 2})
             self.assertTrue(
                 (output_dir / "count" / "sample" / "-1-gram.json").is_file()

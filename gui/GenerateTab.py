@@ -2,7 +2,7 @@ import math
 from tkinter import ttk, filedialog as tkf, messagebox
 from pathlib import Path
 import customtkinter as ctk
-from main import generate_next_word, generate_text, get_next_word_probabilities
+from main import generate_next_word, generate_text_with_details
 
 class Card(ctk.CTkFrame):
     names = ["Unigrama", "Bigrama", "Trigrama"]
@@ -10,7 +10,10 @@ class Card(ctk.CTkFrame):
         super().__init__(master, **kwargs)
         self.n = n_gram
         self.num = ctk.StringVar(value="0")
-        text = self.names[n_gram-1] if n_gram < 4 else f"{n_gram}-grama"
+        if n_gram < 0:
+            text = f"Skip-{abs(n_gram)}"
+        else:
+            text = self.names[n_gram - 1] if n_gram < 4 else f"{n_gram}-grama"
         ctk.CTkLabel(self, text=text, font=("TkDefaultFont", 15, "bold")).pack(side="left", pady = 5, padx=5)
         ctk.CTkEntry(self, width=48, corner_radius=10, textvariable=self.num).pack(pady = 5, padx=5)
 
@@ -58,6 +61,11 @@ class GenerateTab(ttk.Frame):
         scrollWrap.grid(row=1, column=0, rowspan=2)
         COLS = [("word", "Palabras", 100), ("percent", "Probabilidad", 100)]
         self.words = ttk.Treeview(scrollWrap, columns=[c[0] for c in COLS], show="headings", style="CTk.Treeview", height=3)
+        self.words.tag_configure(
+            "generated",
+            background="#dbeafe",
+            foreground="#1d4ed8",
+        )
         for col, head, width in COLS:
             self.words.heading(col, text=head)
             self.words.column(col, width=width)
@@ -125,29 +133,49 @@ class GenerateTab(ttk.Frame):
         ).pack(side="right", padx=5)
         self.num_words = ctk.CTkEntry(miniFrame, corner_radius=5, placeholder_text="# palabras")
         self.num_words.pack(side="right", padx=5)
+        ctk.CTkLabel(miniFrame, text="Top-k").pack(side="right", padx=(8, 2))
+        self.top_k_entry = ctk.CTkEntry(
+            miniFrame,
+            width=55,
+            corner_radius=5,
+            placeholder_text="10",
+        )
+        self.top_k_entry.insert(0, "10")
+        self.top_k_entry.pack(side="right", padx=5)
         
         self.output_text = ctk.CTkTextbox(txtOutFrame, height=100, corner_radius=10)
         self.output_text.pack(fill="both", expand=True, pady=5, padx=10)
 
-    def set_model_dir(self, probs_output_dir, model_orders):
-        model_orders = tuple(sorted(model_orders))
+    def set_model_dir(self, training_result):
+        probs_output_dir = Path(training_result["probabilities_dir"])
+        weights = training_result["weights"]
+        model_orders = tuple(sorted(training_result["model_orders"]))
         if not model_orders:
-            raise ValueError("At least one n-gram order must be selected")
+            raise ValueError("At least one model order must be selected")
 
         for card in self.weight_cards:
             card.destroy()
         self.weight_cards.clear()
-        if self.model_placeholder.winfo_exists():
+        if self.model_placeholder is not None and self.model_placeholder.winfo_exists():
             self.model_placeholder.destroy()
-        self.probs_output_dir = Path(probs_output_dir)
+            self.model_placeholder = None
+        self.probs_output_dir = probs_output_dir
         self.model_orders = model_orders
 
-        default_weight = 1.0 / len(self.model_orders)
         for order in self.model_orders:
             card = Card(self.cards_frame, order)
-            card.num.set(str(default_weight))
+            card.num.set(str(weights[order]))
             card.pack(side="left", padx=10, pady=5)
             self.weight_cards.append(card)
+        self.output_text.delete("1.0", "end")
+        self.random.delete(0, "end")
+        for row in self.words.get_children():
+            self.words.delete(row)
+
+    def set_model_weights(self, evaluation_result):
+        weights = evaluation_result["weights"]
+        for card in self.weight_cards:
+            card.num.set(str(weights[card.n]))
 
     def _weights(self):
         if not self.weight_cards:
@@ -158,9 +186,11 @@ class GenerateTab(ttk.Frame):
             try:
                 weight = float(value)
             except ValueError as error:
-                raise ValueError(f"Peso de {card.n}-grama debe ser numérico") from error
-            if weight < 0:
-                raise ValueError("Los pesos no pueden ser negativos")
+                raise ValueError(
+                    f"Peso de {self._model_label(card.n)} debe ser numérico"
+                ) from error
+            if not math.isfinite(weight) or weight < 0:
+                raise ValueError("Los pesos deben ser números finitos no negativos")
             if weight:
                 weights[card.n] = weight
         if not weights:
@@ -169,6 +199,10 @@ class GenerateTab(ttk.Frame):
             raise ValueError("Los pesos de n-gramas deben sumar 1")
         return weights
 
+    @staticmethod
+    def _model_label(order):
+        return f"Skip-{abs(order)}" if order < 0 else f"{order}-grama"
+
     def _require_model(self):
         if self.probs_output_dir is None:
             raise ValueError("Entrena un modelo antes de generar texto")
@@ -176,30 +210,41 @@ class GenerateTab(ttk.Frame):
     def _base(self):
         return self.base_text.get("1.0", "end").strip()
 
-    def _probabilities(self, weights, base):
-        return get_next_word_probabilities(weights, self.probs_output_dir, base)
+    def _top_k(self):
+        try:
+            top_k = int(self.top_k_entry.get().strip())
+        except ValueError as error:
+            raise ValueError("Ingresa un valor entero positivo para Top-k") from error
+        if top_k < 1:
+            raise ValueError("Top-k debe ser mayor que cero")
+        return top_k
 
-    def _generate_text(self, weights, base, word_count):
-        return generate_text(
+    def _generate_text(self, weights, base, word_count, top_k):
+        return generate_text_with_details(
             weights,
             self.probs_output_dir,
             base,
             word_count,
+            top_k,
         )
 
-    def _show_probabilities(self, probabilities):
+    def _show_probabilities(self, probabilities, generated_word=None):
         for row in self.words.get_children():
             self.words.delete(row)
-        for word, probability in sorted(
-            probabilities.items(),
-            key=lambda item: (-item[1], item[0]),
-        ):
-            self.words.insert("", "end", values=(word, f"{probability:.2%}"))
+        for word, probability in probabilities.items():
+            tags = ("generated",) if word == generated_word else ()
+            self.words.insert(
+                "",
+                "end",
+                values=(word, f"{probability:.2%}"),
+                tags=tags,
+            )
 
     def generate_full_text(self):
         try:
             self._require_model()
             weights = self._weights()
+            top_k = self._top_k()
             try:
                 word_count = int(self.num_words.get().strip())
             except ValueError as error:
@@ -207,9 +252,15 @@ class GenerateTab(ttk.Frame):
             if word_count < 1:
                 raise ValueError("El número de palabras debe ser mayor que cero")
             base = self._base()
-            probabilities = self._probabilities(weights, base)
-            text = self._generate_text(weights, base, word_count)
-            self._show_probabilities(probabilities)
+            text, sample, probabilities, generated_word = self._generate_text(
+                weights,
+                base,
+                word_count,
+                top_k,
+            )
+            self._show_probabilities(probabilities, generated_word)
+            self.random.delete(0, "end")
+            self.random.insert(0, f"{sample:.4f}")
             self.output_text.delete("1.0", "end")
             self.output_text.insert("1.0", text)
         except (FileNotFoundError, OSError, ValueError) as error:
@@ -219,16 +270,18 @@ class GenerateTab(ttk.Frame):
         try:
             self._require_model()
             weights = self._weights()
+            top_k = self._top_k()
             current_text = self.output_text.get("1.0", "end").strip()
             base = current_text or self._base()
-            word, probabilities = generate_next_word(
+            word, probabilities, sample = generate_next_word(
                 weights,
                 self.probs_output_dir,
                 base,
+                top_k,
             )
-            self._show_probabilities(probabilities)
+            self._show_probabilities(probabilities, word)
             self.random.delete(0, "end")
-            self.random.insert(0, word)
+            self.random.insert(0, f"{sample:.4f}")
             self.output_text.delete("1.0", "end")
             self.output_text.insert("1.0", f"{base} {word}".strip())
         except (FileNotFoundError, OSError, ValueError) as error:

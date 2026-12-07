@@ -11,19 +11,22 @@ from pathlib import Path
 EPSILON = 1e-12
 
 
-def load_models(probabilities_dir):
-    """Load every n-gram probability file in a directory."""
+def load_models(probabilities_dir, model_orders=None):
+    """Load selected n-gram and skip-gram probability files from a directory."""
     probabilities_dir = Path(probabilities_dir)
     if not probabilities_dir.is_dir():
         raise FileNotFoundError(
             f"Probability directory does not exist: {probabilities_dir}"
         )
 
+    requested_orders = None if model_orders is None else set(model_orders)
     models = {}
     for path in probabilities_dir.glob("*-gram.json"):
         try:
-            order = int(path.name.split("-", 1)[0])
+            order = int(path.name[:-len("-gram.json")])
         except ValueError:
+            continue
+        if requested_orders is not None and order not in requested_orders:
             continue
         with path.open(encoding="utf-8") as file:
             models[order] = json.load(file)
@@ -31,10 +34,17 @@ def load_models(probabilities_dir):
         raise FileNotFoundError(
             f"No n-gram probability files found in {probabilities_dir}"
         )
-    if sorted(models) != list(range(1, max(models) + 1)):
-        raise ValueError("Probability files must contain consecutive orders from 1")
-    if not isinstance(models[1].get("tokens"), dict):
-        raise ValueError("The unigram probability file has an invalid format")
+    missing_orders = requested_orders - models.keys() if requested_orders is not None else set()
+    if missing_orders:
+        missing = ", ".join(str(order) for order in sorted(missing_orders))
+        raise FileNotFoundError(f"Missing probability files for model orders: {missing}")
+    for order, model in models.items():
+        if order == 1:
+            valid = isinstance(model.get("tokens"), dict)
+        else:
+            valid = isinstance(model, dict)
+        if not valid:
+            raise ValueError(f"Probability file for model {order} has an invalid format")
     return models
 
 
@@ -50,22 +60,48 @@ def read_tokens(path):
 
 
 def _conditional_probability(order, history, target, models):
-    current_order = min(order, len(history) + 1)
-    while current_order > 1:
-        context = repr(tuple(history[-(current_order - 1):]))
-        distribution = models[current_order].get(context)
+    if order < 0:
+        skip_distance = abs(order)
+        distribution = None
+        if len(history) > skip_distance:
+            context = repr((history[-(skip_distance + 1)],))
+            distribution = models[order].get(context)
         if distribution is not None:
             return distribution["tokens"].get(target, 0.0)
-        current_order -= 1
-    return models[1]["tokens"].get(target, 0.0)
+        positive_orders = [candidate for candidate in models if candidate > 0]
+        if not positive_orders:
+            return 0.0
+        return _positive_probability(
+            max(positive_orders), history, target, models
+        )
+
+    return _positive_probability(order, history, target, models)
+
+
+def _positive_probability(order, history, target, models):
+    current_order = min(order, len(history) + 1)
+    for available_order in sorted(
+        (candidate for candidate in models if 0 < candidate <= current_order),
+        reverse=True,
+    ):
+        if available_order == 1:
+            return models[1]["tokens"].get(target, 0.0)
+        context = repr(tuple(history[-(available_order - 1):]))
+        distribution = models[available_order].get(context)
+        if distribution is not None:
+            return distribution["tokens"].get(target, 0.0)
+    return 0.0
 
 
 def collect_probabilities(tokens, models):
     """Return one probability column per model order for the observed tokens."""
     orders = sorted(models)
     columns = {order: array("d") for order in orders}
-    history = ["S"]
-    max_history = max(orders) - 1
+    history = ["<S>"]
+    max_history = max(
+        max((order - 1 for order in orders if order > 0), default=0),
+        max((abs(order) + 1 for order in orders if order < 0), default=0),
+    )
 
     for target in tokens:
         for order in orders:
@@ -133,15 +169,35 @@ def _metrics_for_columns(columns, weights=None):
     return log_loss, math.exp(log_loss)
 
 
-def evaluate_corpora(corpus_dir, models, weights=None, split="val"):
-    """Compute per-corpus perplexity for each order and optionally an ensemble."""
+def evaluate_corpora(
+    corpus_dir,
+    models,
+    weights=None,
+    split="val",
+    allow_empty=False,
+    corpus_names=None,
+):
+    """Score each corpus, optionally skipping empty splits when allow_empty is true."""
     corpus_dir = Path(corpus_dir)
     corpus_paths = sorted(
         (path for path in corpus_dir.iterdir()
          if path.is_dir() and (path / f"{split}.txt").is_file()),
         key=lambda path: path.name.lower(),
     )
+    if corpus_names is not None:
+        requested_names = set(corpus_names)
+        corpus_paths = [
+            path for path in corpus_paths if path.name in requested_names
+        ]
+        missing_names = requested_names - {path.name for path in corpus_paths}
+        if missing_names:
+            missing = ", ".join(sorted(missing_names))
+            raise FileNotFoundError(
+                f"Missing {split} split for corpora: {missing}"
+            )
     if not corpus_paths:
+        if allow_empty:
+            return [], {}
         raise FileNotFoundError(
             f"No corpus {split}.txt files found in {corpus_dir}"
         )
@@ -151,6 +207,8 @@ def evaluate_corpora(corpus_dir, models, weights=None, split="val"):
     for corpus_path in corpus_paths:
         tokens = read_tokens(corpus_path / f"{split}.txt")
         if not tokens:
+            if allow_empty:
+                continue
             raise ValueError(f"{split.title()} corpus is empty: {corpus_path / f'{split}.txt'}")
         columns = collect_probabilities(tokens, models)
         columns_by_corpus[corpus_path.name] = columns
@@ -158,9 +216,12 @@ def evaluate_corpora(corpus_dir, models, weights=None, split="val"):
             loss, perplexity = _metrics_for_columns(
                 {order: columns[order]}
             )
+            model_name = (
+                f"skip-{abs(order)}" if order < 0 else f"{order}-gram"
+            )
             rows.append({
                 "corpus": corpus_path.name,
-                "model": f"{order}-gram",
+                "model": model_name,
                 "tokens": len(tokens),
                 "log_loss": loss,
                 "perplexity": perplexity,
@@ -174,6 +235,8 @@ def evaluate_corpora(corpus_dir, models, weights=None, split="val"):
                 "log_loss": loss,
                 "perplexity": perplexity,
             })
+    if not rows and not allow_empty:
+        raise ValueError(f"No non-empty corpus data found for {split}")
     return rows, columns_by_corpus
 
 
@@ -214,7 +277,20 @@ def write_perplexity_svg(rows, path, title):
     corpora = list(dict.fromkeys(row["corpus"] for row in rows))
     models = list(dict.fromkeys(row["model"] for row in rows))
     if not corpora or not models:
-        raise ValueError("Cannot create a chart without evaluation results")
+        Path(path).write_text(
+            "\n".join((
+                '<svg xmlns="http://www.w3.org/2000/svg" width="760" height="180">',
+                '<rect width="100%" height="100%" fill="white"/>',
+                f'<text x="380" y="36" text-anchor="middle" '
+                f'font-family="sans-serif" font-size="18">{html.escape(title)}</text>',
+                '<text x="380" y="100" text-anchor="middle" '
+                'font-family="sans-serif" font-size="14">'
+                'No evaluation data available</text>',
+                '</svg>',
+            )),
+            encoding="utf-8",
+        )
+        return
 
     values = {
         (row["corpus"], row["model"]): max(EPSILON, row["perplexity"])

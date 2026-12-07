@@ -3,7 +3,7 @@
 Generates the next word according to the context using linear interpolation smoothing.
 It applies an smoothing or backoff technique for OOV words.
 """
-from math import isclose
+from math import isclose, isfinite
 from random import random
 import json
 from pathlib import Path
@@ -65,9 +65,14 @@ def get_interpolated_options(wts, new_base, probs_output_dir):
 
     validated_weights = {}
     for n, weight in wts.items():
-        if not isinstance(n, int) or n == 0:
-            raise ValueError("N-gram orders must be positive integers")
-        if not isinstance(weight, (int, float))  or weight < 0:
+        if not isinstance(n, int) or isinstance(n, bool) or n == 0:
+            raise ValueError("Model orders must be non-zero integers")
+        if (
+            not isinstance(weight, (int, float))
+            or isinstance(weight, bool)
+            or not isfinite(weight)
+            or weight < 0
+        ):
             raise ValueError("N-gram weights must be non-negative numbers")
         if weight:
             validated_weights[n] = float(weight)
@@ -78,11 +83,24 @@ def get_interpolated_options(wts, new_base, probs_output_dir):
 
     options = {}
     for n, weight in validated_weights.items():
-        # Cannot use more history than is currently available.
-        usable_order = min(n, len(new_base) + 1)
-        distribution = get_options(usable_order, get_probs(usable_order,
-                                                           probs_output_dir),
-                                   new_base, probs_output_dir)
+        if n > 0:
+            # Use only selected positive orders for context backoff.
+            usable_order = min(n, len(new_base) + 1)
+            distribution = get_options(
+                usable_order,
+                None,
+                new_base,
+                probs_output_dir,
+                selected_orders=validated_weights,
+            )
+        else:
+            distribution = get_options(
+                n,
+                get_probs(n, probs_output_dir),
+                new_base,
+                probs_output_dir,
+                selected_orders=validated_weights,
+            )
         for word, probability in distribution.items():
             options[word] = options.get(word, 0.0) + weight * probability
 
@@ -91,54 +109,104 @@ def get_interpolated_options(wts, new_base, probs_output_dir):
 
 def get_word(options, top_k: int | None = 10):
     """Sample proportionally to probabilities."""
-    if top_k is not None and (not isinstance(top_k, int) or top_k < 1):
+    return get_word_sample(options, top_k)[0]
+
+
+def get_sampling_distribution(options, top_k: int | None = 10):
+    """Return top-k candidates normalized to the distribution used for sampling."""
+    if top_k is not None and (
+        not isinstance(top_k, int) or isinstance(top_k, bool) or top_k < 1
+    ):
         raise ValueError("top_k must be a positive integer or None")
     if not options:
         raise ValueError("Cannot sample from an empty probability distribution")
+
+    for probability in options.values():
+        if (
+            not isinstance(probability, (int, float))
+            or isinstance(probability, bool)
+            or not isfinite(probability)
+            or probability < 0
+        ):
+            raise ValueError("Probabilities must be finite non-negative numbers")
 
     ranked_options = sorted(options.items(), key=lambda item: (-item[1], item[0]))
     if top_k is not None:
         ranked_options = ranked_options[:top_k]
 
     total = sum(probability for _, probability in ranked_options)
-    if total <= 0:
+    if not isfinite(total) or total <= 0:
         raise ValueError("Probability distribution must have positive finite mass")
+    return {
+        word: probability / total
+        for word, probability in ranked_options
+    }
 
-    threshold = random() * total
+
+def get_word_sample(options, top_k: int | None = 10):
+    """Return sampled token and uniform draw used to select it."""
+    distribution = get_sampling_distribution(options, top_k)
+    sample = random()
+    threshold = sample
     cumulative = 0.0
-    for word, probability in ranked_options:
+    for word, probability in distribution.items():
         cumulative += probability
         if threshold < cumulative:
-            return word
-    return ranked_options[-1][0]
+            return word, sample
+    return next(reversed(distribution)), sample
 
 
-def get_options(n, prob_dict: dict, new_base, probs_output_dir):
-    """Get distribution for order n, backing off on unseen contexts."""
-    if n < 1:
-        while n < 0:
-                context = repr(tuple(new_base[-(n - 1):]))
-                context_options = prob_dict.get(context)
-                if context_options is not None:
-                    return context_options["tokens"]
-                n += 1
-                if n == 0:
-                    prob_dict = get_probs(1, probs_output_dir)
-                else:
-                    prob_dict = get_probs(n, probs_output_dir)
-    else:
-        while n > 1:
-            context = repr(tuple(new_base[-(n - 1):]))
+def get_options(
+    n,
+    prob_dict: dict | None,
+    new_base,
+    probs_output_dir,
+    selected_orders=None,
+):
+    """Return one model's distribution, backing off only through selected orders."""
+    if n < 0:
+        skip_distance = abs(n)
+        context_options = None
+        if len(new_base) > skip_distance and prob_dict is not None:
+            context = repr((new_base[-(skip_distance + 1)],))
             context_options = prob_dict.get(context)
-            if context_options is not None:
-                return context_options["tokens"]
-            n -= 1
-            prob_dict = get_probs(n, probs_output_dir)
+        if context_options is not None:
+            return context_options["tokens"]
+        if selected_orders is not None:
+            positive_orders = [
+                order for order in selected_orders if order > 0
+            ]
+            if positive_orders:
+                return get_options(
+                    max(positive_orders),
+                    None,
+                    new_base,
+                    probs_output_dir,
+                    selected_orders=selected_orders,
+                )
+        return {}
 
-    unigram_options = {}
-    for token, probability in prob_dict["tokens"].items():
-        unigram_options[token] = unigram_options.get(token, 0.0) + probability
-    return unigram_options
+    positive_orders = (
+        sorted(
+            (order for order in selected_orders if order > 0 and order <= n),
+            reverse=True,
+        )
+        if selected_orders is not None
+        else list(range(n, 0, -1))
+    )
+    for order in positive_orders:
+        current_probs = (
+            prob_dict
+            if order == n and prob_dict is not None
+            else get_probs(order, probs_output_dir)
+        )
+        if order == 1:
+            return current_probs["tokens"]
+        context = repr(tuple(new_base[-(order - 1):]))
+        context_options = current_probs.get(context)
+        if context_options is not None:
+            return context_options["tokens"]
+    return {}
 
 
 def get_probs(n, probs_output_dir):

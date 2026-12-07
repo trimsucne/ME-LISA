@@ -3,8 +3,11 @@ import tempfile
 import unittest
 from pathlib import Path
 
+import svg2png_py
+
 from generation.generate import adapt_base, get_interpolated_options, get_word
 from gui.TrainingInterface import processFiles
+from main import evaluate_trained_model
 
 
 class GuiBackendTests(unittest.TestCase):
@@ -59,31 +62,46 @@ class GuiBackendTests(unittest.TestCase):
                 encoding="utf-8",
             )
 
-            probs_dir = processFiles(corpora, model_dir, ngram_orders=(2, 4))
+            training_result = processFiles(corpora, model_dir, model_orders=(2, 4))
+            probs_dir = training_result["probabilities_dir"]
 
-            for order in range(1, 5):
+            self.assertFalse((model_dir / "evaluation").exists())
+            self.assertNotIn("metrics", training_result)
+            self.assertEqual(training_result["weights"], {2: 0.5, 4: 0.5})
+            for order in (2, 4):
                 self.assertTrue((probs_dir / f"{order}-gram.json").is_file())
-            self.assertFalse((probs_dir / "5-gram.json").exists())
+            for order in (1, 3, 5):
+                self.assertFalse((probs_dir / f"{order}-gram.json").exists())
             for corpus in corpora:
                 self.assertTrue(
                     (model_dir / "tokenization" / corpus.stem / "train.txt").is_file()
                 )
-                for order in range(1, 5):
+                for order in (2, 4):
                     self.assertTrue(
                         (model_dir / "count" / corpus.stem / f"{order}-gram.json").is_file()
                     )
             probabilities = get_interpolated_options(
                 {4: 1.0},
-                adapt_base("this is training"),
+                adapt_base("This is training"),
                 probs_dir,
             )
             self.assertIn("sentence", probabilities)
-            unigram_probabilities = get_interpolated_options(
-                {1: 1.0},
-                adapt_base(""),
+            bigram_probabilities = get_interpolated_options(
+                {2: 1.0},
+                adapt_base("This"),
                 probs_dir,
             )
-            self.assertNotIn("stale", unigram_probabilities)
+            self.assertIn("is", bigram_probabilities)
+            evaluation_result = evaluate_trained_model(training_result)
+            self.assertTrue(evaluation_result["metrics"]["train"])
+            svg = evaluation_result["reports"]["train"][2].read_text(
+                encoding="utf-8"
+            )
+            png = svg2png_py.svg_to_png(
+                svg,
+                svg2png_py.FontDatabase.system(),
+            )
+            self.assertTrue(png.startswith(b"\x89PNG\r\n\x1a\n"))
 
 
 if __name__ == "__main__":
