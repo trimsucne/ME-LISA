@@ -65,7 +65,7 @@ def get_interpolated_options(wts, new_base, probs_output_dir):
 
     validated_weights = {}
     for n, weight in wts.items():
-        if not isinstance(n, int) or n < 1:
+        if not isinstance(n, int) or n == 0:
             raise ValueError("N-gram orders must be positive integers")
         if not isinstance(weight, (int, float))  or weight < 0:
             raise ValueError("N-gram weights must be non-negative numbers")
@@ -115,13 +115,25 @@ def get_word(options, top_k: int | None = 10):
 
 def get_options(n, prob_dict: dict, new_base, probs_output_dir):
     """Get distribution for order n, backing off on unseen contexts."""
-    while n > 1:
-        context = repr(tuple(new_base[-(n - 1):]))
-        context_options = prob_dict.get(context)
-        if context_options is not None:
-            return context_options["tokens"]
-        n -= 1
-        prob_dict = get_probs(n, probs_output_dir)
+    if n < 1:
+        while n < 0:
+                context = repr(tuple(new_base[-(n - 1):]))
+                context_options = prob_dict.get(context)
+                if context_options is not None:
+                    return context_options["tokens"]
+                n += 1
+                if n == 0:
+                    prob_dict = get_probs(1, probs_output_dir)
+                else:
+                    prob_dict = get_probs(n, probs_output_dir)
+    else:
+        while n > 1:
+            context = repr(tuple(new_base[-(n - 1):]))
+            context_options = prob_dict.get(context)
+            if context_options is not None:
+                return context_options["tokens"]
+            n -= 1
+            prob_dict = get_probs(n, probs_output_dir)
 
     unigram_options = {}
     for token, probability in prob_dict["tokens"].items():
@@ -160,7 +172,7 @@ def adapt_base(base):
 
 if __name__ == "__main__":
     result = generate(
-        {1: 0.05, 2: 0.1, 3: 0.2, 4: 0.3, 5: 0.35},
+        {-1: 0.05, 2: 0.1, 3: 0.2, 4: 0.3, 5: 0.3, -2:0.05},
         r"C:\Users\santi\NoOneDrive\college\stocastic_modeling\Melisa\probabilities\output\probs",
         lenght=50,
         top_k=30

@@ -1,634 +1,634 @@
-<s> pero la esposa del señor darcy gozará seguramente de tales venturas que podrá a pesar de todo sentirse muy satisfecha . </s>
-<s> - - ¡ ah , criatura tozuda y obstinada ! </s>
-<s> ¡ me da usted vergüenza ! </s>
-<s> ¿ es esa su gratitud por mis atenciones en la pasada primavera ? </s>
-<s> sentémonos . </s>
-<s> ha de saber usted , señorita bennet , que he venido aquí con la firme resolución de conseguir mi propósito . </s>
-<s> no me daré por vencida . </s>
-<s> no estoy acostumbrada a someterme a los caprichos de nadie ; no estoy hecha a pasar sinsabores . </s>
-<s> - - esto puede que haga más lastimosa la situación actual de su señoría , pero a mí no me afecta . </s>
-<s> - - ¡ no quiero que me interrumpa ! </s>
-<s> escuche usted en silencio . </s>
-<s> mi hija y mi sobrino han sido formados el uno para el otro . </s>
-<s> por línea materna descienden de la misma ilustre rama , y por la paterna , de familias respetables , honorables y antiguas , aunque sin título . </s>
-<s> la fortuna de ambos lados es espléndida . </s>
-<s> están destinados el uno para el otro por el voto de todos los miembros de sus casas respectivas ; y ¿ qué puede separarlos ? </s>
-<s> las intempestivas pretensiones de una muchacha de humilde cuna y sin fortuna . </s>
-<s> ¿ cómo puede admitirse ? </s>
-<s> ¡ pero no ocurrirá ! </s>
-<s> si velara por su propio bien , no querría salir de la esfera en que ha nacido . </s>
-<s> - - al casarme con su sobrino no creería salirme de mi esfera . </s>
-<s> él es un caballero y yo soy hija de otro caballero ; por consiguiente , somos iguales . </s>
-<s> - - así es ; usted es hija de un caballero . </s>
-<s> pero , ¿ quién es su madre ? </s>
-<s> ¿ quiénes son sus tíos y tías ? </s>
-<s> ¿ se figura que ignoro su condición ? </s>
-<s> - - cualesquiera que sean mis parientes , si su sobrino no tiene nada que decir de ellos , menos tiene que decir usted - - repuso elizabeth . </s>
-<s> dígame de una vez por todas , ¿ está usted comprometida con él ? </s>
-<s> aunque por el mero deseo de que se lo agradeciese lady catherine , elizabeth no habría contestado a su pregunta ; no pudo menos que decir , tras un instante de deliberación : </s>
-<s> - - no lo estoy . </s>
-<s> lady catherine parecía complacida . </s>
-<s> - - ¿ y me promete usted no hacer nunca semejante compromiso ? </s>
-<s> - - no haré ninguna promesa de esa clase . </s>
-<s> ¡ señorita bennet ! </s>
-<s> ¡ estoy horrorizada y sorprendida ! </s>
-<s> esperaba que fuese usted más sensata . </s>
-<s> pero no se haga usted ilusiones : no pienso ceder . </s>
-<s> no me iré hasta que me haya dado la seguridad que le exijo . </s>
-<s> - - pues la verdad es que no se la daré jamás . </s>
-<s> no crea usted que voy a intimidarme por una cosa tan disparatada . </s>
-<s> lo que su señoría quiere es que darcy se case con su hija ; pero si yo le hiciese a usted la promesa que ansía , ¿ resultaría más probable ese matrimonio ? </s>
-<s> supongamos que esté interesado por mí ; ¿ si yo me negara a aceptar su mano , cree usted que iría a ofrecérsela a su prima ? </s>
-<s> permítame decirle , lady catherine , que los argumentos en que ha apoyado usted su extraordinaria exigencia han sido tan frívolos como irreflexiva la exigencia . </s>
-<s> se ha equivocado usted conmigo enormemente , si se figura que puedo dejarme convencer por semejantes razones . </s>
-<s> no sé hasta qué punto podrá aprobar su sobrino la intromisión de usted en sus asuntos ; pero desde luego no tiene usted derecho a meterse en los míos . </s>
-<s> por consiguiente , le suplico que no me importune más sobre esta cuestión . </s>
-<s> - - no se precipite , por favor , no he terminado todavía . </s>
-<s> a todas las objeciones que he expuesto , tengo que añadir otra más . </s>
-<s> no ignoro los detalles del infame rapto de su hermana menor . </s>
-<s> lo sé todo . </s>
-<s> sé que el muchacho se casó con ella gracias a un arreglo hecho entre su padre y su tío . </s>
-<s> ¿ y esa mujer ha de ser la hermana de mi sobrino ? </s>
-<s> y su marido , el hijo del antiguo administrador de su padre , ¿ se ha de convertir en el hermano de darcy ? </s>
-<s> ¡ por todos los santos ! </s>
-<s> ¿ qué se cree usted ? </s>
-<s> ¿ han de profanarse así los antepasados de pemberley ? </s>
-<s> - - ya lo ha dicho usted todo - - contestó elizabeth indignada - - . </s>
-<s> me ha insultado de todas las formas posibles . </s>
-<s> le ruego que volvamos a casa . </s>
-<s> y al decir esto se levantó . </s>
-<s> lady catherine se levantó también y regresaron . </s>
-<s> su señoría estaba hecha una furia . </s>
-<s> - - ¿ así , pues , no tiene usted ninguna consideración a la honra y a la reputación de mi sobrino ? </s>
-<s> ¡ criatura insensible y egoísta ! </s>
-<s> ¿ no repara en que si se casa con usted quedará desacreditado a los ojos de todo el mundo ? </s>
-<s> lady catherine , no tengo nada más que decir . </s>
-<s> ya sabe cómo pienso . </s>
-<s> - - ¿ está usted , pues , decidida a conseguirlo ? </s>
-<s> - - no he dicho tal cosa . , no estoy decidida más que a proceder del modo que crea más conveniente para mi felicidad sin tenerla en cuenta a usted ni a nadie que tenga tan poco que ver conmigo . </s>
-<s> - - muy bien . </s>
-<s> entonces se niega usted a complacerme . </s>
-<s> rehúsa usted obedecer al imperio del deber , del honor y de la gratitud . </s>
-<s> está usted determinada a rebajar a mi sobrino delante de todos sus amigos y a convertirle en el hazmerreír de todo el mundo . </s>
-<s> - - ni el deber , ni el honor , ni la gratitud - - repuso elizabeth - - , pueden exigirme nada en las presentes circunstancias . </s>
-<s> ninguno de sus principios sería violado por mi casamiento con darcy . </s>
-<s> y en cuanto al resentimiento de su familia o a la indignación del mundo , si los primeros se enfurecen por mi boda con su sobrino , no me importaría lo más mínimo ; y el mundo tendría el suficiente buen sentido de sumarse a mi desprecio . </s>
-<s> - - ¿ y ésta es su actitud , su última resolución ? </s>
-<s> muy bien ; ya sé lo que tengo que hacer . </s>
-<s> no se figure que su ambición , señorita bennet , quedará nunca satisfecha . </s>
-<s> vine para probarla . </s>
-<s> esperaba que fuese usted una persona razonable . </s>
-<s> pero tenga usted por seguro que me saldré con la mía . </s>
-<s> todo esto fue diciendo lady catherine hasta que llegaron a la puerta del coche . </s>
-<s> entonces se volvió y dijo : </s>
-<s> - - no me despido de usted , señorita bennet ; no mando ningún saludo a su madre ; no se merece usted esa atención . </s>
-<s> me ha ofendido gravemente . </s>
-<s> elizabeth no respondió ni trató de convencer a su señoría de que entrase en la casa . </s>
-<s> se fue sola y despacio . </s>
-<s> cuando subía la escalera , oyó que el coche partía . </s>
-<s> su madre , impaciente , le salió al encuentro a la puerta del vestidor para preguntarle cómo no había vuelto a descansar lady catherine . </s>
-<s> - - no ha querido - - dijo su hija - - . </s>
-<s> se ha marchado . </s>
-<s> - - ¡ qué mujer tan distinguida ! </s>
-<s> ¡ y qué cortesía la suya al venir a visitarnos ! </s>
-<s> porque supongo que habrá venido para decirnos que los collins están bien . </s>
-<s> debía de ir a alguna parte y al pasar por meryton pensó que podría visitarnos . </s>
-<s> supongo que no tenía nada de particular que decirte , ¿ verdad , lizzy ? </s>
-<s> elizabeth se vio obligada a contar una pequeña mentira , porque descubrir la materia de su conversación era imposible . </s>
-<s> no sin dificultad logró vencer elizabeth la agitación que le causó aquella extraordinaria visita . </s>
-<s> estuvo muchas horas sin poder pensar en otra cosa . </s>
-<s> al parecer , lady catherine se había tomado la molestia de hacer el viaje desde rosings a hertfordshire con el único fin de romper su supuesto compromiso con darcy . </s>
-<s> aunque lady catherine era muy capaz de semejante proyecto , elizabeth no alcanzaba a imaginar de dónde había sacado la noticia de dicho compromiso , hasta que recordó que el ser él tan amigo de bingley y ella hermana de jane , podía haber dado origen a la idea , ya que la boda de los unos predisponía a suponer la de los otros . </s>
-<s> elizabeth había pensado , efectivamente , que el matrimonio de su hermana les acercaría a ella y a darcy . </s>
-<s> por eso mismo debió de ser por lo que los lucas - - por cuya correspondencia con los collins presumía elizabeth que la conjetura había llegado a oídos de lady catherine dieron por inmediato lo que ella también había creído posible para más adelante . </s>
-<s> pero al meditar sobre las palabras de lady catherine , no pudo evitar cierta intranquilidad por las consecuencias que podía tener su intromisión . </s>
-<s> de lo que dijo acerca de su resolución de impedir el casamiento , dedujo elizabeth que tenía el propósito de interpelar a su sobrino , y no sabía cómo tomaría darcy la relación de los peligros que entrañaba su unión con ella . </s>
-<s> ignoraba hasta dónde llegaba el afecto de darcy por su tía y el caso que hacía de su parecer ; pero era lógico suponer que tuviese más consideración a su señoría de la que tenía ella , y estaba segura de que su tía le tocaría el punto flaco al enumerar las desdichas de un matrimonio con una persona de familia tan desigual a la suya . </s>
-<s> dadas las ideas de darcy sobre ese particular , elizabeth creía probable que los argumentos que a ella le habían parecido tan débiles y ridículos se le antojasen a él llenos de buen sentido y sólido razonamiento . </s>
-<s> de modo que si darcy había vacilado antes sobre lo que tenía que hacer , cosa que a menudo había aparentado , las advertencias e instancias de un deudo tan allegado disiparían quizá todas sus dudas y le inclinarían de una vez para siempre a ser todo lo feliz que le permitiese una dignidad inmaculada . </s>
-<s> en ese caso , darcy no volvería a hertfordshire . </s>
-<s> lady catherine le vería a su paso por londres , y el joven rescindiría su compromiso con bingley de volver a netherfield . </s>
-<s> « por lo tanto - - se dijo elizabeth - - , si dentro de pocos días bingley recibe una excusa de darcy para no venir , sabré a qué atenerme . </s>
-<s> y entonces tendré que alejar de mí toda esperanza y toda ilusión sobre su constancia . </s>
-<s> si se conforma con lamentar mi pérdida cuando podía haber obtenido mi amor y mi mano , yo también dejaré pronto de lamentar el perderle a él . » </s>
-<s> la sorpresa del resto de la familia al saber quién había sido la visita fue enorme ; pero se lo explicaron todo del mismo modo que la señora bennet , y elizabeth se ahorró tener que mencionar su indignación . </s>
-<s> a la mañana siguiente , al bajar de su cuarto , se encontró con su padre que salía de la biblioteca con una carta en la mano . </s>
-<s> - - elizabeth - - le dijo - - , iba a buscarte . </s>
-<s> ven conmigo . </s>
-<s> elizabeth le siguió y su curiosidad por saber lo que tendría que comunicarle aumentó pensando que a lo mejor estaba relacionado con lo del día anterior . </s>
-<s> repentinamente se le ocurrió que la carta podía ser de lady catherine , y previó con desaliento de lo que se trataba . </s>
-<s> fue con su padre hasta la chimenea y ambos se sentaron . </s>
-<s> entonces el señor bennet dijo : </s>
-<s> - - he recibido una carta esta mañana que me ha dejado patidifuso . </s>
-<s> como se refiere a ti principalmente , debes conocer su contenido . </s>
-<s> no he sabido hasta ahora que tenía dos hijas a punto de casarse . </s>
-<s> permíteme que te felicite por una conquista así . </s>
-<s> elizabeth se quedó demudada creyendo que la carta en vez de ser de la tía era del sobrino ; y titubeaba entre alegrarse de que darcy se explicase por fin , y ofenderse de que no le hubiese dirigido a ella la carta , cuando su padre continuó : </s>
-<s> - - parece que lo adivinas . </s>
-<s> las muchachas tenéis una gran intuición para estos asuntos . </s>
-<s> pero creo poder desafiar tu sagacidad retándote a que descubras el nombre de tu admirador . </s>
-<s> la carta es de collins . </s>
-<s> - - ¡ de collins ! </s>
-<s> ¿ y qué tiene él que decir ? </s>
-<s> - - como era de esperar , algo muy oportuno . </s>
-<s> comienza con la enhorabuena por la próxima boda de mi hija mayor , de la cual parece haber sido informado por alguno de los bondadosos y parlanchines lucas . </s>
-<s> no te aburriré leyéndote lo que dice sobre ese punto . </s>
-<s> lo referente a ti es lo siguiente : </s>
-<s> « después de haberle felicitado a usted de parte de la señora collins y mía por tan fausto acontecimiento , permítame añadir una breve advertencia acerca de otro asunto , del cual hemos tenido noticia por el mismo conducto . </s>
-<s> se supone que su hija elizabeth no llevará mucho tiempo el nombre de bennet en cuanto lo haya dejado su hermana mayor , y que la pareja que le ha tocado en suerte puede razonablemente ser considerada como una de nuestras más ilustres personalidades . » </s>
-<s> - - ¿ puedes sospechar , lizzy , lo que esto significa ? </s>
-<s> « ese joven posee todo lo que se puede ambicionar en este mundo : soberbias propiedades , ilustre familia y un extenso patronato . </s>
-<s> pero a pesar de todas esas tentaciones , permítame advertir a mi prima elizabeth y a usted mismo los peligros a que pueden exponerse con una precipitada aceptación de las proposiciones de semejante caballero , que , como es natural , se inclinarán ustedes considerar como ventajosas . » </s>
-<s> - - ¿ no tienes idea de quién es el caballero , elizabeth ? </s>
-<s> ahora viene . </s>
-<s> « los motivos que tengo para avisarle son los siguientes : su tía , lady catherine de bourgh , no mira ese matrimonio con buenos ojos . » </s>
-<s> - - como ves , el caballero en cuestión es el señor darcy . </s>
-<s> creo , elizabeth , que te habrás quedado de una pieza . </s>
-<s> ni collins ni los lucas podían haber escogido entre el círculo de nuestras amistades un nombre que descubriese mejor que lo que propagan es un infundio . </s>
-<s> ¡ el señor darcy , que no mira a una mujer más que para criticarla , y que probablemente no te ha mirado a ti en su vida ! </s>
-<s> ¡ es fenomenal ! </s>
-<s> elizabeth trató de bromear con su padre , pero su esfuerzo no llegó más que a una sonrisa muy tímida . </s>
-<s> el humor de su padre no había tomado nunca un derrotero más desagradable para ella . </s>
-<s> - - ¿ no te ha divertido ? </s>
-<s> - - ¡ claro ! </s>
-<s> sigue leyendo . </s>
-<s> « cuando anoche mencioné a su señoría la posibilidad de ese casamiento , con su habitual condescendencia expresó su parecer sobre el asunto . </s>
-<s> si fuera cierto , lady catherine no daría jamás su consentimiento a lo que considera desatinadísima unión por ciertas objeciones a la familia de mi prima . </s>
-<s> yo creí mi deber comunicar esto cuanto antes a mi prima , para que ella y su noble admirador sepan lo que ocurre y no se apresuren a efectuar un matrimonio que no ha sido debidamente autorizado . » </s>
-<s> y el señor collins , además , añadía : </s>
-<s> « me alegro sinceramente de que el asunto de su hija lydia se haya solucionado tan bien , y sólo lamento que se extendiese la noticia de que vivían juntos antes de que el casamiento se hubiera celebrado . </s>
-<s> no puedo olvidar lo que debo a mi situación absteniéndome de declarar mi asombro al saber que recibió usted a la joven pareja cuando estuvieron casados . </s>
-<s> eso fue alentar el vicio ; y si yo hubiese sido el rector de longbourn , me habría opuesto resueltamente . </s>
-<s> verdad es que debe usted perdonarlos como cristiano , pero no admitirlos en su presencia ni permitir que sus nombres sean pronunciados delante de usted . » </s>
-<s> - - ¡ éste es su concepto del perdón cristiano ! </s>
-<s> el resto de la carta se refiere únicamente al estado de su querida charlotte , y a su esperanza de tener un retoño . </s>
-<s> pero , elizabeth , parece que no te ha divertido . </s>
-<s> supongo que no irías a enojarte y a darte por ofendida por esta imbecilidad . </s>
-<s> ¿ para qué vivimos si no es para entretener a nuestros vecinos y reírnos nosotros de ellos a la vez ? </s>
-<s> - - sí , me he divertido mucho - - exclamó elizabeth - - . </s>
-<s> ¡ pero es tan extraño ! </s>
-<s> - - pues eso es lo que lo hace más gracioso . </s>
-<s> si hubiesen pensado en otro hombre , no tendría nada de particular ; pero la absoluta indiferencia de darcy y la profunda tirria que tú le tienes , es lo que hace el chiste . </s>
-<s> por mucho que me moleste escribir , no puedo prescindir de la correspondencia de collins . </s>
-<s> la verdad es que cuando leo una carta suya , me parece superior a wickham , a pesar de que tengo a mi yerno por el espejo de la desvergüenza y de la hipocresía . </s>
-<s> y dime , eliza , ¿ cómo tomó la cosa lady catherine ? </s>
-<s> ¿ vino para negarte su consentimiento ? </s>
-<s> a esta pregunta elizabeth contestó con una carcajada , y como su padre se la había dirigido sin la menor sospecha , no le importaba - - que se la repitiera . </s>
-<s> elizabeth no se había visto nunca en la situación de fingir que sus sentimientos eran lo que no eran en realidad . </s>
-<s> pero ahora tuvo que reír cuando más bien habría querido llorar . </s>
-<s> su padre la había herido cruelmente al decirle aquello de la indiferencia de darcy , y no pudo menos que maravillarse de la falta de intuición de su padre , o temer que en vez de haber visto él demasiado poco , hubiese ella visto demasiado mucho . </s>
-<s> pocos días después de la visita de lady catherine , bingley no sólo no recibió ninguna carta de excusa de su amigo , sino que le llevó a longbourn en persona . </s>
-<s> los caballeros llegaron temprano , y antes de que la señora bennet tuviese tiempo de decirle a darcy que había venido a visitarles su tía , cosa que elizabeth temió por un momento , bingley , que quería estar solo con jane , propuso que todos salieran de paseo . </s>
-<s> se acordó así , pero la señora bennet no tenía costumbre de pasear y mary no podía perder el tiempo . </s>
-<s> así es que salieron los cinco restantes . </s>
-<s> bingley y jane dejaron en seguida que los otros se adelantaran y ellos se quedaron atrás . </s>
-<s> elizabeth , darcy y catherine iban juntos , pero hablaban muy poco . </s>
-<s> catherine tenía demasiado miedo a darcy para poder charlar ; elizabeth tomaba en su fuero interno una decisión desesperada , y puede que darcy estuviese haciendo lo mismo . </s>
-<s> se encaminaron hacia la casa de los lucas , porque catherine quería ver a maría , y como elizabeth creyó que esto podía interesarle a ella , cuando catherine les dejó siguió andando audazmente sola con darcy . </s>
-<s> llegó entonces el momento de poner en práctica su decisión , y armándose de valor dijo inmediatamente : </s>
-<s> - - señor darcy , soy una criatura muy egoísta que no me preocupo más que de mis propios sentimientos , sin pensar que quizá lastimaría los suyos . </s>
-<s> pero ya no puedo pasar más tiempo sin darle a usted las gracias por su bondad sin igual para con mi pobre hermana . </s>
-<s> desde que lo supe he estado ansiando manifestarle mi gratitud . </s>
-<s> si mi familia lo supiera , ellos también lo habrían hecho . </s>
-<s> - - siento muchísimo - - replicó darcy en tono de sorpresa y emoción - - que haya sido usted informada de una cosa que , mal interpretada , podía haberle causado alguna inquietud . </s>
-<s> no creí que la señora gardiner fuese tan poco reservada . </s>
-<s> - - no culpe a mi tía . </s>
-<s> la indiscreción de lydia fue lo primero que me descubrió su intervención en el asunto ; y , como es natural , no descansé hasta que supe todos los detalles . </s>
-<s> déjeme que le agradezca una y mil veces , en nombre de toda mi familia , el generoso interés que le llevó a tomarse tanta molestia y a sufrir tantas mortificaciones para dar con el paradero de los dos . </s>
-<s> - - si quiere darme las gracias - - repuso darcy - - , hágalo sólo en su nombre . </s>
-<s> no negaré que el deseo de tranquilizarla se sumó a las otras razones que me impulsaron a hacer lo que hice ; pero su familia no me debe nada . </s>
-<s> les tengo un gran respeto , pero no pensé más que en usted . </s>
-<s> elizabeth estaba tan confusa que no podía hablar . </s>
-<s> después de una corta pausa , su compañero añadió : - - es usted demasiado generosa para burlarse de mí . </s>
-<s> si sus sentimientos son aún los mismos que en el pasado abril , dígamelo de una vez . </s>
-<s> mi cariño y mis deseos no han cambiado , pero con una sola palabra suya no volveré a insistir más . </s>
-<s> elizabeth , sintiéndose más torpe y más angustiada que nunca ante la situación de darcy , hizo un esfuerzo para hablar en seguida , aunque no rápidamente , le dio a entender que sus sentimientos habían experimentado un cambio tan absoluto desde la época a la que él se refería , que ahora recibía con placer y gratitud sus proposiciones . </s>
-<s> la dicha que esta contestación proporcionó a darcy fue la mayor de su existencia , y se expresó con todo el calor y la ternura que pueden suponerse en un hombre locamente enamorado . </s>
-<s> si elizabeth hubiese sido capaz de mirarle a los ojos , habría visto cuán bien se reflejaba en ellos la delicia que inundaba su corazón ; pero podía escucharle , y los sentimientos que darcy le confesaba y que le demostraban la importancia que ella tenía para él , hacían su cariño cada vez más valioso . </s>
-<s> siguieron paseando sin preocuparse de la dirección que llevaban . </s>
-<s> tenían demasiado que pensar , que sentir y que decir para fijarse en nada más . </s>
-<s> elizabeth supo en seguida que debían su acercamiento a los afanes de la tía de darcy , que le visitó en londres a su regreso y le contó su viaje a longbourn , los móviles del mismo y la sustancia de su conversación con la joven , recalcando enfáticamente las expresiones que denotaban , a juicio de su señoría , la perversidad y descaro de elizabeth , segura de que este relato le ayudaría en su empresa de arrancar al sobrino la promesa que ella se había negado a darle . </s>
-<s> pero por desgracia para su señoría , el efecto fue contraproducente . </s>
-<s> - - gracias a eso concebí esperanzas que antes apenas me habría atrevido a formular . </s>
-<s> conocía de sobra el carácter de usted para saber que si hubiese estado absoluta e irrevocablemente decidida contra mí , se lo habría dicho a lady catherine con toda claridad y franqueza . </s>
-<s> elizabeth se ruborizó y se rió , contestando : </s>
-<s> - - sí , conocía usted de sobra mi franqueza para creerme capaz de eso . </s>
-<s> después de haberle rechazado tan odiosamente cara a cara , no podía tener reparos en decirle lo mismo a todos sus parientes . </s>
-<s> - - no me dijo nada que no me mereciese . </s>
-<s> sus acusaciones estaban mal fundadas , pero mi proceder con usted era acreedor del más severo reproche . </s>
-<s> aquello fue imperdonable ; me horroriza pensarlo . </s>
-<s> - - no vamos a discutir quién estuvo peor aquella tarde - - dijo elizabeth - - . </s>
-<s> bien mirado , los dos tuvimos nuestras culpas . </s>
-<s> pero me parece que los dos hemos ganado en cortesía desde entonces . </s>
-<s> - - yo no puedo reconciliarme conmigo mismo con tanta facilidad . </s>
-<s> el recuerdo de lo que dije e hice en aquella ocasión es y será por mucho tiempo muy doloroso para mí . </s>
-<s> no puedo olvidar su frase tan acertada : « si se hubiese portado usted más caballerosamente . » </s>
-<s> éstas fueron sus palabras . </s>
-<s> no sabe , no puede imaginarse cuánto me han torturado , aunque confieso que tardé en ser lo bastante razonable para reconocer la verdad que encerraban . </s>
-<s> - - crea usted que yo estaba lejos de suponer que pudieran causarle tan mala impresión . </s>
-<s> no tenía la menor idea de que le afligirían de ese modo . </s>
-<s> - - no lo dudo . </s>
-<s> entonces me suponía usted desprovisto de todo sentimiento elevado , estoy seguro . </s>
-<s> nunca olvidaré tampoco su expresión al decirme que de cualquier modo que me hubiese dirigido a usted , no me habría aceptado . </s>
-<s> - - no repita todas mis palabras de aquel día . </s>
-<s> hemos de borrar ese recuerdo . </s>
-<s> le juro que hace tiempo que estoy sinceramente avergonzada de aquello . </s>
-<s> darcy le habló de su carta : </s>
-<s> - - ¿ le hizo a usted rectificar su opinión sobre mí ? </s>
-<s> ¿ dio crédito a su contenido ? </s>
-<s> ella le explicó el efecto que le había producido y cómo habían ido desapareciendo sus anteriores prejuicios . </s>
-<s> - - ya sabía - - prosiguió darcy - - que lo que le escribí tenía que apenarla , pero era necesario . </s>
-<s> supongo que habrá destruido la carta . </s>
-<s> había una parte , especialmente al empezar , que no querría que volviese usted a leer . </s>
-<s> me acuerdo de ciertas expresiones que podrían hacer que me odiase . </s>
-<s> - - quemaremos la carta si cree que es preciso para preservar mi afecto , pero aunque los dos tenemos razones para pensar que mis opiniones no son enteramente inalterables , no cambian tan fácilmente como usted supone . </s>
-<s> - - cuando redacté aquella carta - - replicó darcy me creía perfectamente frío y tranquilo ; pero después me convencí de que la había escrito en un estado de tremenda amargura . </s>
-<s> - - puede que empezase con amargura , pero no terminaba de igual modo . </s>
-<s> la despedida era muy cariñosa . </s>
-<s> pero no piense más en la carta . </s>
-<s> los sentimientos de la persona que la escribió y los de la persona que la recibió son ahora tan diferentes , que todas las circunstancias desagradables que a ella se refieran deben ser olvidadas . </s>
-<s> ha de aprender mi filosofía . </s>
-<s> del pasado no tiene usted que recordar más que lo placentero . </s>
-<s> - - no puedo creer en esa filosofia suya . </s>
-<s> sus recuerdos deben de estar tan limpios de todo reproche que la satisfacción que le producen no proviene de la filosofía , sino de algo mejor : de la tranquilidad de conciencia . </s>
-<s> pero conmigo es distinto : me salen al paso recuerdos penosos que no pueden ni deben ser ahuyentados . </s>
-<s> he sido toda mi vida un egoísta en la práctica , aunque no en los principios . </s>
-<s> de niño me enseñaron a pensar bien , pero no a corregir mi temperamento . </s>
-<s> me inculcaron buenas normas , pero dejaron que las siguiese cargado de orgullo y de presunción . </s>
-<s> por desgracia fui hijo único durante varios años , y mis padres , que eran buenos en sí , particularmente mi padre , que era la bondad y el amor personificados , me permitieron , me consintieron y casi me encaminaron hacia el egoísmo y el autoritarismo , hacia la despreocupación por todo lo que no fuese mi propia familia , hacia el desprecio del resto del mundo o , por lo menos , a creer que la inteligencia y los méritos de los demás eran muy inferiores a los míos . </s>
-<s> así desde los ocho hasta los veintiocho años , y así sería aún si no hubiese sido por usted , amadísima elizabeth . </s>
-<s> se lo debo todo . </s>
-<s> me dio una lección que fue , por cierto , muy dura al principio , pero también muy provechosa . </s>
-<s> usted me humilló como convenía , usted me enseñó lo insuficientes que eran mis pretensiones para halagar a una mujer que merece todos los halagos . </s>
-<s> - - ¿ creía usted que le iba a aceptar ? </s>
-<s> - - claro que sí . </s>
-<s> ¿ qué piensa usted de mi vanidad ? </s>
-<s> creía que usted esperaba y deseaba mi declaración . </s>
-<s> - - me porté mal , pero fue sin intención . </s>
-<s> nunca quise engañarle , y sin embargo muchas veces me equivoco . </s>
-<s> ¡ cómo debió odiarme después de aquella tarde ! </s>
-<s> - - ¡ odiarla ! </s>
-<s> tal vez me quedé resentido al principio ; pero el resentimiento no tardó en transformarse en algo mejor . </s>
-<s> - - casi no me atrevo a preguntarle qué pensó al encontrarme en pemberley . </s>
-<s> ¿ le pareció mal que hubiese ido ? </s>
-<s> - - nada de eso . </s>
-<s> sólo me quedé sorprendido . </s>
-<s> - - su sorpresa no sería mayor que la mía al ver que usted me saludaba . </s>
-<s> no creí tener derecho a sus atenciones y confieso que no esperaba recibir más que las merecidas . </s>
-<s> - - me propuse - - contestó darcy - - demostrarle , con mi mayor cortesía , que no era tan ruin como para estar dolido de lo pasado , y esperaba conseguir su perdón y atenuar el mal concepto en que me tenía probándole que no había menospreciado sus reproches . </s>
-<s> me es difícil decirle cuánto tardaron en mezclarse a estos otros deseos , pero creo que fue a la media hora de haberla visto . </s>
-<s> entonces le explicó lo encantada que había quedado georgiana al conocerla y lo que lamentó la repentina interrupción de su amistad . </s>
-<s> esto les llevó , naturalmente , a tratar de la causa de dicha interrupción , y elizabeth se enteró de que darcy había decidido irse de derbyshire en busca de lydia antes de salir de la fonda , y que su seriedad y aspecto meditabundo no obedecían a más cavilaciones que las inherentes al citado proyecto . </s>
-<s> volvió elizabeth a darle las gracias , pero aquel asunto era demasiado agobiante para ambos y no insistieron en él . </s>
-<s> después de andar varias millas en completo abandono y demasiado ocupados para cuidarse de otra cosa , miraron sus relojes y vieron que era hora de volver a casa . </s>
-<s> - - ¿ qué habrá sido de bingley y de jane ? </s>
-<s> esta exclamación les llevó a hablar de los asuntos de ambos . </s>
-<s> darcy estaba contentísimo con su compromiso , que bingley le había notificado inmediatamente . </s>
-<s> - - ¿ puedo preguntarle si le sorprendió ? </s>
-<s> - - dijo elizabeth . </s>
-<s> - - de ningún modo . </s>
-<s> al marcharme comprendí que la cosa era inminente . </s>
-<s> - - es decir , que le dio usted su permiso . </s>
-<s> ya lo sospechaba . </s>
-<s> y aunque él protestó de semejantes términos , ella encontró que eran muy adecuados . </s>
-<s> - - la tarde anterior a mi viaje a londres - - dijo darcy - - le hice una confesión que debí haberle hecho desde mucho antes . </s>
-<s> le dije todo lo que había ocurrido para convertir mi intromisión en absurda e impertinente . </s>
-<s> se quedó boquiabierto . </s>
-<s> nunca había sospechado nada . </s>
-<s> le dije además que me había engañado al suponer que jane no le amaba , y cuando me di cuenta de que bingley la seguía queriendo , ya no dudé de que serían felices . </s>
-<s> elizabeth no pudo menos que sonreír al ver cuán fácilmente manejaba a su amigo . </s>
-<s> - - cuando le dijo que mi hermana le amaba , ¿ fue porque usted lo había observado o porque yo se lo había confesado la pasada primavera ? </s>
-<s> - - por lo primero . </s>
-<s> la observé detenidamente durante las dos visitas que le hice últimamente , y me quedé convencido de su cariño por bingley . </s>
-<s> - - y su convencimiento le dejó a él también convencido , ¿ verdad ? </s>
-<s> - - así es . </s>
-<s> bingley es el hombre más modesto y menos presumido del mundo . </s>
-<s> su apocamiento le impidió fiarse de su propio juicio en un caso de tanta importancia ; . pero su sumisión al mío lo arregló todo . </s>
-<s> tuve que declararle una cosa que por un tiempo y con toda razón le tuvo muy disgustado . </s>
-<s> no pude ocultarle que su hermana había estado tres meses en londres el pasado invierno , que yo lo sabía y que no se lo dije a propósito . </s>
-<s> se enfadó mucho . </s>
-<s> pero estoy seguro de que se le pasó al convencerse de que su hermana le amaba todavía . </s>
-<s> ahora me ha perdonado ya de todo corazón . </s>
-<s> elizabeth habría querido añadir que bingley era el más estupendo de los amigos por la facilidad con que se le podía traer y llevar , y que era realmente impagable . </s>
-<s> pero su contuvo . </s>
-<s> recordó que darcy tenía todavía que aprender a reírse de estas cosas , y que era demasiado pronto para empezar . </s>
-<s> haciendo cábalas sobre la felicidad de bingley que , desde luego , sólo podía ser inferior a la de ellos dos , darcy siguió hablando hasta que llegaron a la casa . </s>
-<s> en el vestíbulo se despidieron . </s>
-<s> elizabeth , querida , ¿ por dónde has estado paseando ? </s>
-<s> ésta es la pregunta que jane le dirigió a elizabeth en cuanto estuvieron en su cuarto , y la que le hicieron todos los demás al sentarse a la mesa . </s>
-<s> elizabeth respondió que habían estado vagando hasta donde acababa el camino que ella conocía . </s>
-<s> al decir esto se sonrojó , pero ni esto ni nada despertó la menor sospecha sobre la verdad . </s>
-<s> la velada pasó tranquilamente sin que ocurriese nada extraordinario . </s>
-<s> los novios oficiales charlaron y rieron , y los no oficiales estuvieron callados . </s>
-<s> la felicidad de darcy nunca se desbordaba en regocijo ; elizabeth , agitada y confusa , sabía que era feliz más que sentirlo , pues además de su aturdimiento inmediato la inquietaban otras cosas . </s>
-<s> preveía la que se armaría en la familia cuando supiesen lo que había ocurrido . </s>
-<s> le constaba que darcy no gustaba a ninguno de los de su casa más que a jane , e incluso temía que ni su fortuna ni su posición fuesen bastante para contentarles . </s>
-<s> por la noche abrió su corazón a jane , y aunque jane no era de natural desconfiada , no pudo creer lo que su hermana le decía : </s>
-<s> - - ¡ estás bromeando , eliza ! </s>
-<s> ¡ eso no puede ser ! </s>
-<s> ¡ tú , comprometida con darcy ! </s>
-<s> no , no ; no me engañarás . </s>
-<s> ya sé que es imposible . </s>
-<s> - - ¡ pues sí que empieza mal el asunto ! </s>
-<s> sólo en ti confiaba , pero si tú no me crees , menos me van a creer los demás . </s>
-<s> te estoy diciendo la pura verdad . </s>
-<s> darcy todavía me quiere y nos hemos comprometido . </s>
-<s> jane la miró dudando : </s>
-<s> - - elizabeth , no es posible . </s>
-<s> ¡ pero si sé que no le puedes ni ver ! </s>
-<s> - - no sabes nada de nada . </s>
-<s> hemos de olvidar todo eso . </s>
-<s> tal vez no siempre le haya querido como ahora ; pero en estos casos una buena memoria es imperdonable . </s>
-<s> ésta es la última vez que yo lo recuerdo . </s>
-<s> jane contemplaba a su hermana con asombro . </s>
-<s> elizabeth volvió a afirmarle con la mayor seriedad que lo que decía era cierto . </s>
-<s> - - ¡ cielo santo ! </s>
-<s> ¿ es posible ? </s>
-<s> ¿ de veras ? </s>
-<s> pero ahora ya te creo - - exclamó jane - - . </s>
-<s> ¡ querida elizabeth ! </s>
-<s> te felicitaría , te felicito , pero … , ¿ estás segura , y perdona la pregunta , completamente segura de que serás dichosa con él ? </s>
-<s> - - sin duda alguna . </s>
-<s> ya hemos convenido que seremos la pareja más venturosa de la tierra . </s>
-<s> ¿ estás contenta , jane ? </s>
-<s> ¿ te gustará tener a darcy por hermano ? </s>
-<s> - - mucho , muchísimo , es lo que más placer puede darnos a bingley y a mí . </s>
-<s> y tú , ¿ le quieres realmente bastante ? </s>
-<s> ¡ oh , elizabeth ! </s>
-<s> haz cualquier cosa menos casarte sin amor . </s>
-<s> ¿ estás absolutamente segura de que sientes lo que debe sentirse ? </s>
-<s> - - ¡ oh , sí ! </s>
-<s> y te convencerás de que siento más de lo que debo cuando te lo haya contado todo . </s>
-<s> - - ¿ qué quieres decir ? </s>
-<s> - - pues que he de confesarte que le quiero más que tú a bingley . </s>
-<s> temo que te disgustes . </s>
-<s> - - hermana , querida , no estás hablando en serio . </s>
-<s> dime una cosa que necesito saber al momento : ¿ desde cuándo le quieres ? </s>
-<s> - - ese amor me ha ido viniendo tan gradualmente que apenas sé cuándo empezó ; pero creo que data de la primera vez que vi sus hermosas posesiones de pemberley . </s>
-<s> jane volvió a pedirle formalidad y elizabeth habló entonces solemnemente afirmando que adoraba a darcy . </s>
-<s> jane quedó convencida y se dio enteramente por satisfecha . </s>
-<s> - - ahora sí soy feliz del todo - - dijo - - , porque tú vas a serlo tanto como yo . </s>
-<s> siempre he sentido gran estimación por darcy . </s>
-<s> aunque no fuera más que por su amor por ti , ya le tendría que querer ; pero ahora que además de ser el amigo de bingley será tu marido , sólo a bingley y a ti querré más que a él . </s>
-<s> ¡ pero qué callada y reservada has estado conmigo ! </s>
-<s> ¿ cómo no me hablaste de lo que pasó en pemberley y en lambton ? </s>
-<s> lo tuve que saber todo por otra persona y no por ti . </s>
-<s> elizabeth le expuso los motivos de su secreto . </s>
-<s> no había querido nombrarle a bingley , y la indecisión de sus propios sentimientos le hizo evitar también el nombre de su amigo . </s>
-<s> pero ahora no quiso ocultarle la intervención de darcy en el asunto de lydia . </s>
-<s> todo quedó aclarado y las dos hermanas se pasaron hablando la mitad de la noche . </s>
-<s> - - ¡ ay , ojalá ese antipático señor darcy no . venga otra vez con nuestro querido bingley ! </s>
-<s> - - suspiró la señora bennet al asomarse a la ventana al día siguiente - - . </s>
-<s> ¿ por qué será tan pesado y vendrá aquí continuamente ? </s>
-<s> ya podría irse a cazar o a hacer cualquier cosa en lugar de venir a importunarnos . </s>
-<s> ¿ cómo podríamos quitárnoslo de encima ? </s>
-<s> elizabeth , tendrás que volver a salir de paseo con él para que no estorbe a bingley . </s>
-<s> elizabeth por poco suelta una carcajada al escuchar aquella proposición tan interesante , a pesar de que le dolía que su madre le estuviese siempre insultando . </s>
-<s> en cuanto entraron los dos caballeros , bingley miró a elizabeth expresivamente y le estrechó la mano con tal ardor que la joven comprendió que ya lo sabía todo . </s>
-<s> al poco rato bingley dijo : </s>
-<s> señor bennet , ¿ no tiene usted por ahí otros caminos en los que elizabeth pueda hoy volver a perderse ? </s>
-<s> - - recomiendo al señor darcy , a lizzy y a kitty - - dijo la señora bennet - - que vayan esta mañana a la montaña de oagham . </s>
-<s> es un paseo largo y precioso y el señor darcy nunca ha visto ese panorama . </s>
-<s> - - esto puede estar bien para los otros dos - - explicó bingley - - , pero me parece que catherine se cansaría . </s>
-<s> ¿ verdad ? </s>
-<s> la muchacha confesó que preferiría quedarse en casa ; darcy manifestó gran curiosidad por disfrutar de la vista de aquella montaña , y elizabeth accedió a acompañarle . </s>
-<s> cuando subió para arreglarse , la señora bennet la siguió para decirle : </s>
-<s> - - lizzy , siento mucho que te veas obligada a andar con una persona tan antipática ; pero espero que lo hagas por jane . </s>
-<s> además , sólo tienes que hablarle de vez en cuando . </s>
-<s> no te molestes mucho . </s>
-<s> durante el paseo decidieron que aquella misma tarde pedirían el consentimiento del padre . </s>
-<s> elizabeth se reservó el notificárselo a la madre . </s>
-<s> no podía imaginarse cómo lo tomaría ; a veces dudaba de si toda la riqueza y la alcurnia de darcy serían suficientes para contrarrestar el odio que le profesaba ; pero tanto si se oponía violentamente al matrimonio , como si lo aprobaba también con violencia , lo que no tenía duda era que sus arrebatos no serían ninguna muestra de buen sentido , y por ese motivo no podría soportar que darcy presenciase ni los primeros raptos de júbilo ni las primeras manifestaciones de su desaprobación . </s>
-<s> por la tarde , poco después de haberse retirado el señor bennet a su biblioteca , elizabeth vio que darcy se levantaba también y le seguía . </s>
-<s> el corazón se le puso a latir fuertemente . </s>
-<s> no temía que su padre se opusiera , pero le afligiría mucho y el hecho de que fuese ella , su hija favorita , la que le daba semejante disgusto y la que iba a inspirarle tantos cuidados y pesadumbres con su desafortunada elección , tenía a elizabeth muy entristecida . </s>
-<s> estuvo muy abatida hasta que darcy volvió a entrar y hasta que , al mirarle , le dio ánimos su sonrisa . </s>
-<s> a los pocos minutos darcy se acercó a la mesa junto a la cual estaba sentada elizabeth con catherine , y haciendo como que miraba su labor , le dijo al oído : </s>
-<s> - - vaya a ver a su padre : la necesita en la biblioteca . </s>
-<s> elizabeth salió disparada . </s>
-<s> su padre se paseaba por la estancia y parecía muy serio e inquieto . </s>
-<s> - - elizabeth - - le dijo - - , ¿ qué vas a hacer ? </s>
-<s> ¿ estás en tu sano juicio al aceptar a ese hombre ? </s>
-<s> ¿ no habíamos quedado en que le odiabas ? </s>
-<s> ¡ cuánto sintió elizabeth que su primer concepto de darcy hubiera sido tan injusto y sus expresiones tan inmoderadas ! </s>
-<s> así se habría ahorrado ciertas explicaciones y confesiones que le daban muchísima vergüenza , pero que no había más remedio que hacer . </s>
-<s> bastante confundida , elizabeth aseguró a su padre que amaba a darcy profundamente . </s>
-<s> - - en otras palabras , que estás decidida a casarte con él . </s>
-<s> es rico , eso sí ; podrás tener mejores trajes y mejores coches que jane . </s>
-<s> pero ¿ te hará feliz todo eso ? </s>
-<s> - - ¿ tu única objeción es que crees que no le amo ? </s>
-<s> - - ni más ni menos . </s>
-<s> todos sabemos que es un hombre orgulloso y desagradable ; pero esto no tiene nada que ver si a ti te gusta . </s>
-<s> - - pues sí , me gusta - - replicó elizabeth con lágrimas en los ojos - - ; le amo . </s>
-<s> además no tiene ningún orgullo . </s>
-<s> es lo más amable del mundo . </s>
-<s> tú no le conoces . </s>
-<s> por eso te suplico que no me hagas daño hablándome de él de esa forma . </s>
-<s> - - elizabeth - - añadió su padre - - , le he dado mi consentimiento . </s>
-<s> es uno de esos hombres , además , a quienes nunca te atreverías a negarles nada de lo que tuviesen la condescendencia de pedirte . </s>
-<s> si estás decidida a casarte con él , te doy a ti también mi consentimiento . </s>
-<s> pero déjame advertirte que lo pienses mejor . </s>
-<s> conozco tu carácter , lizzy . </s>
-<s> sé que nunca podrás ser feliz ni prudente si no aprecias verdaderamente a tu marido , si no le consideras como a un superior . </s>
-<s> la viveza de tu talento te pondría en el más grave de los peligros si hicieras un matrimonio desigual . </s>
-<s> difícilmente podrías salvarte del descrédito y la catástrofe . </s>
-<s> hija mía , no me des el disgusto de verte incapaz de respetar al compañero de tu vida . </s>
-<s> no sabes lo que es eso . </s>
-<s> elizabeth , más conmovida aun que su padre , le respondió con vehemencia y solemnidad ; y al fin logró vencer la incredulidad de su padre reiterándole la sinceridad de su amor por darcy , exponiéndole el cambio gradual que se había producido en sus sentimientos por él , afirmándole que el afecto de él no era cosa de un día , sino que había resistido la prueba de muchos meses , y enumerando enérgicamente todas sus buenas cualidades . </s>
-<s> hasta el punto que el señor bennet aprobó ya sin reservas la boda . </s>
-<s> - - bueno , querida - - le dijo cuando ella terminó de hablar - - , no tengo más que decirte . </s>
-<s> siendo así , es digno de ti . </s>
-<s> lizzy mía , no te habría entregado a otro que valiese menos . </s>
-<s> para completar la favorable impresión de su padre , elizabeth le relató lo que darcy había hecho espontáneamente por lydia . </s>
-<s> - - ¡ ésta es de veras una tarde de asombro ! </s>
-<s> ¿ de modo que darcy lo hizo todo : llevó a efecto el casamiento , dio el dinero , pagó las deudas del pollo y le obtuvo el destino ? </s>
-<s> mejor : así me libraré de un mar de confusiones y de cuentas . </s>
-<s> si lo hubiese hecho tu tío , habría tenido que pagarle ; pero esos jóvenes y apasionados enamorados cargan con todo . </s>
-<s> mañana le ofreceré pagarle ; él protestará y hará una escena invocando su amor por ti , y asunto concluido . </s>
-<s> entonces recordó el señor bennet lo mal que lo había pasado elizabeth mientras él le leía la carta de collins , y después de bromear con ella un rato , la dejó que se fuera y le dijo cuando salía de la habitación : </s>
-<s> - - si viene algún muchacho por mary o catherine , envíamelo , que estoy completamente desocupado . </s>
-<s> elizabeth sintió que le habían quitado un enorme peso de encima , y después de media hora de tranquila reflexión en su aposento , se halló en disposición de reunirse con los demás , bastante sosegada . </s>
-<s> las cosas estaban demasiado recientes para poderse abandonar a la alegría , pero la tarde pasó en medio de la mayor serenidad . </s>
-<s> nada tenía que temer , y el bienestar de la soltura y de la familiaridad vendrían a su debido tiempo . </s>
-<s> cuando su madre se retiró a su cuarto por la noche , elizabeth entró con ella y le hizo la importante comunicación . </s>
-<s> el efecto fue extraordinario , porque al principio la señora bennet se quedó absolutamente inmóvil , incapaz de articular palabra ; y hasta al cabo de muchos minutos no pudo comprender lo que había oído , a pesar de que comúnmente no era muy reacia a creer todo lo que significase alguna ventaja para su familia o noviazgo para alguna de sus hijas . </s>
-<s> por fin empezó a recobrarse y a agitarse . </s>
-<s> se levantaba y se volvía a sentar . </s>
-<s> se maravillaba y se congratulaba : </s>
-<s> - - ¡ cielo santo ! </s>
-<s> ¡ que dios me bendiga ! </s>
-<s> ¿ qué dices querida hija ? </s>
-<s> ¿ el señor darcy ? </s>
-<s> ¡ quién lo iba a decir ! </s>
-<s> ¡ oh , eliza de mi alma ! </s>
-<s> ¡ qué rica y qué importante vas a ser ! </s>
-<s> ¡ qué dineral , qué joyas , qué coches vas a tener ! </s>
-<s> lo de jane no es nada en comparación , lo que se dice nada . </s>
-<s> ¡ qué contenta estoy , qué feliz ! </s>
-<s> ¡ qué hombre tan encantador , tan guapo , tan bien plantado ! </s>
-<s> ¡ lizzy , vida mía , perdóname que antes me fuese tan antipático ! </s>
-<s> espero que él me perdone también . </s>
-<s> ¡ elizabeth de mi corazón ! </s>
-<s> ¡ una casa en la capital ! </s>
-<s> ¡ todo lo apetecible ! </s>
-<s> ¡ tres hijas casadas ! </s>
-<s> ¡ diez mil libras al año ! </s>
-<s> ¡ madre mía ! </s>
-<s> ¿ qué va a ser de mí ? </s>
-<s> ¡ voy a enloquecer ! </s>
-<s> esto bastaba para demostrar que su aprobación era indudable . </s>
-<s> elizabeth , encantada de que aquellas efusiones no hubiesen sido oídas más que por ella , se fue en seguida . </s>
-<s> pero no hacía tres minutos que estaba en su cuarto , cuando entró su madre . </s>
-<s> - - ¡ hija de mi corazón ! </s>
-<s> - - exclamó . </s>
-<s> no puedo pensar en otra cosa . </s>
-<s> ¡ diez mil libras anuales y puede que más ! </s>
-<s> ¡ vale tanto como un lord ! </s>
-<s> y licencia especial , porque debéis tener que casaros con licencia especial . </s>
-<s> prenda mía , dime qué plato le gusta más a darcy para que pueda preparárselo para mañana . </s>
-<s> mal presagio era esto de lo que iba a ser la conducta de la señora bennet con el caballero en cuestión , y elizabeth comprendió que a pesar de poseer el ardiente amor de darcy y el consentimiento de toda su familia , todavía le faltaba algo . </s>
-<s> pero la mañana siguiente transcurrió mejor de lo que había creído , porque , felizmente , su futuro yerno le infundía a la señora bennet tal pavor , que no se atrevía a hablarle más que cuando podía dedicarle alguna atención o asentir a lo que él decía . </s>
-<s> elizabeth tuvo la satisfacción de ver que su padre se esforzaba en intimar con él , y le aseguró , para colmo , que cada día le gustaba más . </s>
-<s> elizabeth no tardó en recobrar su alegría , y quiso que darcy le contara cómo se había enamorado de ella : </s>
-<s> - - ¿ cómo empezó todo ? </s>
-<s> - - le dijo - - . </s>
-<s> comprendo que una vez en el camino siguieras adelante , pero ¿ cuál fue el primer momento en el que te gusté ? </s>
-<s> - - no puedo concretar la hora , ni el sitio , ni la mirada , ni las palabras que pusieron los cimientos de mi amor . </s>
-<s> hace bastante tiempo . </s>
-<s> estaba ya medio enamorado de ti antes de saber que te quería . </s>
-<s> - - pues mi belleza bien poco te conmovió . </s>
-<s> y en lo que se refiere a mis modales contigo , lindaban con la grosería . </s>
-<s> nunca te hablaba más que para molestarte . </s>
-<s> sé franco : </s>
-<s> ¿ me admiraste por mi impertinencia ? </s>
-<s> - - por tu vigor y por tu inteligencia . </s>
-<s> - - puedes llamarlo impertinencia , pues era poco menos que eso . </s>
-<s> lo cierto es que estabas harto de cortesías , de deferencias , de atenciones . </s>
-<s> te fastidiaban las mujeres que hablaban sólo para atraerte . </s>
-<s> yo te irrité y te interesé porque no me parecía a ellas . </s>
-<s> por eso , si no hubieses sido en realidad tan afable , me habrías odiado ; pero a pesar del trabajo que te tomabas en disimular , tus sentimientos eran nobles y justos , y desde el fondo de tu corazón despreciabas por completo a las personas que tan asiduamente te cortejaban . </s>
-<s> mira cómo te he ahorrado la molestia de explicármelo . </s>
-<s> y , la verdad , al fin y al cabo , empiezo a creer que es perfectamente razonable . </s>
-<s> estoy segura de que ahora no me encuentras ningún mérito , pero nadie repara en eso cuando se enamora . </s>
-<s> - - ¿ no había ningún mérito en tu cariñosa conducta con jane cuando cayó enferma en netherfield ? </s>
-<s> - - ¡ mi querida jane ! </s>
-<s> cualquiera habría hecho lo mismo por ella . </s>
-<s> pero interprétalo como virtud , si quieres . </s>
-<s> mis buenas cualidades te pertenecen ahora , y puedes exagerarlas cuanto se te antoje . </s>
-<s> en cambio a mí me corresponde el encontrar ocasiones de contrariarte y de discutir contigo tan a menudo como pueda . </s>
-<s> así es que voy a empezar ahora mismo . </s>
-<s> ¿ por qué tardaste tanto en volverme a hablar de tu cariño ? </s>
-<s> ¿ por qué estabas tan tímido cuando viniste la primera vez y luego cuando comiste con nosotros ? </s>
-<s> ¿ por qué , especialmente , mientras estabas en casa , te comportabas como si yo no te importase nada ? </s>
-<s> - - porque te veía seria y silenciosa y no me animabas . </s>
-<s> - - estaba muy violenta . </s>
-<s> - - y yo también . </s>
-<s> - - podías haberme hablado más cuando venías a comer . </s>
-<s> - - si hubiese estado menos conmovido , lo habría hecho . </s>
-<s> - - ¡ qué lástima que siempre tengas una contestación razonable , y que yo sea también tan razonable que la admita ! </s>
-<s> pero si tú hubieses tenido que decidirte , todavía estaríamos esperando . </s>
-<s> ¿ cuándo me habrías dicho algo , si no soy yo la que empieza ? </s>
-<s> mi decisión de darte las gracias por lo que hiciste por lydia surtió buen efecto ; demasiado : </s>
-<s> estoy asustada ; porque ¿ cómo queda la moral si nuestra felicidad brotó de la infracción de una promesa ? </s>
-<s> yo no debí haber hablado de aquello , no volveré a hacerlo . </s>
-<s> - - no te atormentes . </s>
-<s> la moral quedará a salvo por completo . </s>
-<s> el incalificable proceder de lady catherine para separarnos fue lo que disipó todas mis dudas . </s>
-<s> no debo mi dicha actual a tu vehemente deseo de expresarme tu gratitud . </s>
-<s> no necesitaba que tú me dijeras nada . </s>
-<s> la narración de mi tía me había dado esperanzas y estaba decidido a saberlo todo de una vez . </s>
-<s> - - lady catherine nos ha sido , pues , infinitamente útil , cosa que debería extasiarla a ella que tanto le gusta ser útil a todo el mundo . </s>
-<s> pero dime , ¿ por qué volviste a netherfield ? </s>
-<s> ¿ fue sólo para venir a longbourn a azorarte , o pensaste en obtener un resultado más serio ? </s>
-<s> - - mi verdadero propósito era verte y comprobar si podía abrigar aún esperanzas de que me amases . </s>
-<s> lo que confesaba o me confesaba a mí mismo era ver si tu hermana quería todavía a bingley , y , de ser así , reiterarle la confesión que ya otra vez le había hecho . </s>
-<s> - - ¿ tendrás valor de anunciarle a lady catherine lo que le espera ? </s>
-<s> - - puede que más bien me falte tiempo que valor . </s>
-<s> vamos a ello ahora mismo . </s>
-<s> si me das un pliego de papel , lo hago inmediatamente . </s>
-<s> - - y si yo no tuviese que escribir otra carta , podría sentarme a tu lado y admirar la uniformidad de tu letra , como hacía cierta señorita en otra ocasión . </s>
-<s> pero yo tengo una tía a la que no quiero dejar olvidada por más tiempo . </s>
-<s> por no querer confesar que habían exagerado su intimidad con darcy , elizabeth no había contestado aún a la larga carta de la señora gardiner . </s>
-<s> pero ahora , al poder anunciarles lo que tan bien recibido sería , casi se avergonzaba de que sus tíos se hubieran perdido tres días de disfrutar de aquella noticia . </s>
-<s> su carta fue como sigue : </s>
-<s> « querida tía : te habría dado antes , como era mi deber , las gracias por tu extensa , amable y satisfactoria descripción del hecho que tú sabes ; pero sabrás que estaba demasiado afligida para hacerlo . </s>
-<s> tus suposiciones iban más allá de la realidad . </s>
-<s> pero ahora ya puedes suponer lo que te plazca , puedes dar rienda suelta a tu fantasía , puedes permitir a tu imaginación que vuele libremente , y no errarás más que si te figuras que ya estoy casada . </s>
-<s> tienes que escribirme pronto y alabar a darcy mucho más de lo que le alababas en tu última carta . </s>
-<s> doy gracias a dios una y mil veces por no haber ido a los lagos . </s>
-<s> ¡ qué necedad la mía al desearlo ! </s>
-<s> tu idea de las jacas es magnífica ; todos los días recorreremos la finca . </s>
-<s> soy la criatura más dichosa del mundo . </s>
-<s> tal vez otros lo hayan dicho antes , pero nadie con tanta justicia . </s>
-<s> soy todavía más feliz que jane . </s>
-<s> ella sólo sonríe . </s>
-<s> yo me río del todo . </s>
-<s> darcy te envía todo el cariño de que pueda privarme . </s>
-<s> vendréis todos a pemberley para las navidades . » </s>
-<s> la misiva de darcy a lady catherine fue diferente . </s>
-<s> y todavía más diferente fue la que el señor bennet le mandó al señor collins en contestación a su última : </s>
-<s> « querido señor : tengo que molestarle una vez más con la cuestión de las enhorabuenas : elizabeth será pronto la esposa del señor darcy . </s>
-<s> consuele a lady catherine lo mejor que pueda ; pero yo que usted me quedaría con el sobrino . </s>
-<s> tiene más que ofrecer . </s>
-<s> le saludo atentamente . » </s>
-<s> los parabienes de la señorita bingley a su hermano con ocasión de su próxima boda fueron muy cariñosos , pero no sinceros . </s>
-<s> escribió también a jane para expresarle su alegría y repetirle sus antiguas manifestaciones de afecto . </s>
-<s> jane no se engañó , pero se sintió conmovida , y aunque no le inspiraba ninguna confianza , no pudo menos que remitirle una contestación mucho más amable de lo que pensaba que merecía . </s>
-<s> la alegría que le causó a la señorita darcy la noticia fue tan verdadera como la de su hermano al comunicársela . </s>
-<s> mandó una carta de cuatro páginas que todavía le pareció insuficiente para expresar toda su satisfacción y su vivo deseo de obtener el cariño de su hermana . </s>
-<s> antes de que llegara ninguna respuesta de collins ni felicitación de su esposa a elizabeth , la familia de longbourn se enteró de que los collins iban a venir a casa de los lucas . </s>
-<s> pronto se supo la razón de tan repentino traslado . </s>
-<s> lady catherine se había puesto tan furiosa al recibir la carta de su sobrino , que charlotte , que de veras se alegraba de la boda , quiso marcharse hasta que la tempestad amainase . </s>
-<s> la llegada de su amiga en aquellos momentos fue un gran placer para elizabeth ; aunque durante sus encuentros este placer se le venía abajo al ver a darcy expuesto a la ampulosa cortesía de collins . </s>
-<s> pero darcy lo soportó todo con admirable serenidad . </s>
-<s> incluso atendió a sir william lucas cuando fue a cumplimentarle por llevarse la más brillante joya del condado y le expresó sus esperanzas de que se encontrasen todos en st . </s>
-<s> james . </s>
-<s> darcy se encogió de hombros , pero cuando ya sir william no podía verle . </s>
-<s> la vulgaridad de la señora philips fue otra y quizá la mayor de las contribuciones impuestas a su paciencia , pues aunque dicha señora , lo mismo que su hermana , le tenía demasiado respeto para hablarle con la familiaridad a que se prestaba el buen humor de bingley , no podía abrir la boca sin decir una vulgaridad . </s>
-<s> ni siquiera aquel respeto que la reportaba un poco consiguió darle alguna elegancia . </s>
-<s> elizabeth hacía todo lo que podía para protegerle de todos y siempre procuraba tenerle junto a ella o junto a las personas de su familia cuya conversación no le mortificaba . </s>
-<s> las molestias que acarreó todo esto quitaron al noviazgo buena parte de sus placeres , pero añadieron mayores esperanzas al futuro . </s>
-<s> elizabeth pensaba con delicia en el porvenir , cuando estuvieran alejados de aquella sociedad tan ingrata para ambos y disfrutando de la comodidad y la elegancia de su tertulia familiar de pemberley . </s>
-<s> el día en que la señora bennet se separó de sus dos mejores hijas , fue de gran bienaventuranza para todos sus sentimientos maternales . </s>
-<s> puede suponerse con qué delicioso orgullo visitó después a la señora bingley y habló de la señora darcy . </s>
-<s> querría poder decir , en atención a su familia , que el cumplimiento de sus más vivos anhelos al ver colocadas a tantas de sus hijas , surtió el feliz efecto de convertirla en una mujer sensata , amable y juiciosa para toda su vida ; pero quizá fue una suerte para su marido ( que no habría podido gozar de la dicha del hogar en forma tan desusada ) que siguiese ocasionalmente nerviosa e invariablemente mentecata . </s>
-<s> el señor bennet echó mucho de menos a su elizabeth ; su afecto por ella le sacó de casa con una frecuencia que no habría logrado ninguna otra cosa . </s>
-<s> le deleitaba ir a pemberley , especialmente cuando menos le esperaban . </s>
-<s> bingley y jane sólo estuvieron un año en netherfield . </s>
-<s> la proximidad de su madre y de los parientes de meryton no era deseable ni aun contando con el fácil carácter de bingley y con el cariñoso corazón de jane . </s>
-<s> entonces se realizó el sueño dorado de las hermanas de bingley ; éste compró una posesión en un condado cercano a derbyshire , y jane y elizabeth , para colmo de su felicidad , no estuvieron más que a treinta millas de distancia . </s>
-<s> catherine , sólo por su interés material , se pasaba la mayor parte del tiempo con sus dos hermanas mayores ; y frecuentando una sociedad tan superior a la que siempre había conocido , progresó notablemente . </s>
-<s> su temperamento no era tan indomable como el de lydia , y lejos del influjo de ésta , llegó , gracias a una atención y dirección conveniente , a ser menos irritable , menos ignorante y menos insípida . </s>
-<s> como era natural , la apartaron cuidadosamente de las anteriores desventajas de la compañía de lydia , y aunque la señora wickham la invitó muchas veces a ir a su casa , con la promesa de bailes y galanes , su padre nunca consintió que fuese . </s>
-<s> mary fue la única que se quedó en la casa y se vio obligada a no despegarse de las faldas de la señora bennet , que no sabía estar sola . </s>
-<s> con tal motivo tuvo que mezclarse más con el mundo , pero pudo todavía moralizar acerca de todas las visitas de las mañanas , y como ahora no la mortificaban las comparaciones entre su belleza y la de sus hermanas , su padre sospechó que había aceptado el cambio sin disgusto . </s>
-<s> en cuanto a wickham y lydia , las bodas de sus hermanas les dejaron tal como estaban . </s>
-<s> él aceptaba filosóficamente la convicción de que elizabeth sabría ahora todas sus falsedades y toda su ingratitud que antes había ignorado ; pero , no obstante , alimentaba aún la esperanza de que darcy influiría para labrar su suerte . </s>
-<s> la carta de felicitación por su matrimonio que elizabeth recibió de lydia daba a entender que tal esperanza era acariciada , si no por él mismo , por lo menos por su mujer . </s>
-<s> decía textualmente así : </s>
-<s> « mi querida lizzy : te deseo la mayor felicidad . </s>
-<s> si quieres al señor darcy la mitad de lo que yo quiero a mi adorado wickham , serás muy dichosa . </s>
-<s> es un gran consuelo pensar que eres tan rica ; y cuando no tengas nada más que hacer , acuérdate de nosotros . </s>
-<s> estoy segura de que a wickham le gustaría muchísimo un destino de la corte , y nunca tendremos bastante dinero para vivir allí sin alguna ayuda . </s>
-<s> me refiero a una plaza de trescientas o cuatrocientas libras anuales aproximadamente ; pero , de todos modos , no le hables a darcy de eso si no lo crees conveniente . » </s>
-<s> y como daba la casualidad de que elizabeth lo creía muy inconveniente , en su contestación trató de poner fin a todo ruego y sueño de esa índole . </s>
-<s> pero con frecuencia le mandaba todas las ayudas que le permitía su práctica de lo que ella llamaba economía en sus gastos privados . </s>
-<s> siempre se vio que los ingresos administrados por personas tan manirrotas como ellos dos y tan descuidados por el porvenir , habían de ser insuficientes para mantenerse . </s>
-<s> cada vez que se mudaban , o jane o ella recibían alguna súplica de auxilio para pagar sus cuentas . </s>
-<s> su vida , incluso después de que la paz les confinó a un hogar , era extremadamente agitada . </s>
-<s> siempre andaban cambiándose de un lado para otro en busca de una casa más barata y siempre gastando más de lo que podían . </s>
-<s> el afecto de wickham por lydia no tardó en convertirse en indiferencia ; el de lydia duró un poco más , y a pesar de su juventud y de su aire , conservó todos los derechos a la reputación que su matrimonio le había dado . </s>
-<s> aunque darcy nunca recibió a wickham en pemberley , le ayudó a progresar en su carrera por consideración a elizabeth . </s>
-<s> lydia les hizo alguna que otra visita cuando su marido iba a divertirse a londres o iba a tomar baños . </s>
-<s> a menudo pasaban temporadas con los bingley , hasta tan punto que lograron acabar con el buen humor de bingley y llegó a insinuarles que se largasen . </s>
-<s> la señorita bingley quedó muy resentida con el matrimonio de darcy , pero en cuanto se creyó con derecho a visitar pemberley , se le pasó el resentimiento : estuvo más loca que nunca por georgiana , casi tan atenta con darcy como en otro tiempo y tan cortés con elizabeth que le pagó sus atrasos de urbanidad . </s>
-<s> georgiana se quedó entonces a vivir en pemberley y se encariñó con su hermana tanto como darcy había previsto . </s>
-<s> las dos se querían tiernamente . </s>
-<s> georgiana tenía el más alto concepto de elizabeth , aunque al principio se asombrase y casi se asustase al ver lo juguetona que era con su hermano ; veía a aquel hombre que siempre le había inspirado un respeto que casi sobrepasaba al cariño , convertido en objeto de francas bromas . </s>
-<s> su entendimiento recibió unas luces con las que nunca se había tropezado . </s>
-<s> ilustrada por elizabeth , empezó a comprender que una mujer puede tomarse con su marido unas libertades que un hermano nunca puede tolerar a una hermana diez años menor que él . </s>
-<s> lady catherine se puso como una fiera con la boda de su sobrino , y como abrió la esclusa a toda su genuina franqueza al contestar a la carta en la que él le informaba de su compromiso , usó un lenguaje tan inmoderado , especialmente al referirse a elizabeth , que sus relaciones quedaron interrumpidas por algún tiempo . </s>
-<s> pero , al final , convencido por elizabeth , darcy accedió a perdonar la ofensa y buscó la reconciliación . </s>
-<s> su tía resistió todavía un poquito , pero cedió o a su cariño por él o a su curiosidad por ver cómo se comportaba su esposa , de modo que se dignó visitarles en pemberley , a pesar de la profanación que habían sufrido sus bosques no sólo por la presencia de semejante dueña , sino también por las visitas de sus tíos de londres . </s>
-<s> con los gardiner estuvieron siempre los darcy en las más íntima relación . </s>
-<s> darcy , lo mismo que elizabeth , les quería de veras ; ambos sentían la más ardiente gratitud por las personas que , al llevar a elizabeth a derbyshire , habían sido las causantes de su unión . </s>
+Pero la esposa del señor Darcy gozará seguramente de tales venturas que podrá a pesar de todo sentirse muy satisfecha .
+- - ¡ Ah , criatura tozuda y obstinada !
+¡ Me da usted vergüenza !
+¿ Es esa su gratitud por mis atenciones en la pasada primavera ?
+Sentémonos .
+Ha de saber usted , señorita Bennet , que he venido aquí con la firme resolución de conseguir mi propósito .
+No me daré por vencida .
+No estoy acostumbrada a someterme a los caprichos de nadie ; no estoy hecha a pasar sinsabores .
+- - Esto puede que haga más lastimosa la situación actual de Su Señoría , pero a mí no me afecta .
+- - ¡ No quiero que me interrumpa !
+Escuche usted en silencio .
+Mi hija y mi sobrino han sido formados el uno para el otro .
+Por línea materna descienden de la misma ilustre rama , y por la paterna , de familias respetables , honorables y antiguas , aunque sin título .
+La fortuna de ambos lados es espléndida .
+Están destinados el uno para el otro por el voto de todos los miembros de sus casas respectivas ; y ¿ qué puede separarlos ?
+Las intempestivas pretensiones de una muchacha de humilde cuna y sin fortuna .
+¿ Cómo puede admitirse ?
+¡ Pero no ocurrirá !
+Si velara por su propio bien , no querría salir de la esfera en que ha nacido .
+- - Al casarme con su sobrino no creería salirme de mi esfera .
+Él es un caballero y yo soy hija de otro caballero ; por consiguiente , somos iguales .
+- - Así es ; usted es hija de un caballero .
+Pero , ¿ quién es su madre ?
+¿ Quiénes son sus tíos y tías ?
+¿ Se figura que ignoro su condición ?
+- - Cualesquiera que sean mis parientes , si su sobrino no tiene nada que decir de ellos , menos tiene que decir usted - - repuso Elizabeth .
+Dígame de una vez por todas , ¿ está usted comprometida con él ?
+Aunque por el mero deseo de que se lo agradeciese lady Catherine , Elizabeth no habría contestado a su pregunta ; no pudo menos que decir , tras un instante de deliberación :
+- - No lo estoy .
+Lady Catherine parecía complacida .
+- - ¿ Y me promete usted no hacer nunca semejante compromiso ?
+- - No haré ninguna promesa de esa clase .
+¡ Señorita Bennet !
+¡ Estoy horrorizada y sorprendida !
+Esperaba que fuese usted más sensata .
+Pero no se haga usted ilusiones : no pienso ceder .
+No me iré hasta que me haya dado la seguridad que le exijo .
+- - Pues la verdad es que no se la daré jamás .
+No crea usted que voy a intimidarme por una cosa tan disparatada .
+Lo que Su Señoría quiere es que Darcy se case con su hija ; pero si yo le hiciese a usted la promesa que ansía , ¿ resultaría más probable ese matrimonio ?
+Supongamos que esté interesado por mí ; ¿ si yo me negara a aceptar su mano , cree usted que iría a ofrecérsela a su prima ?
+Permítame decirle , lady Catherine , que los argumentos en que ha apoyado usted su extraordinaria exigencia han sido tan frívolos como irreflexiva la exigencia .
+Se ha equivocado usted conmigo enormemente , si se figura que puedo dejarme convencer por semejantes razones .
+No sé hasta qué punto podrá aprobar su sobrino la intromisión de usted en sus asuntos ; pero desde luego no tiene usted derecho a meterse en los míos .
+Por consiguiente , le suplico que no me importune más sobre esta cuestión .
+- - No se precipite , por favor , no he terminado todavía .
+A todas las objeciones que he expuesto , tengo que añadir otra más .
+No ignoro los detalles del infame rapto de su hermana menor .
+Lo sé todo .
+Sé que el muchacho se casó con ella gracias a un arreglo hecho entre su padre y su tío .
+¿ Y esa mujer ha de ser la hermana de mi sobrino ?
+Y su marido , el hijo del antiguo administrador de su padre , ¿ se ha de convertir en el hermano de Darcy ?
+¡ Por todos los santos !
+¿ Qué se cree usted ?
+¿ Han de profanarse así los antepasados de Pemberley ?
+- - Ya lo ha dicho usted todo - - contestó Elizabeth indignada - - .
+Me ha insultado de todas las formas posibles .
+Le ruego que volvamos a casa .
+Y al decir esto se levantó .
+Lady Catherine se levantó también y regresaron .
+Su Señoría estaba hecha una furia .
+- - ¿ Así , pues , no tiene usted ninguna consideración a la honra y a la reputación de mi sobrino ?
+¡ Criatura insensible y egoísta !
+¿ No repara en que si se casa con usted quedará desacreditado a los ojos de todo el mundo ?
+Lady Catherine , no tengo nada más que decir .
+Ya sabe cómo pienso .
+- - ¿ Está usted , pues , decidida a conseguirlo ?
+- - No he dicho tal cosa . , No estoy decidida más que a proceder del modo que crea más conveniente para mi felicidad sin tenerla en cuenta a usted ni a nadie que tenga tan poco que ver conmigo .
+- - Muy bien .
+Entonces se niega usted a complacerme .
+Rehúsa usted obedecer al imperio del deber , del honor y de la gratitud .
+Está usted determinada a rebajar a mi sobrino delante de todos sus amigos y a convertirle en el hazmerreír de todo el mundo .
+- - Ni el deber , ni el honor , ni la gratitud - - repuso Elizabeth - - , pueden exigirme nada en las presentes circunstancias .
+Ninguno de sus principios sería violado por mi casamiento con Darcy .
+Y en cuanto al resentimiento de su familia o a la indignación del mundo , si los primeros se enfurecen por mi boda con su sobrino , no me importaría lo más mínimo ; y el mundo tendría el suficiente buen sentido de sumarse a mi desprecio .
+- - ¿ Y ésta es su actitud , su última resolución ?
+Muy bien ; ya sé lo que tengo que hacer .
+No se figure que su ambición , señorita Bennet , quedará nunca satisfecha .
+Vine para probarla .
+Esperaba que fuese usted una persona razonable .
+Pero tenga usted por seguro que me saldré con la mía .
+Todo esto fue diciendo lady Catherine hasta que llegaron a la puerta del coche .
+Entonces se volvió y dijo :
+- - No me despido de usted , señorita Bennet ; no mando ningún saludo a su madre ; no se merece usted esa atención .
+Me ha ofendido gravemente .
+Elizabeth no respondió ni trató de convencer a Su Señoría de que entrase en la casa .
+Se fue sola y despacio .
+Cuando subía la escalera , oyó que el coche partía .
+Su madre , impaciente , le salió al encuentro a la puerta del vestidor para preguntarle cómo no había vuelto a descansar lady Catherine .
+- - No ha querido - - dijo su hija - - .
+Se ha marchado .
+- - ¡ Qué mujer tan distinguida !
+¡ Y qué cortesía la suya al venir a visitarnos !
+Porque supongo que habrá venido para decirnos que los Collins están bien .
+Debía de ir a alguna parte y al pasar por Meryton pensó que podría visitarnos .
+Supongo que no tenía nada de particular que decirte , ¿ verdad , Lizzy ?
+Elizabeth se vio obligada a contar una pequeña mentira , porque descubrir la materia de su conversación era imposible .
+No sin dificultad logró vencer Elizabeth la agitación que le causó aquella extraordinaria visita .
+Estuvo muchas horas sin poder pensar en otra cosa .
+Al parecer , lady Catherine se había tomado la molestia de hacer el viaje desde Rosings a Hertfordshire con el único fin de romper su supuesto compromiso con Darcy .
+Aunque lady Catherine era muy capaz de semejante proyecto , Elizabeth no alcanzaba a imaginar de dónde había sacado la noticia de dicho compromiso , hasta que recordó que el ser él tan amigo de Bingley y ella hermana de Jane , podía haber dado origen a la idea , ya que la boda de los unos predisponía a suponer la de los otros .
+Elizabeth había pensado , efectivamente , que el matrimonio de su hermana les acercaría a ella y a Darcy .
+Por eso mismo debió de ser por lo que los Lucas - - por cuya correspondencia con los Collins presumía Elizabeth que la conjetura había llegado a oídos de lady Catherine dieron por inmediato lo que ella también había creído posible para más adelante .
+Pero al meditar sobre las palabras de lady Catherine , no pudo evitar cierta intranquilidad por las consecuencias que podía tener su intromisión .
+De lo que dijo acerca de su resolución de impedir el casamiento , dedujo Elizabeth que tenía el propósito de interpelar a su sobrino , y no sabía cómo tomaría Darcy la relación de los peligros que entrañaba su unión con ella .
+Ignoraba hasta dónde llegaba el afecto de Darcy por su tía y el caso que hacía de su parecer ; pero era lógico suponer que tuviese más consideración a Su Señoría de la que tenía ella , y estaba segura de que su tía le tocaría el punto flaco al enumerar las desdichas de un matrimonio con una persona de familia tan desigual a la suya .
+Dadas las ideas de Darcy sobre ese particular , Elizabeth creía probable que los argumentos que a ella le habían parecido tan débiles y ridículos se le antojasen a él llenos de buen sentido y sólido razonamiento .
+De modo que si Darcy había vacilado antes sobre lo que tenía que hacer , cosa que a menudo había aparentado , las advertencias e instancias de un deudo tan allegado disiparían quizá todas sus dudas y le inclinarían de una vez para siempre a ser todo lo feliz que le permitiese una dignidad inmaculada .
+En ese caso , Darcy no volvería a Hertfordshire .
+Lady Catherine le vería a su paso por Londres , y el joven rescindiría su compromiso con Bingley de volver a Netherfield .
+« Por lo tanto - - se dijo Elizabeth - - , si dentro de pocos días Bingley recibe una excusa de Darcy para no venir , sabré a qué atenerme .
+Y entonces tendré que alejar de mí toda esperanza y toda ilusión sobre su constancia .
+Si se conforma con lamentar mi pérdida cuando podía haber obtenido mi amor y mi mano , yo también dejaré pronto de lamentar el perderle a él . »
+La sorpresa del resto de la familia al saber quién había sido la visita fue enorme ; pero se lo explicaron todo del mismo modo que la señora Bennet , y Elizabeth se ahorró tener que mencionar su indignación .
+A la mañana siguiente , al bajar de su cuarto , se encontró con su padre que salía de la biblioteca con una carta en la mano .
+- - Elizabeth - - le dijo - - , iba a buscarte .
+Ven conmigo .
+Elizabeth le siguió y su curiosidad por saber lo que tendría que comunicarle aumentó pensando que a lo mejor estaba relacionado con lo del día anterior .
+Repentinamente se le ocurrió que la carta podía ser de lady Catherine , y previó con desaliento de lo que se trataba .
+Fue con su padre hasta la chimenea y ambos se sentaron .
+Entonces el señor Bennet dijo :
+- - He recibido una carta esta mañana que me ha dejado patidifuso .
+Como se refiere a ti principalmente , debes conocer su contenido .
+No he sabido hasta ahora que tenía dos hijas a punto de casarse .
+Permíteme que te felicite por una conquista así .
+Elizabeth se quedó demudada creyendo que la carta en vez de ser de la tía era del sobrino ; y titubeaba entre alegrarse de que Darcy se explicase por fin , y ofenderse de que no le hubiese dirigido a ella la carta , cuando su padre continuó :
+- - Parece que lo adivinas .
+Las muchachas tenéis una gran intuición para estos asuntos .
+Pero creo poder desafiar tu sagacidad retándote a que descubras el nombre de tu admirador .
+La carta es de Collins .
+- - ¡ De Collins !
+¿ Y qué tiene él que decir ?
+- - Como era de esperar , algo muy oportuno .
+Comienza con la enhorabuena por la próxima boda de mi hija mayor , de la cual parece haber sido informado por alguno de los bondadosos y parlanchines Lucas .
+No te aburriré leyéndote lo que dice sobre ese punto .
+Lo referente a ti es lo siguiente :
+« Después de haberle felicitado a usted de parte de la señora Collins y mía por tan fausto acontecimiento , permítame añadir una breve advertencia acerca de otro asunto , del cual hemos tenido noticia por el mismo conducto .
+Se supone que su hija Elizabeth no llevará mucho tiempo el nombre de Bennet en cuanto lo haya dejado su hermana mayor , y que la pareja que le ha tocado en suerte puede razonablemente ser considerada como una de nuestras más ilustres personalidades . »
+- - ¿ Puedes sospechar , Lizzy , lo que esto significa ?
+« Ese joven posee todo lo que se puede ambicionar en este mundo : soberbias propiedades , ilustre familia y un extenso patronato .
+Pero a pesar de todas esas tentaciones , permítame advertir a mi prima Elizabeth y a usted mismo los peligros a que pueden exponerse con una precipitada aceptación de las proposiciones de semejante caballero , que , como es natural , se inclinarán ustedes considerar como ventajosas . »
+- - ¿ No tienes idea de quién es el caballero , Elizabeth ?
+Ahora viene .
+« Los motivos que tengo para avisarle son los siguientes : su tía , lady Catherine de Bourgh , no mira ese matrimonio con buenos ojos . »
+- - Como ves , el caballero en cuestión es el señor Darcy .
+Creo , Elizabeth , que te habrás quedado de una pieza .
+Ni Collins ni los Lucas podían haber escogido entre el círculo de nuestras amistades un nombre que descubriese mejor que lo que propagan es un infundio .
+¡ El señor Darcy , que no mira a una mujer más que para criticarla , y que probablemente no te ha mirado a ti en su vida !
+¡ Es fenomenal !
+Elizabeth trató de bromear con su padre , pero su esfuerzo no llegó más que a una sonrisa muy tímida .
+El humor de su padre no había tomado nunca un derrotero más desagradable para ella .
+- - ¿ No te ha divertido ?
+- - ¡ Claro !
+Sigue leyendo .
+« Cuando anoche mencioné a Su Señoría la posibilidad de ese casamiento , con su habitual condescendencia expresó su parecer sobre el asunto .
+Si fuera cierto , lady Catherine no daría jamás su consentimiento a lo que considera desatinadísima unión por ciertas objeciones a la familia de mi prima .
+Yo creí mi deber comunicar esto cuanto antes a mi prima , para que ella y su noble admirador sepan lo que ocurre y no se apresuren a efectuar un matrimonio que no ha sido debidamente autorizado . »
+Y el señor Collins , además , añadía :
+« Me alegro sinceramente de que el asunto de su hija Lydia se haya solucionado tan bien , y sólo lamento que se extendiese la noticia de que vivían juntos antes de que el casamiento se hubiera celebrado .
+No puedo olvidar lo que debo a mi situación absteniéndome de declarar mi asombro al saber que recibió usted a la joven pareja cuando estuvieron casados .
+Eso fue alentar el vicio ; y si yo hubiese sido el rector de Longbourn , me habría opuesto resueltamente .
+Verdad es que debe usted perdonarlos como cristiano , pero no admitirlos en su presencia ni permitir que sus nombres sean pronunciados delante de usted . »
+- - ¡ Éste es su concepto del perdón cristiano !
+El resto de la carta se refiere únicamente al estado de su querida Charlotte , y a su esperanza de tener un retoño .
+Pero , Elizabeth , parece que no te ha divertido .
+Supongo que no irías a enojarte y a darte por ofendida por esta imbecilidad .
+¿ Para qué vivimos si no es para entretener a nuestros vecinos y reírnos nosotros de ellos a la vez ?
+- - Sí , me he divertido mucho - - exclamó Elizabeth - - .
+¡ Pero es tan extraño !
+- - Pues eso es lo que lo hace más gracioso .
+Si hubiesen pensado en otro hombre , no tendría nada de particular ; pero la absoluta indiferencia de Darcy y la profunda tirria que tú le tienes , es lo que hace el chiste .
+Por mucho que me moleste escribir , no puedo prescindir de la correspondencia de Collins .
+La verdad es que cuando leo una carta suya , me parece superior a Wickham , a pesar de que tengo a mi yerno por el espejo de la desvergüenza y de la hipocresía .
+Y dime , Eliza , ¿ cómo tomó la cosa lady Catherine ?
+¿ Vino para negarte su consentimiento ?
+A esta pregunta Elizabeth contestó con una carcajada , y como su padre se la había dirigido sin la menor sospecha , no le importaba - - que se la repitiera .
+Elizabeth no se había visto nunca en la situación de fingir que sus sentimientos eran lo que no eran en realidad .
+Pero ahora tuvo que reír cuando más bien habría querido llorar .
+Su padre la había herido cruelmente al decirle aquello de la indiferencia de Darcy , y no pudo menos que maravillarse de la falta de intuición de su padre , o temer que en vez de haber visto él demasiado poco , hubiese ella visto demasiado mucho .
+Pocos días después de la visita de lady Catherine , Bingley no sólo no recibió ninguna carta de excusa de su amigo , sino que le llevó a Longbourn en persona .
+Los caballeros llegaron temprano , y antes de que la señora Bennet tuviese tiempo de decirle a Darcy que había venido a visitarles su tía , cosa que Elizabeth temió por un momento , Bingley , que quería estar solo con Jane , propuso que todos salieran de paseo .
+Se acordó así , pero la señora Bennet no tenía costumbre de pasear y Mary no podía perder el tiempo .
+Así es que salieron los cinco restantes .
+Bingley y Jane dejaron en seguida que los otros se adelantaran y ellos se quedaron atrás .
+Elizabeth , Darcy y Catherine iban juntos , pero hablaban muy poco .
+Catherine tenía demasiado miedo a Darcy para poder charlar ; Elizabeth tomaba en su fuero interno una decisión desesperada , y puede que Darcy estuviese haciendo lo mismo .
+Se encaminaron hacia la casa de los Lucas , porque Catherine quería ver a María , y como Elizabeth creyó que esto podía interesarle a ella , cuando Catherine les dejó siguió andando audazmente sola con Darcy .
+Llegó entonces el momento de poner en práctica su decisión , y armándose de valor dijo inmediatamente :
+- - Señor Darcy , soy una criatura muy egoísta que no me preocupo más que de mis propios sentimientos , sin pensar que quizá lastimaría los suyos .
+Pero ya no puedo pasar más tiempo sin darle a usted las gracias por su bondad sin igual para con mi pobre hermana .
+Desde que lo supe he estado ansiando manifestarle mi gratitud .
+Si mi familia lo supiera , ellos también lo habrían hecho .
+- - Siento muchísimo - - replicó Darcy en tono de sorpresa y emoción - - que haya sido usted informada de una cosa que , mal interpretada , podía haberle causado alguna inquietud .
+No creí que la señora Gardiner fuese tan poco reservada .
+- - No culpe a mi tía .
+La indiscreción de Lydia fue lo primero que me descubrió su intervención en el asunto ; y , como es natural , no descansé hasta que supe todos los detalles .
+Déjeme que le agradezca una y mil veces , en nombre de toda mi familia , el generoso interés que le llevó a tomarse tanta molestia y a sufrir tantas mortificaciones para dar con el paradero de los dos .
+- - Si quiere darme las gracias - - repuso Darcy - - , hágalo sólo en su nombre .
+No negaré que el deseo de tranquilizarla se sumó a las otras razones que me impulsaron a hacer lo que hice ; pero su familia no me debe nada .
+Les tengo un gran respeto , pero no pensé más que en usted .
+Elizabeth estaba tan confusa que no podía hablar .
+Después de una corta pausa , su compañero añadió : - - Es usted demasiado generosa para burlarse de mí .
+Si sus sentimientos son aún los mismos que en el pasado abril , dígamelo de una vez .
+Mi cariño y mis deseos no han cambiado , pero con una sola palabra suya no volveré a insistir más .
+Elizabeth , sintiéndose más torpe y más angustiada que nunca ante la situación de Darcy , hizo un esfuerzo para hablar en seguida , aunque no rápidamente , le dio a entender que sus sentimientos habían experimentado un cambio tan absoluto desde la época a la que él se refería , que ahora recibía con placer y gratitud sus proposiciones .
+La dicha que esta contestación proporcionó a Darcy fue la mayor de su existencia , y se expresó con todo el calor y la ternura que pueden suponerse en un hombre locamente enamorado .
+Si Elizabeth hubiese sido capaz de mirarle a los ojos , habría visto cuán bien se reflejaba en ellos la delicia que inundaba su corazón ; pero podía escucharle , y los sentimientos que Darcy le confesaba y que le demostraban la importancia que ella tenía para él , hacían su cariño cada vez más valioso .
+Siguieron paseando sin preocuparse de la dirección que llevaban .
+Tenían demasiado que pensar , que sentir y que decir para fijarse en nada más .
+Elizabeth supo en seguida que debían su acercamiento a los afanes de la tía de Darcy , que le visitó en Londres a su regreso y le contó su viaje a Longbourn , los móviles del mismo y la sustancia de su conversación con la joven , recalcando enfáticamente las expresiones que denotaban , a juicio de Su Señoría , la perversidad y descaro de Elizabeth , segura de que este relato le ayudaría en su empresa de arrancar al sobrino la promesa que ella se había negado a darle .
+Pero por desgracia para Su Señoría , el efecto fue contraproducente .
+- - Gracias a eso concebí esperanzas que antes apenas me habría atrevido a formular .
+Conocía de sobra el carácter de usted para saber que si hubiese estado absoluta e irrevocablemente decidida contra mí , se lo habría dicho a lady Catherine con toda claridad y franqueza .
+Elizabeth se ruborizó y se rió , contestando :
+- - Sí , conocía usted de sobra mi franqueza para creerme capaz de eso .
+Después de haberle rechazado tan odiosamente cara a cara , no podía tener reparos en decirle lo mismo a todos sus parientes .
+- - No me dijo nada que no me mereciese .
+Sus acusaciones estaban mal fundadas , pero mi proceder con usted era acreedor del más severo reproche .
+Aquello fue imperdonable ; me horroriza pensarlo .
+- - No vamos a discutir quién estuvo peor aquella tarde - - dijo Elizabeth - - .
+Bien mirado , los dos tuvimos nuestras culpas .
+Pero me parece que los dos hemos ganado en cortesía desde entonces .
+- - Yo no puedo reconciliarme conmigo mismo con tanta facilidad .
+El recuerdo de lo que dije e hice en aquella ocasión es y será por mucho tiempo muy doloroso para mí .
+No puedo olvidar su frase tan acertada : « Si se hubiese portado usted más caballerosamente . »
+Éstas fueron sus palabras .
+No sabe , no puede imaginarse cuánto me han torturado , aunque confieso que tardé en ser lo bastante razonable para reconocer la verdad que encerraban .
+- - Crea usted que yo estaba lejos de suponer que pudieran causarle tan mala impresión .
+No tenía la menor idea de que le afligirían de ese modo .
+- - No lo dudo .
+Entonces me suponía usted desprovisto de todo sentimiento elevado , estoy seguro .
+Nunca olvidaré tampoco su expresión al decirme que de cualquier modo que me hubiese dirigido a usted , no me habría aceptado .
+- - No repita todas mis palabras de aquel día .
+Hemos de borrar ese recuerdo .
+Le juro que hace tiempo que estoy sinceramente avergonzada de aquello .
+Darcy le habló de su carta :
+- - ¿ Le hizo a usted rectificar su opinión sobre mí ?
+¿ Dio crédito a su contenido ?
+Ella le explicó el efecto que le había producido y cómo habían ido desapareciendo sus anteriores prejuicios .
+- - Ya sabía - - prosiguió Darcy - - que lo que le escribí tenía que apenarla , pero era necesario .
+Supongo que habrá destruido la carta .
+Había una parte , especialmente al empezar , que no querría que volviese usted a leer .
+Me acuerdo de ciertas expresiones que podrían hacer que me odiase .
+- - Quemaremos la carta si cree que es preciso para preservar mi afecto , pero aunque los dos tenemos razones para pensar que mis opiniones no son enteramente inalterables , no cambian tan fácilmente como usted supone .
+- - Cuando redacté aquella carta - - replicó Darcy me creía perfectamente frío y tranquilo ; pero después me convencí de que la había escrito en un estado de tremenda amargura .
+- - Puede que empezase con amargura , pero no terminaba de igual modo .
+La despedida era muy cariñosa .
+Pero no piense más en la carta .
+Los sentimientos de la persona que la escribió y los de la persona que la recibió son ahora tan diferentes , que todas las circunstancias desagradables que a ella se refieran deben ser olvidadas .
+Ha de aprender mi filosofía .
+Del pasado no tiene usted que recordar más que lo placentero .
+- - No puedo creer en esa filosofia suya .
+Sus recuerdos deben de estar tan limpios de todo reproche que la satisfacción que le producen no proviene de la filosofía , sino de algo mejor : de la tranquilidad de conciencia .
+Pero conmigo es distinto : me salen al paso recuerdos penosos que no pueden ni deben ser ahuyentados .
+He sido toda mi vida un egoísta en la práctica , aunque no en los principios .
+De niño me enseñaron a pensar bien , pero no a corregir mi temperamento .
+Me inculcaron buenas normas , pero dejaron que las siguiese cargado de orgullo y de presunción .
+Por desgracia fui hijo único durante varios años , y mis padres , que eran buenos en sí , particularmente mi padre , que era la bondad y el amor personificados , me permitieron , me consintieron y casi me encaminaron hacia el egoísmo y el autoritarismo , hacia la despreocupación por todo lo que no fuese mi propia familia , hacia el desprecio del resto del mundo o , por lo menos , a creer que la inteligencia y los méritos de los demás eran muy inferiores a los míos .
+Así desde los ocho hasta los veintiocho años , y así sería aún si no hubiese sido por usted , amadísima Elizabeth .
+Se lo debo todo .
+Me dio una lección que fue , por cierto , muy dura al principio , pero también muy provechosa .
+Usted me humilló como convenía , usted me enseñó lo insuficientes que eran mis pretensiones para halagar a una mujer que merece todos los halagos .
+- - ¿ Creía usted que le iba a aceptar ?
+- - Claro que sí .
+¿ Qué piensa usted de mi vanidad ?
+Creía que usted esperaba y deseaba mi declaración .
+- - Me porté mal , pero fue sin intención .
+Nunca quise engañarle , y sin embargo muchas veces me equivoco .
+¡ Cómo debió odiarme después de aquella tarde !
+- - ¡ Odiarla !
+Tal vez me quedé resentido al principio ; pero el resentimiento no tardó en transformarse en algo mejor .
+- - Casi no me atrevo a preguntarle qué pensó al encontrarme en Pemberley .
+¿ Le pareció mal que hubiese ido ?
+- - Nada de eso .
+Sólo me quedé sorprendido .
+- - Su sorpresa no sería mayor que la mía al ver que usted me saludaba .
+No creí tener derecho a sus atenciones y confieso que no esperaba recibir más que las merecidas .
+- - Me propuse - - contestó Darcy - - demostrarle , con mi mayor cortesía , que no era tan ruin como para estar dolido de lo pasado , y esperaba conseguir su perdón y atenuar el mal concepto en que me tenía probándole que no había menospreciado sus reproches .
+Me es difícil decirle cuánto tardaron en mezclarse a estos otros deseos , pero creo que fue a la media hora de haberla visto .
+Entonces le explicó lo encantada que había quedado Georgiana al conocerla y lo que lamentó la repentina interrupción de su amistad .
+Esto les llevó , naturalmente , a tratar de la causa de dicha interrupción , y Elizabeth se enteró de que Darcy había decidido irse de Derbyshire en busca de Lydia antes de salir de la fonda , y que su seriedad y aspecto meditabundo no obedecían a más cavilaciones que las inherentes al citado proyecto .
+Volvió Elizabeth a darle las gracias , pero aquel asunto era demasiado agobiante para ambos y no insistieron en él .
+Después de andar varias millas en completo abandono y demasiado ocupados para cuidarse de otra cosa , miraron sus relojes y vieron que era hora de volver a casa .
+- - ¿ Qué habrá sido de Bingley y de Jane ?
+Esta exclamación les llevó a hablar de los asuntos de ambos .
+Darcy estaba contentísimo con su compromiso , que Bingley le había notificado inmediatamente .
+- - ¿ Puedo preguntarle si le sorprendió ?
+- - dijo Elizabeth .
+- - De ningún modo .
+Al marcharme comprendí que la cosa era inminente .
+- - Es decir , que le dio usted su permiso .
+Ya lo sospechaba .
+Y aunque él protestó de semejantes términos , ella encontró que eran muy adecuados .
+- - La tarde anterior a mi viaje a Londres - - dijo Darcy - - le hice una confesión que debí haberle hecho desde mucho antes .
+Le dije todo lo que había ocurrido para convertir mi intromisión en absurda e impertinente .
+Se quedó boquiabierto .
+Nunca había sospechado nada .
+Le dije además que me había engañado al suponer que Jane no le amaba , y cuando me di cuenta de que Bingley la seguía queriendo , ya no dudé de que serían felices .
+Elizabeth no pudo menos que sonreír al ver cuán fácilmente manejaba a su amigo .
+- - Cuando le dijo que mi hermana le amaba , ¿ fue porque usted lo había observado o porque yo se lo había confesado la pasada primavera ?
+- - Por lo primero .
+La observé detenidamente durante las dos visitas que le hice últimamente , y me quedé convencido de su cariño por Bingley .
+- - Y su convencimiento le dejó a él también convencido , ¿ verdad ?
+- - Así es .
+Bingley es el hombre más modesto y menos presumido del mundo .
+Su apocamiento le impidió fiarse de su propio juicio en un caso de tanta importancia ; . pero su sumisión al mío lo arregló todo .
+Tuve que declararle una cosa que por un tiempo y con toda razón le tuvo muy disgustado .
+No pude ocultarle que su hermana había estado tres meses en Londres el pasado invierno , que yo lo sabía y que no se lo dije a propósito .
+Se enfadó mucho .
+Pero estoy seguro de que se le pasó al convencerse de que su hermana le amaba todavía .
+Ahora me ha perdonado ya de todo corazón .
+Elizabeth habría querido añadir que Bingley era el más estupendo de los amigos por la facilidad con que se le podía traer y llevar , y que era realmente impagable .
+Pero su contuvo .
+Recordó que Darcy tenía todavía que aprender a reírse de estas cosas , y que era demasiado pronto para empezar .
+Haciendo cábalas sobre la felicidad de Bingley que , desde luego , sólo podía ser inferior a la de ellos dos , Darcy siguió hablando hasta que llegaron a la casa .
+En el vestíbulo se despidieron .
+Elizabeth , querida , ¿ por dónde has estado paseando ?
+Ésta es la pregunta que Jane le dirigió a Elizabeth en cuanto estuvieron en su cuarto , y la que le hicieron todos los demás al sentarse a la mesa .
+Elizabeth respondió que habían estado vagando hasta donde acababa el camino que ella conocía .
+Al decir esto se sonrojó , pero ni esto ni nada despertó la menor sospecha sobre la verdad .
+La velada pasó tranquilamente sin que ocurriese nada extraordinario .
+Los novios oficiales charlaron y rieron , y los no oficiales estuvieron callados .
+La felicidad de Darcy nunca se desbordaba en regocijo ; Elizabeth , agitada y confusa , sabía que era feliz más que sentirlo , pues además de su aturdimiento inmediato la inquietaban otras cosas .
+Preveía la que se armaría en la familia cuando supiesen lo que había ocurrido .
+Le constaba que Darcy no gustaba a ninguno de los de su casa más que a Jane , e incluso temía que ni su fortuna ni su posición fuesen bastante para contentarles .
+Por la noche abrió su corazón a Jane , y aunque Jane no era de natural desconfiada , no pudo creer lo que su hermana le decía :
+- - ¡ Estás bromeando , Eliza !
+¡ Eso no puede ser !
+¡ Tú , comprometida con Darcy !
+No , no ; no me engañarás .
+Ya sé que es imposible .
+- - ¡ Pues sí que empieza mal el asunto !
+Sólo en ti confiaba , pero si tú no me crees , menos me van a creer los demás .
+Te estoy diciendo la pura verdad .
+Darcy todavía me quiere y nos hemos comprometido .
+Jane la miró dudando :
+- - Elizabeth , no es posible .
+¡ Pero si sé que no le puedes ni ver !
+- - No sabes nada de nada .
+Hemos de olvidar todo eso .
+Tal vez no siempre le haya querido como ahora ; pero en estos casos una buena memoria es imperdonable .
+Ésta es la última vez que yo lo recuerdo .
+Jane contemplaba a su hermana con asombro .
+Elizabeth volvió a afirmarle con la mayor seriedad que lo que decía era cierto .
+- - ¡ Cielo Santo !
+¿ Es posible ?
+¿ De veras ?
+Pero ahora ya te creo - - exclamó Jane - - .
+¡ Querida Elizabeth !
+Te felicitaría , te felicito , pero … , ¿ estás segura , y perdona la pregunta , completamente segura de que serás dichosa con él ?
+- - Sin duda alguna .
+Ya hemos convenido que seremos la pareja más venturosa de la tierra .
+¿ Estás contenta , Jane ?
+¿ Te gustará tener a Darcy por hermano ?
+- - Mucho , muchísimo , es lo que más placer puede darnos a Bingley y a mí .
+Y tú , ¿ le quieres realmente bastante ?
+¡ Oh , Elizabeth !
+Haz cualquier cosa menos casarte sin amor .
+¿ Estás absolutamente segura de que sientes lo que debe sentirse ?
+- - ¡ Oh , sí !
+Y te convencerás de que siento más de lo que debo cuando te lo haya contado todo .
+- - ¿ Qué quieres decir ?
+- - Pues que he de confesarte que le quiero más que tú a Bingley .
+Temo que te disgustes .
+- - Hermana , querida , no estás hablando en serio .
+Dime una cosa que necesito saber al momento : ¿ desde cuándo le quieres ?
+- - Ese amor me ha ido viniendo tan gradualmente que apenas sé cuándo empezó ; pero creo que data de la primera vez que vi sus hermosas posesiones de Pemberley .
+Jane volvió a pedirle formalidad y Elizabeth habló entonces solemnemente afirmando que adoraba a Darcy .
+Jane quedó convencida y se dio enteramente por satisfecha .
+- - Ahora sí soy feliz del todo - - dijo - - , porque tú vas a serlo tanto como yo .
+Siempre he sentido gran estimación por Darcy .
+Aunque no fuera más que por su amor por ti , ya le tendría que querer ; pero ahora que además de ser el amigo de Bingley será tu marido , sólo a Bingley y a ti querré más que a él .
+¡ Pero qué callada y reservada has estado conmigo !
+¿ Cómo no me hablaste de lo que pasó en Pemberley y en Lambton ?
+Lo tuve que saber todo por otra persona y no por ti .
+Elizabeth le expuso los motivos de su secreto .
+No había querido nombrarle a Bingley , y la indecisión de sus propios sentimientos le hizo evitar también el nombre de su amigo .
+Pero ahora no quiso ocultarle la intervención de Darcy en el asunto de Lydia .
+Todo quedó aclarado y las dos hermanas se pasaron hablando la mitad de la noche .
+- - ¡ Ay , ojalá ese antipático señor Darcy no . venga otra vez con nuestro querido Bingley !
+- - suspiró la señora Bennet al asomarse a la ventana al día siguiente - - .
+¿ Por qué será tan pesado y vendrá aquí continuamente ?
+Ya podría irse a cazar o a hacer cualquier cosa en lugar de venir a importunarnos .
+¿ Cómo podríamos quitárnoslo de encima ?
+Elizabeth , tendrás que volver a salir de paseo con él para que no estorbe a Bingley .
+Elizabeth por poco suelta una carcajada al escuchar aquella proposición tan interesante , a pesar de que le dolía que su madre le estuviese siempre insultando .
+En cuanto entraron los dos caballeros , Bingley miró a Elizabeth expresivamente y le estrechó la mano con tal ardor que la joven comprendió que ya lo sabía todo .
+Al poco rato Bingley dijo :
+Señor Bennet , ¿ no tiene usted por ahí otros caminos en los que Elizabeth pueda hoy volver a perderse ?
+- - Recomiendo al señor Darcy , a Lizzy y a Kitty - - dijo la señora Bennet - - que vayan esta mañana a la montaña de Oagham .
+Es un paseo largo y precioso y el señor Darcy nunca ha visto ese panorama .
+- - Esto puede estar bien para los otros dos - - explicó Bingley - - , pero me parece que Catherine se cansaría .
+¿ Verdad ?
+La muchacha confesó que preferiría quedarse en casa ; Darcy manifestó gran curiosidad por disfrutar de la vista de aquella montaña , y Elizabeth accedió a acompañarle .
+Cuando subió para arreglarse , la señora Bennet la siguió para decirle :
+- - Lizzy , siento mucho que te veas obligada a andar con una persona tan antipática ; pero espero que lo hagas por Jane .
+Además , sólo tienes que hablarle de vez en cuando .
+No te molestes mucho .
+Durante el paseo decidieron que aquella misma tarde pedirían el consentimiento del padre .
+Elizabeth se reservó el notificárselo a la madre .
+No podía imaginarse cómo lo tomaría ; a veces dudaba de si toda la riqueza y la alcurnia de Darcy serían suficientes para contrarrestar el odio que le profesaba ; pero tanto si se oponía violentamente al matrimonio , como si lo aprobaba también con violencia , lo que no tenía duda era que sus arrebatos no serían ninguna muestra de buen sentido , y por ese motivo no podría soportar que Darcy presenciase ni los primeros raptos de júbilo ni las primeras manifestaciones de su desaprobación .
+Por la tarde , poco después de haberse retirado el señor Bennet a su biblioteca , Elizabeth vio que Darcy se levantaba también y le seguía .
+El corazón se le puso a latir fuertemente .
+No temía que su padre se opusiera , pero le afligiría mucho y el hecho de que fuese ella , su hija favorita , la que le daba semejante disgusto y la que iba a inspirarle tantos cuidados y pesadumbres con su desafortunada elección , tenía a Elizabeth muy entristecida .
+Estuvo muy abatida hasta que Darcy volvió a entrar y hasta que , al mirarle , le dio ánimos su sonrisa .
+A los pocos minutos Darcy se acercó a la mesa junto a la cual estaba sentada Elizabeth con Catherine , y haciendo como que miraba su labor , le dijo al oído :
+- - Vaya a ver a su padre : la necesita en la biblioteca .
+Elizabeth salió disparada .
+Su padre se paseaba por la estancia y parecía muy serio e inquieto .
+- - Elizabeth - - le dijo - - , ¿ qué vas a hacer ?
+¿ Estás en tu sano juicio al aceptar a ese hombre ?
+¿ No habíamos quedado en que le odiabas ?
+¡ Cuánto sintió Elizabeth que su primer concepto de Darcy hubiera sido tan injusto y sus expresiones tan inmoderadas !
+Así se habría ahorrado ciertas explicaciones y confesiones que le daban muchísima vergüenza , pero que no había más remedio que hacer .
+Bastante confundida , Elizabeth aseguró a su padre que amaba a Darcy profundamente .
+- - En otras palabras , que estás decidida a casarte con él .
+Es rico , eso sí ; podrás tener mejores trajes y mejores coches que Jane .
+Pero ¿ te hará feliz todo eso ?
+- - ¿ Tu única objeción es que crees que no le amo ?
+- - Ni más ni menos .
+Todos sabemos que es un hombre orgulloso y desagradable ; pero esto no tiene nada que ver si a ti te gusta .
+- - Pues sí , me gusta - - replicó Elizabeth con lágrimas en los ojos - - ; le amo .
+Además no tiene ningún orgullo .
+Es lo más amable del mundo .
+Tú no le conoces .
+Por eso te suplico que no me hagas daño hablándome de él de esa forma .
+- - Elizabeth - - añadió su padre - - , le he dado mi consentimiento .
+Es uno de esos hombres , además , a quienes nunca te atreverías a negarles nada de lo que tuviesen la condescendencia de pedirte .
+Si estás decidida a casarte con él , te doy a ti también mi consentimiento .
+Pero déjame advertirte que lo pienses mejor .
+Conozco tu carácter , Lizzy .
+Sé que nunca podrás ser feliz ni prudente si no aprecias verdaderamente a tu marido , si no le consideras como a un superior .
+La viveza de tu talento te pondría en el más grave de los peligros si hicieras un matrimonio desigual .
+Difícilmente podrías salvarte del descrédito y la catástrofe .
+Hija mía , no me des el disgusto de verte incapaz de respetar al compañero de tu vida .
+No sabes lo que es eso .
+Elizabeth , más conmovida aun que su padre , le respondió con vehemencia y solemnidad ; y al fin logró vencer la incredulidad de su padre reiterándole la sinceridad de su amor por Darcy , exponiéndole el cambio gradual que se había producido en sus sentimientos por él , afirmándole que el afecto de él no era cosa de un día , sino que había resistido la prueba de muchos meses , y enumerando enérgicamente todas sus buenas cualidades .
+Hasta el punto que el señor Bennet aprobó ya sin reservas la boda .
+- - Bueno , querida - - le dijo cuando ella terminó de hablar - - , no tengo más que decirte .
+Siendo así , es digno de ti .
+Lizzy mía , no te habría entregado a otro que valiese menos .
+Para completar la favorable impresión de su padre , Elizabeth le relató lo que Darcy había hecho espontáneamente por Lydia .
+- - ¡ Ésta es de veras una tarde de asombro !
+¿ De modo que Darcy lo hizo todo : llevó a efecto el casamiento , dio el dinero , pagó las deudas del pollo y le obtuvo el destino ?
+Mejor : así me libraré de un mar de confusiones y de cuentas .
+Si lo hubiese hecho tu tío , habría tenido que pagarle ; pero esos jóvenes y apasionados enamorados cargan con todo .
+Mañana le ofreceré pagarle ; él protestará y hará una escena invocando su amor por ti , y asunto concluido .
+Entonces recordó el señor Bennet lo mal que lo había pasado Elizabeth mientras él le leía la carta de Collins , y después de bromear con ella un rato , la dejó que se fuera y le dijo cuando salía de la habitación :
+- - Si viene algún muchacho por Mary o Catherine , envíamelo , que estoy completamente desocupado .
+Elizabeth sintió que le habían quitado un enorme peso de encima , y después de media hora de tranquila reflexión en su aposento , se halló en disposición de reunirse con los demás , bastante sosegada .
+Las cosas estaban demasiado recientes para poderse abandonar a la alegría , pero la tarde pasó en medio de la mayor serenidad .
+Nada tenía que temer , y el bienestar de la soltura y de la familiaridad vendrían a su debido tiempo .
+Cuando su madre se retiró a su cuarto por la noche , Elizabeth entró con ella y le hizo la importante comunicación .
+El efecto fue extraordinario , porque al principio la señora Bennet se quedó absolutamente inmóvil , incapaz de articular palabra ; y hasta al cabo de muchos minutos no pudo comprender lo que había oído , a pesar de que comúnmente no era muy reacia a creer todo lo que significase alguna ventaja para su familia o noviazgo para alguna de sus hijas .
+Por fin empezó a recobrarse y a agitarse .
+Se levantaba y se volvía a sentar .
+Se maravillaba y se congratulaba :
+- - ¡ Cielo santo !
+¡ Que Dios me bendiga !
+¿ Qué dices querida hija ?
+¿ El señor Darcy ?
+¡ Quién lo iba a decir !
+¡ Oh , Eliza de mi alma !
+¡ Qué rica y qué importante vas a ser !
+¡ Qué dineral , qué joyas , qué coches vas a tener !
+Lo de Jane no es nada en comparación , lo que se dice nada .
+¡ Qué contenta estoy , qué feliz !
+¡ Qué hombre tan encantador , tan guapo , tan bien plantado !
+¡ Lizzy , vida mía , perdóname que antes me fuese tan antipático !
+Espero que él me perdone también .
+¡ Elizabeth de mi corazón !
+¡ Una casa en la capital !
+¡ Todo lo apetecible !
+¡ Tres hijas casadas !
+¡ Diez mil libras al año !
+¡ Madre mía !
+¿ Qué va a ser de mí ?
+¡ Voy a enloquecer !
+Esto bastaba para demostrar que su aprobación era indudable .
+Elizabeth , encantada de que aquellas efusiones no hubiesen sido oídas más que por ella , se fue en seguida .
+Pero no hacía tres minutos que estaba en su cuarto , cuando entró su madre .
+- - ¡ Hija de mi corazón !
+- - exclamó .
+No puedo pensar en otra cosa .
+¡ Diez mil libras anuales y puede que más !
+¡ Vale tanto como un lord !
+Y licencia especial , porque debéis tener que casaros con licencia especial .
+Prenda mía , dime qué plato le gusta más a Darcy para que pueda preparárselo para mañana .
+Mal presagio era esto de lo que iba a ser la conducta de la señora Bennet con el caballero en cuestión , y Elizabeth comprendió que a pesar de poseer el ardiente amor de Darcy y el consentimiento de toda su familia , todavía le faltaba algo .
+Pero la mañana siguiente transcurrió mejor de lo que había creído , porque , felizmente , su futuro yerno le infundía a la señora Bennet tal pavor , que no se atrevía a hablarle más que cuando podía dedicarle alguna atención o asentir a lo que él decía .
+Elizabeth tuvo la satisfacción de ver que su padre se esforzaba en intimar con él , y le aseguró , para colmo , que cada día le gustaba más .
+Elizabeth no tardó en recobrar su alegría , y quiso que Darcy le contara cómo se había enamorado de ella :
+- - ¿ Cómo empezó todo ?
+- - le dijo - - .
+Comprendo que una vez en el camino siguieras adelante , pero ¿ cuál fue el primer momento en el que te gusté ?
+- - No puedo concretar la hora , ni el sitio , ni la mirada , ni las palabras que pusieron los cimientos de mi amor .
+Hace bastante tiempo .
+Estaba ya medio enamorado de ti antes de saber que te quería .
+- - Pues mi belleza bien poco te conmovió .
+Y en lo que se refiere a mis modales contigo , lindaban con la grosería .
+Nunca te hablaba más que para molestarte .
+Sé franco :
+¿ me admiraste por mi impertinencia ?
+- - Por tu vigor y por tu inteligencia .
+- - Puedes llamarlo impertinencia , pues era poco menos que eso .
+Lo cierto es que estabas harto de cortesías , de deferencias , de atenciones .
+Te fastidiaban las mujeres que hablaban sólo para atraerte .
+Yo te irrité y te interesé porque no me parecía a ellas .
+Por eso , si no hubieses sido en realidad tan afable , me habrías odiado ; pero a pesar del trabajo que te tomabas en disimular , tus sentimientos eran nobles y justos , y desde el fondo de tu corazón despreciabas por completo a las personas que tan asiduamente te cortejaban .
+Mira cómo te he ahorrado la molestia de explicármelo .
+Y , la verdad , al fin y al cabo , empiezo a creer que es perfectamente razonable .
+Estoy segura de que ahora no me encuentras ningún mérito , pero nadie repara en eso cuando se enamora .
+- - ¿ No había ningún mérito en tu cariñosa conducta con Jane cuando cayó enferma en Netherfield ?
+- - ¡ Mi querida Jane !
+Cualquiera habría hecho lo mismo por ella .
+Pero interprétalo como virtud , si quieres .
+Mis buenas cualidades te pertenecen ahora , y puedes exagerarlas cuanto se te antoje .
+En cambio a mí me corresponde el encontrar ocasiones de contrariarte y de discutir contigo tan a menudo como pueda .
+Así es que voy a empezar ahora mismo .
+¿ Por qué tardaste tanto en volverme a hablar de tu cariño ?
+¿ Por qué estabas tan tímido cuando viniste la primera vez y luego cuando comiste con nosotros ?
+¿ Por qué , especialmente , mientras estabas en casa , te comportabas como si yo no te importase nada ?
+- - Porque te veía seria y silenciosa y no me animabas .
+- - Estaba muy violenta .
+- - Y yo también .
+- - Podías haberme hablado más cuando venías a comer .
+- - Si hubiese estado menos conmovido , lo habría hecho .
+- - ¡ Qué lástima que siempre tengas una contestación razonable , y que yo sea también tan razonable que la admita !
+Pero si tú hubieses tenido que decidirte , todavía estaríamos esperando .
+¿ Cuándo me habrías dicho algo , si no soy yo la que empieza ?
+Mi decisión de darte las gracias por lo que hiciste por Lydia surtió buen efecto ; demasiado :
+estoy asustada ; porque ¿ cómo queda la moral si nuestra felicidad brotó de la infracción de una promesa ?
+Yo no debí haber hablado de aquello , no volveré a hacerlo .
+- - No te atormentes .
+La moral quedará a salvo por completo .
+El incalificable proceder de lady Catherine para separarnos fue lo que disipó todas mis dudas .
+No debo mi dicha actual a tu vehemente deseo de expresarme tu gratitud .
+No necesitaba que tú me dijeras nada .
+La narración de mi tía me había dado esperanzas y estaba decidido a saberlo todo de una vez .
+- - Lady Catherine nos ha sido , pues , infinitamente útil , cosa que debería extasiarla a ella que tanto le gusta ser útil a todo el mundo .
+Pero dime , ¿ por qué volviste a Netherfield ?
+¿ Fue sólo para venir a Longbourn a azorarte , o pensaste en obtener un resultado más serio ?
+- - Mi verdadero propósito era verte y comprobar si podía abrigar aún esperanzas de que me amases .
+Lo que confesaba o me confesaba a mí mismo era ver si tu hermana quería todavía a Bingley , y , de ser así , reiterarle la confesión que ya otra vez le había hecho .
+- - ¿ Tendrás valor de anunciarle a lady Catherine lo que le espera ?
+- - Puede que más bien me falte tiempo que valor .
+Vamos a ello ahora mismo .
+Si me das un pliego de papel , lo hago inmediatamente .
+- - Y si yo no tuviese que escribir otra carta , podría sentarme a tu lado y admirar la uniformidad de tu letra , como hacía cierta señorita en otra ocasión .
+Pero yo tengo una tía a la que no quiero dejar olvidada por más tiempo .
+Por no querer confesar que habían exagerado su intimidad con Darcy , Elizabeth no había contestado aún a la larga carta de la señora Gardiner .
+Pero ahora , al poder anunciarles lo que tan bien recibido sería , casi se avergonzaba de que sus tíos se hubieran perdido tres días de disfrutar de aquella noticia .
+Su carta fue como sigue :
+« Querida tía : te habría dado antes , como era mi deber , las gracias por tu extensa , amable y satisfactoria descripción del hecho que tú sabes ; pero sabrás que estaba demasiado afligida para hacerlo .
+Tus suposiciones iban más allá de la realidad .
+Pero ahora ya puedes suponer lo que te plazca , puedes dar rienda suelta a tu fantasía , puedes permitir a tu imaginación que vuele libremente , y no errarás más que si te figuras que ya estoy casada .
+Tienes que escribirme pronto y alabar a Darcy mucho más de lo que le alababas en tu última carta .
+Doy gracias a Dios una y mil veces por no haber ido a los Lagos .
+¡ Qué necedad la mía al desearlo !
+Tu idea de las jacas es magnífica ; todos los días recorreremos la finca .
+Soy la criatura más dichosa del mundo .
+Tal vez otros lo hayan dicho antes , pero nadie con tanta justicia .
+Soy todavía más feliz que Jane .
+Ella sólo sonríe .
+Yo me río del todo .
+Darcy te envía todo el cariño de que pueda privarme .
+Vendréis todos a Pemberley para las Navidades . »
+La misiva de Darcy a lady Catherine fue diferente .
+Y todavía más diferente fue la que el señor Bennet le mandó al señor Collins en contestación a su última :
+« Querido señor : tengo que molestarle una vez más con la cuestión de las enhorabuenas : Elizabeth será pronto la esposa del señor Darcy .
+Consuele a lady Catherine lo mejor que pueda ; pero yo que usted me quedaría con el sobrino .
+Tiene más que ofrecer .
+Le saludo atentamente . »
+Los parabienes de la señorita Bingley a su hermano con ocasión de su próxima boda fueron muy cariñosos , pero no sinceros .
+Escribió también a Jane para expresarle su alegría y repetirle sus antiguas manifestaciones de afecto .
+Jane no se engañó , pero se sintió conmovida , y aunque no le inspiraba ninguna confianza , no pudo menos que remitirle una contestación mucho más amable de lo que pensaba que merecía .
+La alegría que le causó a la señorita Darcy la noticia fue tan verdadera como la de su hermano al comunicársela .
+Mandó una carta de cuatro páginas que todavía le pareció insuficiente para expresar toda su satisfacción y su vivo deseo de obtener el cariño de su hermana .
+Antes de que llegara ninguna respuesta de Collins ni felicitación de su esposa a Elizabeth , la familia de Longbourn se enteró de que los Collins iban a venir a casa de los Lucas .
+Pronto se supo la razón de tan repentino traslado .
+Lady Catherine se había puesto tan furiosa al recibir la carta de su sobrino , que Charlotte , que de veras se alegraba de la boda , quiso marcharse hasta que la tempestad amainase .
+La llegada de su amiga en aquellos momentos fue un gran placer para Elizabeth ; aunque durante sus encuentros este placer se le venía abajo al ver a Darcy expuesto a la ampulosa cortesía de Collins .
+Pero Darcy lo soportó todo con admirable serenidad .
+Incluso atendió a sir William Lucas cuando fue a cumplimentarle por llevarse la más brillante joya del condado y le expresó sus esperanzas de que se encontrasen todos en St .
+James .
+Darcy se encogió de hombros , pero cuando ya sir William no podía verle .
+La vulgaridad de la señora Philips fue otra y quizá la mayor de las contribuciones impuestas a su paciencia , pues aunque dicha señora , lo mismo que su hermana , le tenía demasiado respeto para hablarle con la familiaridad a que se prestaba el buen humor de Bingley , no podía abrir la boca sin decir una vulgaridad .
+Ni siquiera aquel respeto que la reportaba un poco consiguió darle alguna elegancia .
+Elizabeth hacía todo lo que podía para protegerle de todos y siempre procuraba tenerle junto a ella o junto a las personas de su familia cuya conversación no le mortificaba .
+Las molestias que acarreó todo esto quitaron al noviazgo buena parte de sus placeres , pero añadieron mayores esperanzas al futuro .
+Elizabeth pensaba con delicia en el porvenir , cuando estuvieran alejados de aquella sociedad tan ingrata para ambos y disfrutando de la comodidad y la elegancia de su tertulia familiar de Pemberley .
+El día en que la señora Bennet se separó de sus dos mejores hijas , fue de gran bienaventuranza para todos sus sentimientos maternales .
+Puede suponerse con qué delicioso orgullo visitó después a la señora Bingley y habló de la señora Darcy .
+Querría poder decir , en atención a su familia , que el cumplimiento de sus más vivos anhelos al ver colocadas a tantas de sus hijas , surtió el feliz efecto de convertirla en una mujer sensata , amable y juiciosa para toda su vida ; pero quizá fue una suerte para su marido ( que no habría podido gozar de la dicha del hogar en forma tan desusada ) que siguiese ocasionalmente nerviosa e invariablemente mentecata .
+El señor Bennet echó mucho de menos a su Elizabeth ; su afecto por ella le sacó de casa con una frecuencia que no habría logrado ninguna otra cosa .
+Le deleitaba ir a Pemberley , especialmente cuando menos le esperaban .
+Bingley y Jane sólo estuvieron un año en Netherfield .
+La proximidad de su madre y de los parientes de Meryton no era deseable ni aun contando con el fácil carácter de Bingley y con el cariñoso corazón de Jane .
+Entonces se realizó el sueño dorado de las hermanas de Bingley ; éste compró una posesión en un condado cercano a Derbyshire , y Jane y Elizabeth , para colmo de su felicidad , no estuvieron más que a treinta millas de distancia .
+Catherine , sólo por su interés material , se pasaba la mayor parte del tiempo con sus dos hermanas mayores ; y frecuentando una sociedad tan superior a la que siempre había conocido , progresó notablemente .
+Su temperamento no era tan indomable como el de Lydia , y lejos del influjo de ésta , llegó , gracias a una atención y dirección conveniente , a ser menos irritable , menos ignorante y menos insípida .
+Como era natural , la apartaron cuidadosamente de las anteriores desventajas de la compañía de Lydia , y aunque la señora Wickham la invitó muchas veces a ir a su casa , con la promesa de bailes y galanes , su padre nunca consintió que fuese .
+Mary fue la única que se quedó en la casa y se vio obligada a no despegarse de las faldas de la señora Bennet , que no sabía estar sola .
+Con tal motivo tuvo que mezclarse más con el mundo , pero pudo todavía moralizar acerca de todas las visitas de las mañanas , y como ahora no la mortificaban las comparaciones entre su belleza y la de sus hermanas , su padre sospechó que había aceptado el cambio sin disgusto .
+En cuanto a Wickham y Lydia , las bodas de sus hermanas les dejaron tal como estaban .
+Él aceptaba filosóficamente la convicción de que Elizabeth sabría ahora todas sus falsedades y toda su ingratitud que antes había ignorado ; pero , no obstante , alimentaba aún la esperanza de que Darcy influiría para labrar su suerte .
+La carta de felicitación por su matrimonio que Elizabeth recibió de Lydia daba a entender que tal esperanza era acariciada , si no por él mismo , por lo menos por su mujer .
+Decía textualmente así :
+« Mi querida Lizzy : Te deseo la mayor felicidad .
+Si quieres al señor Darcy la mitad de lo que yo quiero a mi adorado Wickham , serás muy dichosa .
+Es un gran consuelo pensar que eres tan rica ; y cuando no tengas nada más que hacer , acuérdate de nosotros .
+Estoy segura de que a Wickham le gustaría muchísimo un destino de la corte , y nunca tendremos bastante dinero para vivir allí sin alguna ayuda .
+Me refiero a una plaza de trescientas o cuatrocientas libras anuales aproximadamente ; pero , de todos modos , no le hables a Darcy de eso si no lo crees conveniente . »
+Y como daba la casualidad de que Elizabeth lo creía muy inconveniente , en su contestación trató de poner fin a todo ruego y sueño de esa índole .
+Pero con frecuencia le mandaba todas las ayudas que le permitía su práctica de lo que ella llamaba economía en sus gastos privados .
+Siempre se vio que los ingresos administrados por personas tan manirrotas como ellos dos y tan descuidados por el porvenir , habían de ser insuficientes para mantenerse .
+Cada vez que se mudaban , o Jane o ella recibían alguna súplica de auxilio para pagar sus cuentas .
+Su vida , incluso después de que la paz les confinó a un hogar , era extremadamente agitada .
+Siempre andaban cambiándose de un lado para otro en busca de una casa más barata y siempre gastando más de lo que podían .
+El afecto de Wickham por Lydia no tardó en convertirse en indiferencia ; el de Lydia duró un poco más , y a pesar de su juventud y de su aire , conservó todos los derechos a la reputación que su matrimonio le había dado .
+Aunque Darcy nunca recibió a Wickham en Pemberley , le ayudó a progresar en su carrera por consideración a Elizabeth .
+Lydia les hizo alguna que otra visita cuando su marido iba a divertirse a Londres o iba a tomar baños .
+A menudo pasaban temporadas con los Bingley , hasta tan punto que lograron acabar con el buen humor de Bingley y llegó a insinuarles que se largasen .
+La señorita Bingley quedó muy resentida con el matrimonio de Darcy , pero en cuanto se creyó con derecho a visitar Pemberley , se le pasó el resentimiento : estuvo más loca que nunca por Georgiana , casi tan atenta con Darcy como en otro tiempo y tan cortés con Elizabeth que le pagó sus atrasos de urbanidad .
+Georgiana se quedó entonces a vivir en Pemberley y se encariñó con su hermana tanto como Darcy había previsto .
+Las dos se querían tiernamente .
+Georgiana tenía el más alto concepto de Elizabeth , aunque al principio se asombrase y casi se asustase al ver lo juguetona que era con su hermano ; veía a aquel hombre que siempre le había inspirado un respeto que casi sobrepasaba al cariño , convertido en objeto de francas bromas .
+Su entendimiento recibió unas luces con las que nunca se había tropezado .
+Ilustrada por Elizabeth , empezó a comprender que una mujer puede tomarse con su marido unas libertades que un hermano nunca puede tolerar a una hermana diez años menor que él .
+Lady Catherine se puso como una fiera con la boda de su sobrino , y como abrió la esclusa a toda su genuina franqueza al contestar a la carta en la que él le informaba de su compromiso , usó un lenguaje tan inmoderado , especialmente al referirse a Elizabeth , que sus relaciones quedaron interrumpidas por algún tiempo .
+Pero , al final , convencido por Elizabeth , Darcy accedió a perdonar la ofensa y buscó la reconciliación .
+Su tía resistió todavía un poquito , pero cedió o a su cariño por él o a su curiosidad por ver cómo se comportaba su esposa , de modo que se dignó visitarles en Pemberley , a pesar de la profanación que habían sufrido sus bosques no sólo por la presencia de semejante dueña , sino también por las visitas de sus tíos de Londres .
+Con los Gardiner estuvieron siempre los Darcy en las más íntima relación .
+Darcy , lo mismo que Elizabeth , les quería de veras ; ambos sentían la más ardiente gratitud por las personas que , al llevar a Elizabeth a Derbyshire , habían sido las causantes de su unión .

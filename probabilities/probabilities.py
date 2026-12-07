@@ -46,7 +46,7 @@ def get_total_counts(n, count_output_dir, output_dir=OUTPUT_DIR):
 
 
 def get_probabilities(n, count_output_dir, output_dir=OUTPUT_DIR):
-    if not isinstance(n, int) or n < 1:
+    if not isinstance(n, int) or n == 0:
             raise ValueError("n must be a positive integer")
     probabilities = get_total_counts(n, count_output_dir, output_dir)
 
@@ -69,4 +69,4 @@ def get_probabilities(n, count_output_dir, output_dir=OUTPUT_DIR):
 
 
 if __name__ == "__main__":
-    get_total_counts(2, r"C:\Users\secoe\Documents\Projects\Stochastic Models\ME-LISA\count\output")
+    get_total_counts(-2, r"C:\Users\santi\NoOneDrive\college\stocastic_modeling\Melisa\count\output")
