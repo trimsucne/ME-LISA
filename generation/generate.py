@@ -50,7 +50,7 @@ def generate(
         filename += ".txt"
 
     file_path = out_path / filename
-    text_to_write = " ".join(word for word in new_base if word != "S")
+    text_to_write = " ".join(word for word in new_base if word != "<S>")
 
     with open(file_path, "w", encoding="utf-8") as file:
         file.write(text_to_write)
@@ -166,13 +166,13 @@ def get_probs(n, probs_output_dir):
 
 def adapt_base(base):
     if base == "":
-        return ["S"]
-    return ["S"] + base.split()
+        return ["<S>"]
+    return ["<S>"] + base.split()
 
 
 if __name__ == "__main__":
     result = generate(
-        {-1: 0.05, 2: 0.1, 3: 0.2, 4: 0.3, 5: 0.3, -2:0.05},
+        {-1: 0.1, 2: 0.1, 3: 0.1, 4: 0.2, 5: 0.4, -2:0.1},
         r"C:\Users\santi\NoOneDrive\college\stocastic_modeling\Melisa\probabilities\output\probs",
         lenght=50,
         top_k=30
