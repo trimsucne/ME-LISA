@@ -76,11 +76,12 @@ generate(
 ## GUI
 
 Run the GUI from the project root with `python run_gui.py`. The training tab
-builds n-gram probability files in the selected output directory; after
-training, the generation tab uses that model. Enter non-negative n-gram
-weights that sum to 1, then generate one word or a requested number of words.
-Generated text stays in the GUI until saved with **Guardar**. Training calls
-the root `main.py` parallel `run_pipeline()` with GUI-specific output
-directories; each selected corpus is processed separately, not merged. The
-GUI calls root `main.py` generation helpers and receives model paths directly
-from the training run.
+lets you add any positive n-gram orders to train. After training, generation
+shows weight controls only for those selected orders. Weights must be
+non-negative and sum to 1. Lower orders up to the highest selected order are
+also trained to support backoff, but are not included in interpolation unless
+selected. Generate one word or a requested number of words; generated text
+stays in the GUI until saved with **Guardar**. Training calls the root
+`main.py` parallel `run_pipeline()` with GUI-specific output directories; each
+selected corpus is processed separately, not merged. Skip-gram remains
+unavailable because its training and probability model are not implemented.

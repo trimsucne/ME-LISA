@@ -15,10 +15,10 @@ class GuiBackendTests(unittest.TestCase):
             first_model.mkdir()
             second_model.mkdir()
             (first_model / "1-gram.json").write_text(
-                json.dumps({"tokens": {"('apple',)": 1.0}}), encoding="utf-8"
+                json.dumps({"tokens": {"apple": 1.0}}), encoding="utf-8"
             )
             (second_model / "1-gram.json").write_text(
-                json.dumps({"tokens": {"('pear',)": 1.0}}), encoding="utf-8"
+                json.dumps({"tokens": {"pear": 1.0}}), encoding="utf-8"
             )
 
             first = get_interpolated_options({1: 1.0}, adapt_base(""), first_model)
@@ -29,7 +29,7 @@ class GuiBackendTests(unittest.TestCase):
             self.assertEqual(get_word(first), "apple")
 
             (first_model / "1-gram.json").write_text(
-                json.dumps({"tokens": {"('grapefruit',)": 1.0}}), encoding="utf-8"
+                json.dumps({"tokens": {"grapefruit": 1.0}}), encoding="utf-8"
             )
             updated = get_interpolated_options(
                 {1: 1.0}, adapt_base(""), first_model
@@ -52,24 +52,38 @@ class GuiBackendTests(unittest.TestCase):
                     encoding="utf-8",
                 )
             model_dir = root / "trained-model"
+            stale_counts = model_dir / "count" / "old-corpus"
+            stale_counts.mkdir(parents=True)
+            (stale_counts / "1-gram.json").write_text(
+                json.dumps({"tokens": {"stale": 100}, "count": 100}),
+                encoding="utf-8",
+            )
 
-            probs_dir = processFiles(corpora, model_dir, max_ngram=2)
+            probs_dir = processFiles(corpora, model_dir, ngram_orders=(2, 4))
 
-            self.assertTrue((probs_dir / "1-gram.json").is_file())
-            self.assertTrue((probs_dir / "2-gram.json").is_file())
+            for order in range(1, 5):
+                self.assertTrue((probs_dir / f"{order}-gram.json").is_file())
+            self.assertFalse((probs_dir / "5-gram.json").exists())
             for corpus in corpora:
                 self.assertTrue(
                     (model_dir / "tokenization" / corpus.stem / "train.txt").is_file()
                 )
-                self.assertTrue(
-                    (model_dir / "count" / corpus.stem / "2-gram.json").is_file()
-                )
+                for order in range(1, 5):
+                    self.assertTrue(
+                        (model_dir / "count" / corpus.stem / f"{order}-gram.json").is_file()
+                    )
             probabilities = get_interpolated_options(
+                {4: 1.0},
+                adapt_base("this is training"),
+                probs_dir,
+            )
+            self.assertIn("sentence", probabilities)
+            unigram_probabilities = get_interpolated_options(
                 {1: 1.0},
                 adapt_base(""),
                 probs_dir,
             )
-            self.assertIn("this", probabilities)
+            self.assertNotIn("stale", unigram_probabilities)
 
 
 if __name__ == "__main__":

@@ -8,10 +8,18 @@ from pathlib import Path
 
 OUTPUT_DIR = Path(__file__).resolve().parent / "output"
 
-def get_total_counts(n, count_output_dir, output_dir=OUTPUT_DIR):
+def get_total_counts(n, count_output_dir, output_dir=OUTPUT_DIR, corpus_names=None):
     count_output_dir = Path(count_output_dir)
     corpus_dirs = sorted((path for path in count_output_dir.iterdir() if path.is_dir()),
                          key=lambda path: path.name.lower())
+    if corpus_names is not None:
+        requested_names = set(corpus_names)
+        corpus_dirs = [path for path in corpus_dirs if path.name in requested_names]
+        found_names = {path.name for path in corpus_dirs}
+        missing_names = requested_names - found_names
+        if missing_names:
+            missing = ", ".join(sorted(missing_names))
+            raise FileNotFoundError(f"Missing corpus counts for: {missing}")
     if not corpus_dirs:
         raise FileNotFoundError(f"No corpus count directories found in {count_output_dir}")
 
@@ -45,10 +53,15 @@ def get_total_counts(n, count_output_dir, output_dir=OUTPUT_DIR):
     return counts
 
 
-def get_probabilities(n, count_output_dir, output_dir=OUTPUT_DIR):
+def get_probabilities(n, count_output_dir, output_dir=OUTPUT_DIR, corpus_names=None):
     if not isinstance(n, int) or n < 1:
             raise ValueError("n must be a positive integer")
-    probabilities = get_total_counts(n, count_output_dir, output_dir)
+    probabilities = get_total_counts(
+        n,
+        count_output_dir,
+        output_dir,
+        corpus_names,
+    )
 
     if n == 1:
         probabilities["tokens"] = {ngram: obs / probabilities["count"]

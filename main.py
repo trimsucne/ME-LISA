@@ -67,9 +67,24 @@ def run_pipeline(
     token_output_dir=TOKEN_OUTPUT_DIR,
     count_output_dir=COUNT_OUTPUT_DIR,
     probability_output_dir=PROBABILITY_OUTPUT_DIR,
+    ngram_orders=None,
 ):
-    if max_ngram < 1:
-        raise ValueError("max_ngram must be a positive integer")
+    if ngram_orders is None:
+        if not isinstance(max_ngram, int) or isinstance(max_ngram, bool) or max_ngram < 1:
+            raise ValueError("max_ngram must be a positive integer")
+        selected_orders = tuple(range(1, max_ngram + 1))
+    else:
+        selected_orders = tuple(ngram_orders)
+        if not selected_orders:
+            raise ValueError("At least one n-gram order must be selected")
+        if any(
+            not isinstance(order, int) or isinstance(order, bool) or order < 1
+            for order in selected_orders
+        ):
+            raise ValueError("N-gram orders must be positive integers")
+        if len(set(selected_orders)) != len(selected_orders):
+            raise ValueError("N-gram orders must not contain duplicates")
+        max_ngram = max(selected_orders)
 
     if corpus_paths is None:
         corpus_paths = sorted(DEFAULT_INPUT_DIR.glob("*.txt"), 
@@ -117,7 +132,8 @@ def run_pipeline(
                         probabilities_future = executor.submit(get_probabilities,
                                                                ngram_order,
                                                                count_output_dir,
-                                                               probability_output_dir)
+                                                               probability_output_dir,
+                                                               names)
                         pending[probabilities_future] = ("probabilities", None,
                                                          ngram_order)
                 else:
