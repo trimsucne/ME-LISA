@@ -154,6 +154,11 @@ class TrainingTab(ttk.Frame):
             command=self.train,
         )
         self.train_button.pack(side="right")
+        ctk.CTkButton(
+            top,
+            text="Cargar",
+            command=self.load
+        ).pack(side="right", padx=10)
         
         fileUp = ctk.CTkFrame(self)
         fileUp.pack(expand=True, fill="both")
@@ -232,6 +237,32 @@ class TrainingTab(ttk.Frame):
 
         selection.columnconfigure(0, weight=1)
         selection.columnconfigure(1, weight=2)
+    
+    def load(self):
+        trainedDir = Path(tkf.askdirectory(
+            initialdir=DEFAULT_OUT_DIR,
+            mustexist=True,
+            title="Seleccione carpeta de probabilidades"
+        ))
+        
+        if not trainedDir.exists():
+            messagebox.showerror("Directorio invalido", "El directorio seleccionado no existe")
+            return
+        
+        grams = tuple(map(
+            lambda f: int(f.name[:-10]),
+            filter(
+                lambda f: f.name[-10:] == "-gram.json",
+                (f for f in trainedDir.iterdir() if f.is_file())
+        )))
+        
+        eqProbs = 1.0 / len(grams)
+        
+        self.on_model_trained({
+                "probabilities_dir": trainedDir,
+                "weights": {g:eqProbs for g in grams},
+                "model_orders": grams
+        })
     
     def _add_model_choice(self, order, choices, frame, label):
         if order in choices:
