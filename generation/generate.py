@@ -35,10 +35,13 @@ def generate(
         top_k: Sample only among the top k interpolated candidates; None uses all.
     """
     new_base = adapt_base(base)
+    print(f"Starting text generation: {lenght} words (top_k={top_k})")
 
-    for _ in range(lenght):
+    for index in range(lenght):
         options = get_interpolated_options(wts, new_base, probs_output_dir)
-        new_base.append(get_word(options, top_k))
+        word = get_word(options, top_k)
+        new_base.append(word)
+        print(f"Generated {index + 1}/{lenght} words")
 
     out_path = Path(output_dir)
     out_path.mkdir(parents=True, exist_ok=True)

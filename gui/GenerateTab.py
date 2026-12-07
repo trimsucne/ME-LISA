@@ -18,14 +18,17 @@ class Card(ctk.CTkFrame):
         ctk.CTkEntry(self, width=48, corner_radius=10, textvariable=self.num).pack(pady = 5, padx=5)
 
 class GenerateTab(ttk.Frame):
-    def __init__(self, master=None):
+    def __init__(self, master, submit_task):
         super().__init__(master)
+        self.submit_task = submit_task
         self.probs_output_dir = None
         
         top = ctk.CTkFrame(self, fg_color="transparent")
         top.pack(side="top", fill="x", padx=20, pady=10)
         
         ctk.CTkLabel(top, text="Generación", font=('TkDefaultFont', 25, "bold")).pack(side="left")
+        self.status_label = ctk.CTkLabel(top, text="")
+        self.status_label.pack(side="left", padx=12)
         ctk.CTkButton(
             top,
             text="Guardar",
@@ -117,20 +120,22 @@ class GenerateTab(ttk.Frame):
             font=("TkDefaultFont", 15, "bold")
         ).pack(side="left", fill="both", pady=5, padx=10)
         
-        ctk.CTkButton(
+        self.generate_one_button = ctk.CTkButton(
             miniFrame,
             corner_radius=5,
             text="Generar palabra",
             font=("TkDefaultFont", 15, "bold"),
             command=self.generate_one_word,
-        ).pack(side="right", padx = 5)
-        ctk.CTkButton(
+        )
+        self.generate_one_button.pack(side="right", padx=5)
+        self.generate_text_button = ctk.CTkButton(
             miniFrame,
             corner_radius=5,
             text="Generar",
             font=("TkDefaultFont", 15, "bold"),
             command=self.generate_full_text,
-        ).pack(side="right", padx=5)
+        )
+        self.generate_text_button.pack(side="right", padx=5)
         self.num_words = ctk.CTkEntry(miniFrame, corner_radius=5, placeholder_text="# palabras")
         self.num_words.pack(side="right", padx=5)
         ctk.CTkLabel(miniFrame, text="Top-k").pack(side="right", padx=(8, 2))
@@ -206,6 +211,7 @@ class GenerateTab(ttk.Frame):
     def _require_model(self):
         if self.probs_output_dir is None:
             raise ValueError("Entrena un modelo antes de generar texto")
+        return self.probs_output_dir
 
     def _base(self):
         return self.base_text.get("1.0", "end").strip()
@@ -218,15 +224,6 @@ class GenerateTab(ttk.Frame):
         if top_k < 1:
             raise ValueError("Top-k debe ser mayor que cero")
         return top_k
-
-    def _generate_text(self, weights, base, word_count, top_k):
-        return generate_text_with_details(
-            weights,
-            self.probs_output_dir,
-            base,
-            word_count,
-            top_k,
-        )
 
     def _show_probabilities(self, probabilities, generated_word=None):
         for row in self.words.get_children():
@@ -242,7 +239,7 @@ class GenerateTab(ttk.Frame):
 
     def generate_full_text(self):
         try:
-            self._require_model()
+            probabilities_dir = self._require_model()
             weights = self._weights()
             top_k = self._top_k()
             try:
@@ -252,40 +249,70 @@ class GenerateTab(ttk.Frame):
             if word_count < 1:
                 raise ValueError("El número de palabras debe ser mayor que cero")
             base = self._base()
-            text, sample, probabilities, generated_word = self._generate_text(
+        except (FileNotFoundError, OSError, ValueError) as error:
+            messagebox.showerror("Error de generación", str(error), parent=self)
+            return
+        self.submit_task(
+            "Generación",
+            lambda: generate_text_with_details(
                 weights,
+                probabilities_dir,
                 base,
                 word_count,
                 top_k,
-            )
-            self._show_probabilities(probabilities, generated_word)
-            self.random.delete(0, "end")
-            self.random.insert(0, f"{sample:.4f}")
-            self.output_text.delete("1.0", "end")
-            self.output_text.insert("1.0", text)
-        except (FileNotFoundError, OSError, ValueError) as error:
-            messagebox.showerror("Error de generación", str(error), parent=self)
+            ),
+            self._full_text_generated,
+            self._generation_failed,
+        )
 
     def generate_one_word(self):
         try:
-            self._require_model()
+            probabilities_dir = self._require_model()
             weights = self._weights()
             top_k = self._top_k()
             current_text = self.output_text.get("1.0", "end").strip()
             base = current_text or self._base()
-            word, probabilities, sample = generate_next_word(
-                weights,
-                self.probs_output_dir,
-                base,
-                top_k,
-            )
-            self._show_probabilities(probabilities, word)
-            self.random.delete(0, "end")
-            self.random.insert(0, f"{sample:.4f}")
-            self.output_text.delete("1.0", "end")
-            self.output_text.insert("1.0", f"{base} {word}".strip())
         except (FileNotFoundError, OSError, ValueError) as error:
             messagebox.showerror("Error de generación", str(error), parent=self)
+            return
+        self.submit_task(
+            "Generación",
+            lambda: generate_next_word(
+                weights,
+                probabilities_dir,
+                base,
+                top_k,
+            ),
+            lambda result: self._one_word_generated(base, result),
+            self._generation_failed,
+        )
+
+    def set_busy(self, busy, task_name):
+        state = "disabled" if busy else "normal"
+        self.generate_one_button.configure(state=state)
+        self.generate_text_button.configure(state=state)
+        self.status_label.configure(
+            text="Generando..." if busy and task_name == "Generación" else ""
+        )
+
+    def _full_text_generated(self, result):
+        text, sample, probabilities, generated_word = result
+        self._show_probabilities(probabilities, generated_word)
+        self.random.delete(0, "end")
+        self.random.insert(0, f"{sample:.4f}")
+        self.output_text.delete("1.0", "end")
+        self.output_text.insert("1.0", text)
+
+    def _one_word_generated(self, base, result):
+        word, probabilities, sample = result
+        self._show_probabilities(probabilities, word)
+        self.random.delete(0, "end")
+        self.random.insert(0, f"{sample:.4f}")
+        self.output_text.delete("1.0", "end")
+        self.output_text.insert("1.0", f"{base} {word}".strip())
+
+    def _generation_failed(self, error):
+        messagebox.showerror("Error de generación", str(error), parent=self)
 
     def save_text(self):
         text = self.output_text.get("1.0", "end").strip()

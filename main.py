@@ -42,9 +42,11 @@ def get_next_word_probabilities(weights, probs_output_dir, base=""):
 
 def generate_next_word(weights, probs_output_dir, base="", top_k=10):
     """Sample and return one next word plus its interpolated distribution."""
+    print(f"Generating one next word (top_k={top_k})")
     probabilities = get_next_word_probabilities(weights, probs_output_dir, base)
     sampling_distribution = get_sampling_distribution(probabilities, top_k)
     word, sample = get_word_sample(probabilities, top_k)
+    print(f"Generated one word (random draw={sample:.6f})")
     return word, sampling_distribution, sample
 
 
@@ -59,11 +61,12 @@ def generate_text_with_details(
     if not isinstance(word_count, int) or isinstance(word_count, bool) or word_count < 0:
         raise ValueError("word_count must be a non-negative integer")
 
+    print(f"Generating {word_count} words (top_k={top_k})")
     generated = adapt_base(base)
     last_sample = None
     last_distribution = {}
     last_word = None
-    for _ in range(word_count):
+    for word_index in range(word_count):
         base_text = " ".join(word for word in generated if word != "<S>")
         probabilities = get_next_word_probabilities(
             weights,
@@ -73,7 +76,17 @@ def generate_text_with_details(
         last_distribution = get_sampling_distribution(probabilities, top_k)
         last_word, last_sample = get_word_sample(probabilities, top_k)
         generated.append(last_word)
+        print(
+            f"Generated {word_index + 1}/{word_count} "
+            f"(random draw={last_sample:.6f})"
+        )
     text = " ".join(word for word in generated if word != "<S>")
+    if last_word is not None and last_sample is not None:
+        print(
+            f"Generation complete (last random draw={last_sample:.6f})"
+        )
+    else:
+        print("Generation complete: no words requested")
     return text, last_sample, last_distribution, last_word
 
 
@@ -253,8 +266,13 @@ def evaluate_trained_model(training_result):
     model_orders = tuple(training_result["model_orders"])
     corpus_names = training_result["corpus_names"]
     evaluation_output_dir = output_dir / "evaluation"
+    print(
+        "Starting evaluation for corpora: "
+        + ", ".join(corpus_names)
+    )
     models = load_models(probs_dir, model_orders)
 
+    print("Fitting interpolation weights on validation data")
     _, validation_columns = evaluate_corpora(
         token_output_dir,
         models,
@@ -272,7 +290,9 @@ def evaluate_trained_model(training_result):
     else:
         weights = {order: 1.0 / len(model_orders) for order in model_orders}
         weights_source = "uniform"
+    print(f"Fitted weights ({weights_source}): {weights}")
 
+    print("Scoring training split")
     train_rows, _ = evaluate_corpora(
         token_output_dir,
         models,
@@ -281,6 +301,7 @@ def evaluate_trained_model(training_result):
         allow_empty=True,
         corpus_names=corpus_names,
     )
+    print("Scoring validation split")
     validation_rows, validation_columns = evaluate_corpora(
         token_output_dir,
         models,
@@ -290,6 +311,7 @@ def evaluate_trained_model(training_result):
     )
     if validation_columns:
         append_interpolated_metrics(validation_rows, validation_columns, weights)
+    print("Scoring test split")
     test_rows, _ = evaluate_corpora(
         token_output_dir,
         models,
@@ -319,6 +341,7 @@ def evaluate_trained_model(training_result):
         )
         for split, rows in metrics.items()
     }
+    print(f"Evaluation complete. Reports saved to {evaluation_output_dir}")
     result = dict(training_result)
     result.update({
         "probabilities_dir": probs_dir,

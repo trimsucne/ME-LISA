@@ -113,7 +113,9 @@ add/select exact n-gram orders and skip distances. Only selected orders are
 counted and converted to probabilities. Training finishes with a confirmation;
 it does not run evaluation. Skip model `Skip-k` represents a context token with
 `k` intervening tokens. Generation is available immediately with uniform
-weights and requires weights to sum to 1.
+weights and requires weights to sum to 1. Training, evaluation, and generation
+run in a background worker; UI stays responsive and disables conflicting
+actions until each task finishes.
 
 Model probabilities are learned from training split only. Validation split fits
 the interpolation weights when `Evaluar modelo` is pressed; validation data is
@@ -129,4 +131,5 @@ The GUI's `Evaluación` tab shows the result table and per-split perplexity
 charts. Generation's `Top-k` setting restricts sampling to the highest-ranked
 next-word candidates; displayed candidate probabilities are normalized over
 that shortlist, and the sampled word is highlighted. The shown random number
-is the RNG draw used for the last generated word.
+is the RNG draw used for the last generated word. Training, evaluation, and
+generation progress also prints to the console.

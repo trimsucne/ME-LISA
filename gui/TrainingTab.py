@@ -135,9 +135,10 @@ class FileFrame(ctk.CTkFrame):
         
 
 class TrainingTab(ttk.Frame):
-    def __init__(self, master=None, on_model_trained=None):
+    def __init__(self, master, on_model_trained, submit_task):
         super().__init__(master)
         self.on_model_trained = on_model_trained
+        self.submit_task = submit_task
         
         top = tk.Frame(self)
         top.pack(side="top", fill="x", padx=20)
@@ -145,7 +146,14 @@ class TrainingTab(ttk.Frame):
         lbl = ctk.CTkLabel(top, text="Entrenamiento", font=('TkDefaultFont', 25, "bold"))
         lbl.pack(anchor="w", side="left", pady=10)
         
-        ctk.CTkButton(top, text="Entrenar", command=self.train).pack(side="right")
+        self.status_label = ctk.CTkLabel(top, text="")
+        self.status_label.pack(side="right", padx=12)
+        self.train_button = ctk.CTkButton(
+            top,
+            text="Entrenar",
+            command=self.train,
+        )
+        self.train_button.pack(side="right")
         
         fileUp = ctk.CTkFrame(self)
         fileUp.pack(expand=True, fill="both")
@@ -335,24 +343,33 @@ class TrainingTab(ttk.Frame):
 
         saveTo = tkf.askdirectory(title="Guardar Entrenamiento", parent=self,initialdir=DEFAULT_OUT_DIR, mustexist=False)
         if saveTo:
-            try:
-                result = processFiles(
-                    self.filePaths,
-                    Path(saveTo),
-                    model_orders,
-                )
-            except (FileNotFoundError, OSError, ValueError, RuntimeError) as error:
-                messagebox.showerror("Error de entrenamiento", str(error), parent=self)
-                return
-            if self.on_model_trained is not None:
-                self.on_model_trained(result)
-            messagebox.showinfo(
-                "Entrenamiento completado",
-                f"Modelo entrenado.\nModelos disponibles en:\n"
-                f"{result['probabilities_dir']}\n\n"
-                "Para ver métricas, abre Evaluación y pulsa «Evaluar modelo».",
-                parent=self,
+            files = set(self.filePaths)
+            self.submit_task(
+                "Entrenamiento",
+                lambda: processFiles(files, Path(saveTo), model_orders),
+                self._training_completed,
+                self._training_failed,
             )
+
+    def set_busy(self, busy, task_name):
+        self.train_button.configure(state="disabled" if busy else "normal")
+        self.status_label.configure(
+            text="Entrenando..." if busy and task_name == "Entrenamiento" else ""
+        )
+
+    def _training_completed(self, result):
+        if self.on_model_trained is not None:
+            self.on_model_trained(result)
+        messagebox.showinfo(
+            "Entrenamiento completado",
+            f"Modelo entrenado.\nModelos disponibles en:\n"
+            f"{result['probabilities_dir']}\n\n"
+            "Para ver métricas, abre Evaluación y pulsa «Evaluar modelo».",
+            parent=self,
+        )
+
+    def _training_failed(self, error):
+        messagebox.showerror("Error de entrenamiento", str(error), parent=self)
     
     def newFile(self, newFile: FileDragDrop):
         if newFile.path not in self.filePaths:
