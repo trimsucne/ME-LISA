@@ -246,22 +246,48 @@ class TrainingTab(ttk.Frame):
         ))
         
         if not trainedDir.exists():
-            messagebox.showerror("Directorio invalido", "El directorio seleccionado no existe")
+            messagebox.showerror("Directorio invalido", "El directorio seleccionado no existe.")
             return
         
-        grams = tuple(map(
-            lambda f: int(f.name[:-10]),
-            filter(
-                lambda f: f.name[-10:] == "-gram.json",
-                (f for f in trainedDir.iterdir() if f.is_file())
-        )))
+        tokenPath = trainedDir / "tokenization"
+        probPath = trainedDir / "probabilities" / "probs"
+        if not tokenPath.exists() or not probPath.exists():
+            messagebox.showerror("Directorio invalido", "El directorio seleccionado no contiene la estructura correcta.")
+        
+        corpus = tuple(
+            d.name
+            for d in tokenPath.iterdir()
+            if d.is_dir()
+        )
+        
+        grams = tuple(
+            int(f.name[:-10])
+            for f in probPath.iterdir()
+            if f.is_file() and f.name[-10:] == "-gram.json"
+        )
+        # print(probPath, *(f.name for f in trainedDir.iterdir()))
+        
+        err = ""
+        if not grams:
+            err = "No se encontró la información de probabilidades."
+            if not corpus:
+                err = err[:-1] + " ni de tokenización."
+        elif not corpus:
+            err = "No se encontró la información de tokenización."
+        
+        if err:
+            messagebox.showerror("Directorio invalido", err)
+            return
         
         eqProbs = 1.0 / len(grams)
         
         self.on_model_trained({
-                "probabilities_dir": trainedDir,
-                "weights": {g:eqProbs for g in grams},
-                "model_orders": grams
+            "output_dir": trainedDir,
+            "probabilities_dir": probPath,
+            "token_output_dir": tokenPath,
+            "weights": {g:eqProbs for g in grams},
+            "model_orders": grams,
+            "corpus_names": corpus
         })
     
     def _add_model_choice(self, order, choices, frame, label):
