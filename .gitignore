@@ -225,8 +225,18 @@ __marimo__/
 
 # Output Files
 *.json
+test_metrics.csv
+train_metrics.csv
+validation_metrics.csv
+test_perplexity.svg
+train_perplexity.svg
+validation_perplexity.svg
 !validation/output/validation_weights.json
 !validation/output/validation_metrics.json
+!validation/output/validation_metrics.csv
+!validation/output/validation_perplexity.svg
+!testing/output/validation_perplexity.svg
+!testing/output/test_metrics.csv
 !testing/output/test_metrics.json
 generated_*.txt
 *.txt
